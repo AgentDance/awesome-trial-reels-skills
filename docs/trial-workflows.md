@@ -87,6 +87,7 @@ Read the Instagram destination back from the saved job when the provider exposes
 
 | Skill | Provider-specific setting | Common mistake |
 | --- | --- | --- |
+| [OpenQuok Core](https://github.com/Ratimon/openquok-monorepo/blob/9b8126a63cedf9d4a9b71aaf5db8f15bbe67d934/agent/skills/openquok-core/SKILL.md) | The [Instagram Login reference](https://github.com/Ratimon/openquok-monorepo/blob/9b8126a63cedf9d4a9b71aaf5db8f15bbe67d934/agent/skills/openquok-core/resources/instagram-standalone-examples.md) uses `is_trial_reel: true` and `graduation_strategy` for a single MP4. | Mixing a flat CLI field with the editor’s nested settings. See the [field check](#check-field-names-when-changing-interfaces). |
 | [Aghost](https://github.com/Thinking-Sound-Lab/aghost/blob/18d830adbd4b1ca9c70c91cab6ebeedf6a201392/packages/api/src/mcp/skills/aghost/SKILL.md) | Use one video with `trialReel.graduationStrategy` set to `manual` or `automatic`. | Sending `trialReel: null` during an edit to a waiting trial. The [Aghost update tests](https://github.com/Thinking-Sound-Lab/aghost/blob/18d830adbd4b1ca9c70c91cab6ebeedf6a201392/packages/api/src/__tests__/scheduled-posts.integration.test.ts) show that this clears the trial setting. |
 | [BulkPublish Video Publishing](https://github.com/bulkpublish/bulkpublish-ai-toolkit/blob/ae38ca4645390ba5e1c7a9004413ac10bab81a9a/skills/video-publishing/SKILL.md) | Select `reel` or `feed_video` and enable `trialReel` for Instagram. Its [Instagram reference](https://www.bulkpublish.com/instagram-api/) lists `manual` and `auto`. | Setting only `graduationStrategy` or hiding a regular Reel from the feed |
 | [Bolta](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/skills/bolta/SKILL.md) | Its [Instagram settings](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/skills/bolta/references/post-settings-instagram.md) require a single video in `REELS` and a network-level trial flag | Assuming a misspelled strategy is rejected. The reference says it falls back to manual. |
@@ -105,6 +106,10 @@ Read the Instagram destination back from the saved job when the provider exposes
 | [Socialync Weekly Shorts](https://github.com/JackVitick/socialync-mcp/blob/46eaabc12fa1739d7c923ab61debdd8a341e962d/skills/film-once-week-of-shorts/SKILL.md) | `instagramTrialReel` set to `MANUAL` or `AUTO` | Sending a different provider’s automatic sharing value |
 
 Record **scheduled**, **published as a trial** and **shared with everyone** separately. A scheduling receipt establishes only the first state. When the creator chooses manual release, verify the existing trial in Instagram before sharing it. A fresh upload creates another observation.
+
+### Check field names when changing interfaces
+
+OpenQuok’s [field table](https://github.com/Ratimon/openquok-monorepo/blob/9b8126a63cedf9d4a9b71aaf5db8f15bbe67d934/web/src/content/docs/public-api-providers/instagram-standalone.md) labels the nested switch `instagram.isTrialReel`. At this revision the [editor](https://github.com/Ratimon/openquok-monorepo/blob/9b8126a63cedf9d4a9b71aaf5db8f15bbe67d934/web/src/lib/ui/components/posts/providers/instagram/instagram.provider.ts) and [publisher](https://github.com/Ratimon/openquok-monorepo/blob/9b8126a63cedf9d4a9b71aaf5db8f15bbe67d934/backend/integrations/providers/instagram/instagramGraphContentPublish.ts) read `trialReel` in that bucket. The publisher also reads `is_trial_reel` from the CLI or API. Its [unit tests](https://github.com/Ratimon/openquok-monorepo/blob/9b8126a63cedf9d4a9b71aaf5db8f15bbe67d934/backend/integrations/providers/instagram/instagramGraphContentPublish.unit.test.ts) illustrate the two shapes. Verify the effective setting in the saved record. A documentation mismatch alone does not demonstrate a failed post.
 
 ### Verify what the integration can do
 
@@ -161,6 +166,20 @@ Start with one row per file and destination. Record the requested account, origi
 **Another channel announced the test.** Check scheduled announcements and cross-post previews independently. [AttentionOS Cross-Post](https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/modules/publishing/skills/cross-post/SKILL.md) excludes trials from its backfill instructions. [Nuelink’s cross-posting FAQ](https://help.nuelink.com/article/68-how-to-create-an-instagram-reel) documents a case where a connected workflow can also send trials to TikTok and YouTube Shorts. Review each target separately.
 
 **A collaborator is missing.** First identify the stage. Buffer and PostFast restrict collaborator settings while creating a trial. A [creator report](https://www.reddit.com/r/InstagramMarketing/comments/1uxd38d/trial_reels_w_collaboration/) concerns a later invitation after public release. Verify the release time, invitation status and supported options on the account. The scheduling restriction alone cannot explain a later missing invitation.
+
+### Is the Reel still live?
+
+Start with the owner’s account, the scheduled job ID, the Instagram media ID if known and the most recent observation. Keep a local copy of the approved export, caption and last Insights reading before discussing removal. These checks are read-only.
+
+| What disappeared or changed | What the evidence establishes |
+| --- | --- |
+| A scheduled item vanished from the planner. | [Metricool lists filters, deleted records and unsaved work](https://help.metricool.com/why-is-my-scheduled-post-missing-from-the-planner-g5rff). Look for the original receipt. |
+| A posting service says “sent.” | In [Metricool’s notification flow](https://help.metricool.com/why-does-my-post-appear-as-sent-in-metricool-and-not-auto-published-467xf) this refers to a manual handoff. Look for an Instagram publication record. |
+| A batch was cancelled. | The [AttentionOS cancellation code](https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/modules/trial-reels/src/service.ts) treats published items separately. Review each job, including any that were already live. |
+| A published item was removed from a calendar. | [Metricool calendar recovery](https://help.metricool.com/how-to-recover-deleted-posts-in-metricool-byy42) concerns the calendar record. Deleting it leaves a published Instagram post in place. |
+| The owner cannot find the archive or delete option. | Verify the current post in Instagram. Record which controls are visible and leave the status unknown if it cannot be checked. [Missing archive and delete controls](https://www.reddit.com/r/Instagram/comments/1u987u8/cant_delete_or_archive_trial_reels_anyone_else/) is one user’s report. |
+
+**A link appeared in search.** One creator [reported finding a trial](https://www.reddit.com/r/InstagramMarketing/comments/1xryf29/dont_delete_your_trial_reels_even_if_they_perform/) in Google results. Save the URL and observation time. Check the original post separately. [Google’s guidance](https://support.google.com/webmasters/answer/7041154?hl=en) distinguishes updating a search result from removing its source. A search listing cannot prove current visibility, wider sharing or a general indexing rule for trials.
 
 ### A viewer commented but did not receive the link
 

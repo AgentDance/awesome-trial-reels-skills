@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**129 skills · 74 trial-native · 33 trial-aware · 22 supporting** across 114 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**130 skills · 75 trial-native · 33 trial-aware · 22 supporting** across 115 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -18,7 +18,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 | --- | --- | --- | --- |
 | Plan & design trials | [8 skills](#plan--design-trials) | [11 skills](#plan--design-trials--trial-aware) | [4 skills](#plan--design-trials--supporting) |
 | Prepare variants | [14 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [12 skills](#prepare-variants--supporting) |
-| Publish trials | [43 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [1 skill](#publish-trials--supporting) |
+| Publish trials | [44 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [1 skill](#publish-trials--supporting) |
 | Measure & iterate | [9 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [5 skills](#measure--iterate--supporting) |
 
 ## Trial-native skills
@@ -123,6 +123,8 @@ These skills implement a trial setting, create trial variants or use trial resul
   AGOS Labs · [Upstream setup](https://github.com/AGOS-Labs/noimosai_skill/blob/8ac256699388c574fc4cba0a3bffa395d2b81a2a/README.md) · [Apache-2.0](https://github.com/AGOS-Labs/noimosai_skill/blob/8ac256699388c574fc4cba0a3bffa395d2b81a2a/LICENSE)
 - **[OmniSocials](https://github.com/OmniSocials/omnisocials-agent-skills/blob/852049c74c8071543ff615d53f790dd37ff31cb2/skills/omnisocials/SKILL.md)** — Inspect a post’s trial setting and choose how Instagram should handle graduation when preparing a Reel. Authorized OmniSocials account and CLI. The stored setting alone cannot confirm graduation.<br>
   OmniSocials · [Upstream setup](https://github.com/OmniSocials/omnisocials-agent-skills/blob/852049c74c8071543ff615d53f790dd37ff31cb2/README.md) · [MIT](https://github.com/OmniSocials/omnisocials-agent-skills/blob/852049c74c8071543ff615d53f790dd37ff31cb2/LICENSE)
+- **[OpenQuok Core](https://github.com/Ratimon/openquok-monorepo/blob/9b8126a63cedf9d4a9b71aaf5db8f15bbe67d934/agent/skills/openquok-core/SKILL.md)** — Check the connected workspace and Instagram integration. For a trial, use a single MP4 with is_trial_reel enabled. The CLI examples distinguish manual and performance-based graduation. OpenQuok CLI, authorized workspace and a professional Instagram connection. The skill text is MIT. The CLI has separate AGPL-3.0-or-later terms.<br>
+  Rati Montreewat · [Upstream setup](https://github.com/Ratimon/openquok-monorepo/blob/9b8126a63cedf9d4a9b71aaf5db8f15bbe67d934/agent/README.md) · [MIT](https://github.com/Ratimon/openquok-monorepo/blob/9b8126a63cedf9d4a9b71aaf5db8f15bbe67d934/README.md)
 - **[Post Bridge](https://github.com/post-bridge-hq/agent-mode/blob/fa84799d3baba7ace6788f32210179752b397a65/skills/post-bridge/SKILL.md)** — Set the trial flag and graduation option independently for Instagram. Check the target settings again before sending the draft. Post Bridge API key, connected account and CLI or API access. Confirm eligibility and limits with the provider.<br>
   Jack Friks · [Upstream setup](https://github.com/post-bridge-hq/agent-mode/blob/fa84799d3baba7ace6788f32210179752b397a65/README.md) · [MIT](https://github.com/post-bridge-hq/agent-mode/blob/fa84799d3baba7ace6788f32210179752b397a65/LICENSE)
 - **[Postemi CLI](https://github.com/norbertlevente/postemi-agent/blob/dc6654d01a48fddb10b557f6b8e9d19f8e0e4ff7/SKILL.md)** — Authorize the intended workspace and channels, select the Instagram trial flag and review the sharing strategy in the post confirmation. Postemi CLI and workspace login. Based on Postiz, with separate authentication and calendar access.<br>

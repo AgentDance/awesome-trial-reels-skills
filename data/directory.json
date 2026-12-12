@@ -4516,6 +4516,41 @@
         "checked_at": "2026-12-12T16:44:49.232097+00:00",
         "default_branch": "main"
       }
+    },
+    {
+      "id": "Ratimon/openquok-monorepo/agent/skills/openquok-core/SKILL.md",
+      "canonical_id": "Ratimon/openquok-monorepo/agent/skills/openquok-core/SKILL.md",
+      "name": "OpenQuok Core",
+      "repo": "Ratimon/openquok-monorepo",
+      "author": "Rati Montreewat",
+      "family": "ratimon",
+      "kind": "agent-skill",
+      "origin": "external",
+      "skill_path": "agent/skills/openquok-core/SKILL.md",
+      "source_url": "https://github.com/Ratimon/openquok-monorepo/blob/9b8126a63cedf9d4a9b71aaf5db8f15bbe67d934/agent/skills/openquok-core/SKILL.md",
+      "install_url": "https://github.com/Ratimon/openquok-monorepo/blob/9b8126a63cedf9d4a9b71aaf5db8f15bbe67d934/agent/README.md",
+      "wide_category": "Publishing & scheduling",
+      "trial_level": "native",
+      "trial_stage": "Publish trials",
+      "trial_reason": "Check the connected workspace and Instagram integration. For a trial, use a single MP4 with is_trial_reel enabled. The CLI examples distinguish manual and performance-based graduation.",
+      "summary": "Check the connected workspace and Instagram integration. For a trial, use a single MP4 with is_trial_reel enabled. The CLI examples distinguish manual and performance-based graduation.",
+      "requirements": "OpenQuok CLI, authorized workspace and a professional Instagram connection. The skill text is MIT. The CLI has separate AGPL-3.0-or-later terms.",
+      "notes": "",
+      "license": "MIT",
+      "license_url": "https://github.com/Ratimon/openquok-monorepo/blob/9b8126a63cedf9d4a9b71aaf5db8f15bbe67d934/README.md",
+      "distribution": "link_only",
+      "state": "listed",
+      "runtime_status": "not_tested",
+      "reviewer": "AgentDance directory editorial review (Codex)",
+      "checked_at": "2026-12-12",
+      "reviewed_at": "2026-12-12",
+      "evidence": {
+        "url": "https://github.com/Ratimon/openquok-monorepo/blob/9b8126a63cedf9d4a9b71aaf5db8f15bbe67d934/agent/skills/openquok-core/SKILL.md",
+        "blob_sha": "2c253cec5b8dad0f9c03594456d4d821576435c5",
+        "pinned_ref": "9b8126a63cedf9d4a9b71aaf5db8f15bbe67d934",
+        "checked_at": "2026-12-12T16:50:14.074134+00:00",
+        "default_branch": "main"
+      }
     }
   ]
 }
