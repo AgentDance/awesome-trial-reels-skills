@@ -14,6 +14,12 @@ Decide what you want to learn before choosing an editor or a publishing service.
 | An Edits project on Mac | [Edits Variants](https://github.com/TaricaTarica/instagram-edits-agent-skills/blob/960af12b26a2d561239fb476858b0ee77656105c/plugin/skills/edits-variants/SKILL.md) and [Edits QA](https://github.com/TaricaTarica/instagram-edits-agent-skills/blob/960af12b26a2d561239fb476858b0ee77656105c/plugin/skills/edits-qa/SKILL.md) | Make separate drafts. For a text-only test, freeze the timeline and inspect both the first frame and the transition into the shared body. |
 | Several creative directions | [Trial Reels for Codex (Spanish)](https://github.com/CarlesFor/editar-reels-y-crear-trial-reels-con-codex/blob/2e9fe295778f21dfcedc9c50d4766f3124f28f52/skills/trial-reels/SKILL.md) | List the differences in order, sound and pacing. Report this as a comparison of complete edits. |
 
+### When the opening lines are already written
+
+[Six Text Hooks (Spanish)](https://github.com/clabza16/skills-edicion/blob/830dea78ccb80ac693b26aa6b52b783a006d7f19/trial-reels/SKILL.md) takes a clean video and a list of text lines. Its [renderer](https://github.com/clabza16/skills-edicion/blob/830dea78ccb80ac693b26aa6b52b783a006d7f19/trial-reels/scripts/variantes.py) reads one nonempty line per variant. The default overlay lasts five seconds, so specify the intended duration. Review each cover still for legibility. Use a new folder because the helper reuses numbered filenames.
+
+For a coded scene, [Motionsmith](https://github.com/manuvegax/motionsmith/blob/831b461b2cd0c083a0c421d4a2b98f713857114d/SKILL.md) renders the shared portion once. Its [variant helper](https://github.com/manuvegax/motionsmith/blob/831b461b2cd0c083a0c421d4a2b98f713857114d/scripts/hook_variants.py) compares frames at the join and can reject a mismatch. A clean visual join says nothing about a sound change, so listen across the cut too.
+
 **Example brief for an agent**
 
 > Use my pottery clip to test whether naming the problem helps. A says “Watch the rim as I lift.” B says “Why does the rim buckle?” Change only that text from 0 to 2 seconds. Preserve the original. Return two previews, a list of differences and an export check. Stop before uploading. I’ll compare skip rate at 24 hours and use shares per reached account as context.
@@ -30,6 +36,18 @@ For each version, confirm the account, approved file, caption, local time with t
 | Upload-Post | [Reels Publisher (Russian)](https://github.com/artemiimillier/reels-autopost-skill/blob/9cf64bd0d9ed5f0ef849d0e6f8d03016aabb91d8/skills/reels-publisher/SKILL.md) and the [share mode reference](https://docs.upload-post.com/api/upload-video/) | Verify the Instagram `share_mode`. If processing is pending, look up the original request before retrying. |
 | Inrō | [Inrō Client Post Scheduler](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/client-post-scheduler/SKILL.md) | Verify the client ID, publishing permission and trial label at creation. An approval card alone is a draft. |
 | Self-managed queue | [Shorts Schedule](https://github.com/MarioRodrigues10/shorts/blob/4c582cab0d9791c9c0d608c3012e870df5c55b25/.claude/skills/shorts-schedule/SKILL.md) | Review cloud permissions and cost. Preview the time slot, then reconcile the job with the published media ID. |
+
+### Check the saved job before it runs
+
+Read the Instagram destination back from the saved job when the provider exposes it. Compare the approved version ID, trial flag and graduation choice. Pause for review if the response is ambiguous. A [resolved scheduler bug](https://github.com/posteverywhere/mcp/issues/2#issuecomment-5067868670) illustrates why an instant post and a queued post deserve separate checks.
+
+| Skill | Provider-specific setting | Common mistake |
+| --- | --- | --- |
+| [PostFast](https://github.com/peturgeorgievv-factory/postfast-skills/blob/b44a325c09ee9b60b83ff7db38912872d55efac2/skills/postfast/SKILL.md) | `instagramPublishType` set to `REEL`, with `instagramTrialReelStrategy` | Leaving collaborators attached to a trial |
+| [AdaptlyPost](https://github.com/adaptlypost/agent/blob/8e06b36a49e102cba5c5f0c98b516f5751439daa/skills/adaptlypost/SKILL.md) | `instagramConfigs.trialGraduation` in the API body | Relying on CLI flags that omit trial mode at the pinned revision |
+| [Post Bridge](https://github.com/post-bridge-hq/agent-mode/blob/fa84799d3baba7ace6788f32210179752b397a65/skills/post-bridge/SKILL.md) | `is_trial_reel` plus `trial_graduation` | Setting only a graduation policy |
+| [PostPen](https://github.com/vikashsparxit/postpen-skill/blob/d1fa490242bbc17fcba604b139707175e665d754/skills/postpen/SKILL.md) | Reel format and `instagram.trial_reel.graduation` | Reusing another provider’s field name or capitalization |
+| [Socialync Weekly Shorts](https://github.com/JackVitick/socialync-mcp/blob/46eaabc12fa1739d7c923ab61debdd8a341e962d/skills/film-once-week-of-shorts/SKILL.md) | `instagramTrialReel` set to `MANUAL` or `AUTO` | Sending a different provider’s automatic sharing value |
 
 Record **scheduled**, **published as a trial** and **shared with everyone** separately. A scheduling receipt establishes only the first state. When the creator chooses manual release, verify the existing trial in Instagram before sharing it. A fresh upload creates another observation.
 
