@@ -10,7 +10,7 @@ Decide what you want to learn before choosing an editor or a publishing service.
 - **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
 - **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Interrupted uploads](#resume-an-interrupted-upload) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
 - **Reports** · [Identify trials](#identify-the-trial-before-ranking-it) · [Choose a comparison group](#choose-the-comparison-group) · [Inspect imported data](#check-the-imported-numbers)
-- **Results** · [Check time zones](#check-the-review-clock) · [Compare equal ages](#example-with-staggered-posts) · [Separate platform totals](#separate-platform-totals) · [Check the deciding metric](#which-metric-picked-the-winner) · [Compare follows](#which-opening-earned-more-follows) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check performance after sharing](#did-a-strong-trial-carry-over)
+- **Results** · [Check time zones](#check-the-review-clock) · [Compare equal ages](#example-with-staggered-posts) · [Separate platform totals](#separate-platform-totals) · [Check the deciding metric](#which-metric-picked-the-winner) · [Compare follows](#which-opening-earned-more-follows) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check a changed link](#did-the-profile-link-change) · [Check performance after sharing](#did-a-strong-trial-carry-over)
 
 ## Check for distribution warnings
 
@@ -433,7 +433,25 @@ Before filming, use [Inrō Short-Form Content Principles](https://github.com/inr
 
 A [coach’s account](https://www.reddit.com/r/InstagramMarketing/comments/1xrc80b/my_stupid_trial_reel_meme_went_viral_and_my_new/) illustrates how a viral trial can attract an unexpected audience. A [music creator’s question](https://www.reddit.com/r/musicmarketing/comments/1wa0n3g/trial_reels_get_1_new_follower_per_100_views_is/) also shows why follows per view need context. A follow rate alone cannot identify automated accounts or potential buyers.
 
+### Did the profile link change?
+
+A viewer following an older Reel may find the wrong offer. See [a question about finding the right link](https://www.reddit.com/r/InstagramEmpire/comments/1wxtge6/how_do_you_actually_use_your_link_in_bio/). Log the promised resource, visible link label, destination, start time and replacement time. Check the link as a visitor would see it before approving a new version.
+
+**Illustrative change at noon UTC.** Two trials point to the same profile. The first promises a guide and the second an event. A single button switches from the guide to the event at 12:00.
+
+| Observed click | Destination according to the change log | Which Reel sent the visitor? |
+| --- | --- | --- |
+| 11:59 UTC | Guide | Unknown |
+| 12:00 UTC | Event | Unknown |
+| Clock or time zone missing | Unconfirmed | Unknown |
+
+Keep a clearly labelled route to each offer while both are active. [Later Link in Bio analytics](https://help.later.com/en/articles/14687297) reports clicks on individual tiles. According to [Later’s parameter guide](https://help.later.com/en/articles/14678785), different social posts may share the campaign value `feed`. A tile click identifies what the visitor selected on that page. It does not identify the Reel they watched first.
+
+For a keyword response, [Fliqr Affiliate Funnel](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/affiliate-funnel/SKILL.md) and its [connector reference](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/connectors.md) describe a lifetime event counter. If the **same unchanged rule** moves from 41 to 53, record 12 triggers during the interval. The number of people, link clicks and purchases each need separate evidence. A replaced rule, reset counter or missing first reading leaves the increase unknown.
+
 ### Did a strong trial carry over?
+
+[Manifold Instagram](https://github.com/manifoldmcp/marketing-skills/blob/c22ee20ac7faf8903a5a60cf63256cb33b994929/skills/instagram/SKILL.md) distinguishes a trial result from the open question of how it will perform after release. Use the creator’s own readings for this check.
 
 Keep the trial reading at a fixed age. For the same media ID, also capture cumulative views at wider sharing and exactly one agreed interval later. Subtract only comparable readings from the same counter and source. A missing boundary, a counter reset or a new upload leaves the increment unknown.
 

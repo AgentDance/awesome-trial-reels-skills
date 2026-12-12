@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**152 skills · 80 trial-native · 38 trial-aware · 34 supporting** across 126 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**154 skills · 80 trial-native · 39 trial-aware · 35 supporting** across 127 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -16,10 +16,10 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 | Stage | Trial-native | Trial-aware | Supporting |
 | --- | --- | --- | --- |
-| Plan & design trials | [8 skills](#plan--design-trials) | [16 skills](#plan--design-trials--trial-aware) | [7 skills](#plan--design-trials--supporting) |
+| Plan & design trials | [8 skills](#plan--design-trials) | [17 skills](#plan--design-trials--trial-aware) | [7 skills](#plan--design-trials--supporting) |
 | Prepare variants | [15 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [15 skills](#prepare-variants--supporting) |
 | Publish trials | [46 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [3 skills](#publish-trials--supporting) |
-| Measure & iterate | [11 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [9 skills](#measure--iterate--supporting) |
+| Measure & iterate | [11 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [10 skills](#measure--iterate--supporting) |
 
 ## Trial-native skills
 
@@ -225,6 +225,8 @@ These broader skills include a specific trial step. Check which tasks need an op
   vidual-labs · [Upstream setup](https://github.com/vidual-labs/digital-marketing-skills/blob/dd2540512398693bd41e7f761b0fb3c8607290c2/README.md) · [MIT](https://github.com/vidual-labs/digital-marketing-skills/blob/dd2540512398693bd41e7f761b0fb3c8607290c2/LICENSE)
 - **[Instagram Publishing Playbook](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/skills/social-instagram/SKILL.md)** — Plan a demo as a trial before launch and specify the opening, voiceover and screen text independently. Voice notes, online reference checks and account Insights for review.<br>
   Muvon · [Upstream setup](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/README.md) · [Apache-2.0](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/LICENSE)
+- **[Manifold Instagram](https://github.com/manifoldmcp/marketing-skills/blob/c22ee20ac7faf8903a5a60cf63256cb33b994929/skills/instagram/SKILL.md)** — Distinguish observations about public Reels from a creator’s trial history. State what remains unknown about performance after release and use first-party records to test it. The reference material works offline. Live measurements require a signed-in Manifold MCP connection and credits.<br>
+  Manifold · [Upstream setup](https://github.com/manifoldmcp/marketing-skills/blob/c22ee20ac7faf8903a5a60cf63256cb33b994929/README.md) · [MIT](https://github.com/manifoldmcp/marketing-skills/blob/c22ee20ac7faf8903a5a60cf63256cb33b994929/LICENSE)
 - **[NoSlop Marketing](https://github.com/MTADTA/media-engine/blob/ce7bc95f866d5faab69c7817c94cca53dc7659af/skills/noslop-marketing/SKILL.md)** — Document the owner, rights, approved file and sharing mode before a native handoff. The bundled Python engine lacks trial publishing. Agent instructions with an optional Python 3.10+ engine. A person or a separate supported service must publish the trial.<br>
   MTADTA · [Upstream setup](https://github.com/MTADTA/media-engine/blob/ce7bc95f866d5faab69c7817c94cca53dc7659af/README.md) · [Apache-2.0](https://github.com/MTADTA/media-engine/blob/ce7bc95f866d5faab69c7817c94cca53dc7659af/LICENSE)
 - **[Reel Agents Ideas](https://github.com/KetanBhoye/reel-agents/blob/b4a73b8c826684d2210d6427894f6023d29b8af5/.claude/skills/reel-ideas/SKILL.md)** — Record which ideas should go to trial before editing. Replace the author’s genre preferences with your own criteria and confirm the destination again before posting. Claude Code, a footage list and personal strategy notes. The referenced knowledge files are absent from this revision. Supply your own before use.<br>
@@ -356,6 +358,8 @@ Use these for one part of a test. Confirm trial support separately before publis
 
 - **[Creator OS Pulse](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/.claude/skills/creator-pulse/SKILL.md)** — Separate changes in account followers from follows attributed to a trial. Keep trial status in the source log and compare matched Reels before treating an opening as a recurring pattern. Creator OS, Python 3 and brand records. The full collection workflow needs a connected account. The skill also describes using saved data offline.<br>
   Creator OS contributors · [Upstream setup](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/README.md) · [MIT](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/LICENSE)
+- **[Fliqr Affiliate Funnel](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/affiliate-funnel/SKILL.md)** — Keep each trial ID next to its rule ID. Compare changes in trigger counts separately from clicks and sales. Confirm the rule supports the intended post and account. A product, clear disclosure, program terms and a creator profile. Planning works offline. Live automation data requires the Fliqr AI connector.<br>
+  Fliqr AI · [Upstream setup](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/README.md) · [MIT](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
 - **[Hyper Instagram Insights](https://github.com/hyperfx-ai/marketing-skills/blob/b1096699ecbfbe12d0385808aae0c6f155f40a6d/skills/instagram/SKILL.md)** — Keep reached, engaged and follower populations separate. Match Reel results by media ID. An account demographic breakdown cannot establish the audience of a single trial. Hyper MCP with Instagram Login, a professional account and Insights access. Available metrics vary by account.<br>
   hyperfx.ai · [Upstream setup](https://github.com/hyperfx-ai/marketing-skills/blob/b1096699ecbfbe12d0385808aae0c6f155f40a6d/README.md) · [MIT](https://github.com/hyperfx-ai/marketing-skills/blob/b1096699ecbfbe12d0385808aae0c6f155f40a6d/LICENSE)
 - **[IG Audit](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-audit/SKILL.md)** — Helps interpret the shapes of retention curves after equal-age observations are collected. Pasted metrics or screenshots. Comparisons depend on consistent metric definitions.<br>
