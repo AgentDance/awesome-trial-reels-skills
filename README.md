@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**150 skills · 80 trial-native · 38 trial-aware · 32 supporting** across 125 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**152 skills · 80 trial-native · 38 trial-aware · 34 supporting** across 126 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -19,7 +19,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 | Plan & design trials | [8 skills](#plan--design-trials) | [16 skills](#plan--design-trials--trial-aware) | [7 skills](#plan--design-trials--supporting) |
 | Prepare variants | [15 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [15 skills](#prepare-variants--supporting) |
 | Publish trials | [46 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [3 skills](#publish-trials--supporting) |
-| Measure & iterate | [11 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [7 skills](#measure--iterate--supporting) |
+| Measure & iterate | [11 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [9 skills](#measure--iterate--supporting) |
 
 ## Trial-native skills
 
@@ -354,12 +354,16 @@ Use these for one part of a test. Confirm trial support separately before publis
 
 ### Measure & iterate — supporting
 
+- **[Creator OS Pulse](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/.claude/skills/creator-pulse/SKILL.md)** — Separate changes in account followers from follows attributed to a trial. Keep trial status in the source log and compare matched Reels before treating an opening as a recurring pattern. Creator OS, Python 3 and brand records. The full collection workflow needs a connected account. The skill also describes using saved data offline.<br>
+  Creator OS contributors · [Upstream setup](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/README.md) · [MIT](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/LICENSE)
 - **[Hyper Instagram Insights](https://github.com/hyperfx-ai/marketing-skills/blob/b1096699ecbfbe12d0385808aae0c6f155f40a6d/skills/instagram/SKILL.md)** — Keep reached, engaged and follower populations separate. Match Reel results by media ID. An account demographic breakdown cannot establish the audience of a single trial. Hyper MCP with Instagram Login, a professional account and Insights access. Available metrics vary by account.<br>
   hyperfx.ai · [Upstream setup](https://github.com/hyperfx-ai/marketing-skills/blob/b1096699ecbfbe12d0385808aae0c6f155f40a6d/README.md) · [MIT](https://github.com/hyperfx-ai/marketing-skills/blob/b1096699ecbfbe12d0385808aae0c6f155f40a6d/LICENSE)
 - **[IG Audit](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-audit/SKILL.md)** — Helps interpret the shapes of retention curves after equal-age observations are collected. Pasted metrics or screenshots. Comparisons depend on consistent metric definitions.<br>
   Jake Schincariol · [Upstream setup](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/README.md) · [MIT](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
 - **[Inrō Monthly Client Report](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/monthly-client-report/SKILL.md)** — Check what a reported conversion counts. Separate link clicks from confirmed bookings. Keep monthly totals at account level unless a record connects an outcome to the trial. An authorized Inrō connector for the client or a partner connection with the right account selected. Coverage depends on the connected services.<br>
   Inrō · [Upstream setup](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/README.md) · [MIT](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/LICENSE)
+- **[Instagram Autonomous Audit](https://github.com/Digitalfrontiersman/skills/blob/4cf590a4c9b710e326863a7d04c2df9f59f3a148/instagram-autonomous-audit/SKILL.md)** — Match each trial to the original export. The audit divides follows by views. Keep separate columns for reach and post-level follows before comparing conversion. A creator-authorized Professional Dashboard export or dashboard access and the complete skill folder. The audit is read-only.<br>
+  Digital Frontiersman · [Upstream setup](https://github.com/Digitalfrontiersman/skills/blob/4cf590a4c9b710e326863a7d04c2df9f59f3a148/instagram-autonomous-audit/README.md) · [MIT](https://github.com/Digitalfrontiersman/skills/blob/4cf590a4c9b710e326863a7d04c2df9f59f3a148/instagram-autonomous-audit/LICENSE)
 - **[Instagram Weekly Report](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/skills/instagram-weekly-report/SKILL.md)** — Match known trial IDs to the report before comparing Reels of the same age. The skill reports missing data explicitly. Check which platform each view count covers. Node.js 22+, the Instagram MCP server and a professional account with insights access. Use the reader preset and select the account explicitly.<br>
   Ivan Baev · [Upstream setup](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/README.md) · [MIT](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/LICENSE)
 - **[Otto Reel Diagnosis](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/skills/reel-diagnosis/SKILL.md)** — Check watch-time units and skip-rate scale before comparing trial exports from different tools. Otto MCP with Instagram access. Filter the baseline to matched trial observations before comparing.<br>

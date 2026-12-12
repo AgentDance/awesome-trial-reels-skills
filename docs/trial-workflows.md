@@ -10,7 +10,7 @@ Decide what you want to learn before choosing an editor or a publishing service.
 - **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
 - **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Interrupted uploads](#resume-an-interrupted-upload) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
 - **Reports** · [Identify trials](#identify-the-trial-before-ranking-it) · [Choose a comparison group](#choose-the-comparison-group) · [Inspect imported data](#check-the-imported-numbers)
-- **Results** · [Check time zones](#check-the-review-clock) · [Compare equal ages](#example-with-staggered-posts) · [Separate platform totals](#separate-platform-totals) · [Check the deciding metric](#which-metric-picked-the-winner) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check performance after sharing](#did-a-strong-trial-carry-over)
+- **Results** · [Check time zones](#check-the-review-clock) · [Compare equal ages](#example-with-staggered-posts) · [Separate platform totals](#separate-platform-totals) · [Check the deciding metric](#which-metric-picked-the-winner) · [Compare follows](#which-opening-earned-more-follows) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check performance after sharing](#did-a-strong-trial-carry-over)
 
 ## Check for distribution warnings
 
@@ -285,6 +285,8 @@ Check existing records before changing a rule. [Manychat’s trigger guide](http
 3. Keep each measurement. When a trial becomes public, later totals can include the earlier views. Avoid adding cumulative snapshots or treating the difference as a follower count.
 4. If the primary metric disappears, retain the previous timestamped result and mark the new reading missing. Report other observations separately.
 
+When updating a ledger, preserve the original distribution mode. For example, ContentEngineAI’s [history merge](https://github.com/stkzlv/ContentEngineAI/blob/833861e6527096c7f0cf4ac777ac11d410267cb7/src/publisher/analytics.py) preserves an earlier trial flag even if the new reading lacks it. Record current visibility separately.
+
 ### Choose the comparison group
 
 A [Social Media Analytics prompt](https://github.com/blok-blok-studio/Social-media-analytics/blob/8d32bdd0406034090391046efa949e43557b0a3d/part1-analytics-prompt.md) classifies afternoon videos by posting time. Here is what happens if a different account uses that shortcut. These are **illustrative** Instagram readings at 24 hours, on different dates. All times use the account’s local zone.
@@ -389,6 +391,23 @@ Use [Reel Scorecard](https://github.com/jsath/claude-skills/blob/e84c14576a2a800
 **Example request for an agent**
 
 > Use only the supplied snapshots. Group by account, source, test and distribution state. Show elapsed ages and flag missing fields. Compare only matching ages. Explain one alternative reason for the difference and suggest a follow-up. Leave sharing to me.
+
+### Which opening earned more follows?
+
+For [a hobby creator trying to grow](https://www.reddit.com/r/InstagramEmpire/comments/1xhvjwd/trial_reels_advice/), growth matters more than a viral view count. Start with follows attributed to each Reel. [Creator OS Pulse](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/.claude/skills/creator-pulse/SKILL.md) can show which posts coincided with account growth. An account increase alone cannot tell you how many people followed because of a specific Reel.
+
+Here are two **illustrative** trials from the same account, both measured at 24 hours. Each rate is scaled to 1,000 for readability.
+
+| Opening | Views | Accounts reached | Follows | Per 1,000 views | Per 1,000 accounts reached |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| A | 2,000 | 500 | 10 | 5 | 20 |
+| B | 1,000 | 800 | 8 | 8 | 10 |
+
+- **Most attributed follows** — A leads 10 to 8.
+- **Follows per view** — B leads 8 to 5. [Instagram Autonomous Audit](https://github.com/Digitalfrontiersman/skills/blob/4cf590a4c9b710e326863a7d04c2df9f59f3a148/instagram-autonomous-audit/SKILL.md) uses views in its follow rate.
+- **Follows per account reached** — A leads 20 to 10. [IG Audit](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-audit/SKILL.md) divides by reach.
+
+Choose one definition before reviewing the results. If the denominator is zero or the follow count is unavailable, leave the rate blank. Zero recorded follows with a positive denominator gives a real zero. If the report offers only an account total, see the [Reel Pilot account snapshot](https://github.com/leonlinsx/avoid-boring-people/blob/2c894093d65c14488deba69a6b776b4ea684b4bd/scripts/instagram_growth/reel_pilot.py) for an example of keeping the Reel field empty.
 
 ### Did the trial reach the intended market?
 
