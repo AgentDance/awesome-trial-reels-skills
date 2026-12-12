@@ -421,6 +421,8 @@ Keep the **original publication time**, **confirmed wider share time** and **dis
 - Two distinct published Instagram media IDs on that account? Keep two results, even with matching captions. Job IDs alone cannot establish this.
 - Only a screenshot, grid position or [a follower notification](https://www.reddit.com/r/InstagramMarketing/comments/1xjo2v9/followers_getting_notified_that_i_posted_a_trial/)? Preserve the observation and leave publication identity or audience changes unresolved. Remove account names before sharing evidence.
 
+**The integration returned a feed flag.** In Meridian’s [wider sharing tests](https://github.com/RTK23-dev/meridian/blob/2b4d49400162403e243930ce45af68f2dae6a738/src/lib/meridian/distribution/trial.test.ts), `is_shared_to_feed=true` is saved as an observation. The time of wider sharing stays empty. If the owner confirms wider sharing at noon but does not know when it happened, record noon as the confirmation time only. A missing field and a failed read are also different outcomes.
+
 ### Which audience saw it?
 
 **A Reel is off the profile grid.** In [a viewer’s question](https://www.reddit.com/r/Instagram/comments/1w4t2cl/seeing_a_reel_but_its_not_on_the_persons_profile/), a notification still opened a Reel missing from the account’s profile. That proves the link worked for that viewer at that moment. Check the owner’s saved placement. A Reels-tab-only post and a trial can both be absent from the main grid. In [Ludy’s implementation](https://github.com/DOS/Ludy/blob/bca4c7ed049b2c3046531c1149c22305a795bec5/packages/channel/src/instagram.ts), `reels_only` sets `share_to_feed` to false, while a trial needs separate trial parameters. Preserve the actual publishing receipt and the owner's in-app confirmation.
@@ -470,6 +472,18 @@ Check existing records before changing a rule. [Manychat’s trigger guide](http
 1. Match the published media ID to the rule target. [Manychat Trial Trigger](https://github.com/slaw469/claude-content-system/blob/0080a802f5f68db558f5cd09e4ab4dc734799d9a/skills/manychat-trial-trigger/SKILL.md) warns that duplicating a specific-post rule can leave the original target selected.
 2. For a next-post rule, check which post actually went out next. Compare activation, publication and first-comment times. Keep missing times unknown.
 3. Separate an absent run from a run with no delivery confirmation. Check the promised link against the saved destination. Report the mismatch without switching on a rule, widening its scope or sending a message.
+
+Consider [a creator with two uploads and zero recorded runs](https://community.manychat.com/general-q-a-43/instagram-reel-comment-automation-is-live-but-shows-0-executions-11218). They reported checking the comments on the linked Reel. A reply suggested a mix-up between the ordinary and trial uploads. The cause remains unresolved. Save both IDs and compare the comment’s parent ID with the rule target. If they agree, keep investigating timing and delivery.
+
+### The reply points to the wrong resource
+
+A [Manychat user reported a wrong link](https://community.manychat.com/general-q-a-43/wrong-automation-5252). The question did not identify a trial. For a trial, check whether the promised resource and the active rule still agree.
+
+1. Record the exact offer in the video and caption, the keyword, the trial media ID and the approved destination. Compare these with the rule version active at the time of the comment.
+2. Check both the post rule and any wider rules. [LinkDM’s trial guide](https://www.linkdm.com/help/trial-reels) lists supported triggers. Its [Universal Triggers](https://www.linkdm.com/help/universal-triggers) documentation says a post-specific match comes first. If it misses, a universal rule can match. Check each provider’s own precedence.
+3. Follow the recorded sequence. In LinkDM’s [Flow Automation](https://www.linkdm.com/help/flow), engaging with a second post can replace an active flow. Distinguish a wrong first reply from a later change of sequence. Keep the cause open if the event history is missing.
+
+**Example.** A trial promises a worksheet for `PLAN`. Its post rule expects `LESSON`, while a universal `PLAN` rule links to a calendar. Flag the calendar as a possible wrong destination before release. A configuration review alone cannot show whether anyone received it.
 
 ## Compare results
 
