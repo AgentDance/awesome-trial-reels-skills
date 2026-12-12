@@ -4656,6 +4656,41 @@
         "checked_at": "2026-12-12T17:00:03.022592+00:00",
         "default_branch": "main"
       }
+    },
+    {
+      "id": "IvanBBaev/instagram-mcp/skills/instagram-weekly-report/SKILL.md",
+      "canonical_id": "IvanBBaev/instagram-mcp/skills/instagram-weekly-report/SKILL.md",
+      "name": "Instagram Weekly Report",
+      "repo": "IvanBBaev/instagram-mcp",
+      "author": "Ivan Baev",
+      "family": "ivanbbaev",
+      "kind": "agent-skill",
+      "origin": "external",
+      "skill_path": "skills/instagram-weekly-report/SKILL.md",
+      "source_url": "https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/skills/instagram-weekly-report/SKILL.md",
+      "install_url": "https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/README.md",
+      "wide_category": "Analytics & experiments",
+      "trial_level": "supporting",
+      "trial_stage": "Measure & iterate",
+      "trial_reason": "Match known trial IDs to the report before comparing Reels of the same age. The skill reports missing data explicitly. Check which platform each view count covers.",
+      "summary": "Read account totals and page through recent media, then request the appropriate insights for each post.",
+      "requirements": "Node.js 22+, the Instagram MCP server and a professional account with insights access. Use the reader preset and select the account explicitly.",
+      "notes": "",
+      "license": "MIT",
+      "license_url": "https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/LICENSE",
+      "distribution": "link_only",
+      "state": "listed",
+      "runtime_status": "not_tested",
+      "reviewer": "AgentDance directory editorial review (Codex)",
+      "checked_at": "2026-12-12",
+      "reviewed_at": "2026-12-12",
+      "evidence": {
+        "url": "https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/skills/instagram-weekly-report/SKILL.md",
+        "blob_sha": "88f6dec5b5bc923fdb4e5e8387a7e50e5a987f0c",
+        "pinned_ref": "7770ab36d09dfac470ce7946768e7bcbeeb35f56",
+        "checked_at": "2026-12-12T17:08:33.400179+00:00",
+        "default_branch": "main"
+      }
     }
   ]
 }

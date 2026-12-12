@@ -9,7 +9,7 @@ Decide what you want to learn before choosing an editor or a publishing service.
 - **Drafts** · [Choose the opening](#test-one-opening) · [Count distinct lines](#how-many-distinct-openings-did-you-make) · [Check text on screen](#inspect-the-text-in-the-export) · [Review a translation](#review-an-opening-in-another-language)
 - **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
 - **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
-- **Results** · [Compare equal ages](#example-with-staggered-posts) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check performance after sharing](#did-a-strong-trial-carry-over)
+- **Results** · [Compare equal ages](#example-with-staggered-posts) · [Separate platform totals](#separate-platform-totals) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check performance after sharing](#did-a-strong-trial-carry-over)
 
 ## Check for distribution warnings
 
@@ -176,6 +176,8 @@ Start with one row per file and destination. Record the requested account, origi
 
 **A follower interacted.** [Meta’s explanation](https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/) describes other ways to encounter a trial, including a direct share or a page for the same audio, location or filter. One comment cannot tell you whether the Reel was shared with everyone or how someone found it.
 
+**Facebook was not in the brief.** For [a creator asking to keep a trial off Facebook](https://www.reddit.com/r/InstagramMarketing/comments/1s9vfz8/trial_reels_fb/), the important question is what destinations were selected. [Pamba’s MCP guide](https://pamba.app/docs/mcp-server) rejects a trial with `share_to_facebook` enabled. Kriflow’s [setup guide](https://github.com/Kriflow/packages/blob/c433a1a8592edc81be6e2ca49a042dad08d16f3d/meta/README.md) lists Instagram and Facebook as separate default destinations. Select only the approved account and platform. A trial flag on Instagram does not authorize a second post.
+
 **Another channel announced the test.** Check scheduled announcements and cross-post previews independently. [AttentionOS Cross-Post](https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/modules/publishing/skills/cross-post/SKILL.md) excludes trials from its backfill instructions. [Nuelink’s cross-posting FAQ](https://help.nuelink.com/article/68-how-to-create-an-instagram-reel) documents a case where a connected workflow can also send trials to TikTok and YouTube Shorts. Review each target separately.
 
 **A collaborator is missing.** First identify the stage. Buffer and PostFast restrict collaborator settings while creating a trial. A [creator report](https://www.reddit.com/r/InstagramMarketing/comments/1uxd38d/trial_reels_w_collaboration/) concerns a later invitation after public release. Verify the release time, invitation status and supported options on the account. The scheduling restriction alone cannot explain a later missing invitation.
@@ -214,6 +216,22 @@ Check existing records before changing a rule. [Manychat’s trigger guide](http
 2. Use the saved request to establish intent and a publication receipt to verify delivery. Preserve the author’s confirmation of wider sharing with its own timestamp.
 3. Keep each measurement. When a trial becomes public, later totals can include the earlier views. Avoid adding cumulative snapshots or treating the difference as a follower count.
 4. If the primary metric disappears, retain the previous timestamped result and mark the new reading missing. Report other observations separately.
+
+### Separate platform totals
+
+Suppose the goal is Instagram plays at 24 hours. Both trials below have a confirmed matching Facebook share. The numbers are **illustrative**.
+
+| Opening | Instagram | Facebook | Combined |
+| --- | ---: | ---: | ---: |
+| A | 600 | 400 | 1,000 |
+| B | 800 | 0 | 800 |
+
+B leads by 200 plays on Instagram. A leads by 200 across both platforms. Choose the column before ranking. These counts do not tell you how many distinct people watched.
+
+- **Read the field definition.** [Sprinklr](https://www.sprinklr.com/help/articles/reporting-glossary/instagram-post-insights/63e4836055780d70a15be947) defines `Crossposted_Views` as the total across both platforms. Adding A’s 400 Facebook plays again would inflate the result to 1,400.
+- **Check for missing data.** The [Kriflow Meta connector](https://github.com/Kriflow/packages/blob/c433a1a8592edc81be6e2ca49a042dad08d16f3d/meta/meta.py) sums whatever platform counts it obtained. A single returned count can look like a complete total. [Upload-Post](https://docs.upload-post.com/api/get-analytics/) distinguishes null fields from absent keys. Preserve both states separately from a measured zero.
+- **Check the source post.** With [Instagram Weekly Report](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/skills/instagram-weekly-report/SKILL.md), join the original trial log by ID and use the server’s [per-media metric list](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/src/api/insights-catalogue.ts) to check the fields available for Reels. Do not assume the weekly defaults include both platforms. Keep unrelated Facebook uploads separate.
+- **Keep earnings separate.** [Meta’s metric definitions](https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook/) distinguish views, qualified views and the earnings rate. Preserve the Facebook dashboard’s reporting period and status, including insufficient data. A play count alone cannot establish a payout.
 
 ### Keep the original reading
 

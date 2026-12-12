@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**133 skills · 76 trial-native · 34 trial-aware · 23 supporting** across 116 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**134 skills · 76 trial-native · 34 trial-aware · 24 supporting** across 117 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -19,7 +19,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 | Plan & design trials | [8 skills](#plan--design-trials) | [12 skills](#plan--design-trials--trial-aware) | [4 skills](#plan--design-trials--supporting) |
 | Prepare variants | [15 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [12 skills](#prepare-variants--supporting) |
 | Publish trials | [44 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [1 skill](#publish-trials--supporting) |
-| Measure & iterate | [9 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [6 skills](#measure--iterate--supporting) |
+| Measure & iterate | [9 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [7 skills](#measure--iterate--supporting) |
 
 ## Trial-native skills
 
@@ -328,6 +328,8 @@ Use these for one part of a test. Confirm trial support separately before publis
   Jake Schincariol · [Upstream setup](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/README.md) · [MIT](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
 - **[Inrō Monthly Client Report](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/monthly-client-report/SKILL.md)** — Check what a reported conversion counts. Separate link clicks from confirmed bookings. Keep monthly totals at account level unless a record connects an outcome to the trial. An authorized Inrō connector for the client or a partner connection with the right account selected. Coverage depends on the connected services.<br>
   Inrō · [Upstream setup](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/README.md) · [MIT](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/LICENSE)
+- **[Instagram Weekly Report](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/skills/instagram-weekly-report/SKILL.md)** — Match known trial IDs to the report before comparing Reels of the same age. The skill reports missing data explicitly. Check which platform each view count covers. Node.js 22+, the Instagram MCP server and a professional account with insights access. Use the reader preset and select the account explicitly.<br>
+  Ivan Baev · [Upstream setup](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/README.md) · [MIT](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/LICENSE)
 - **[Otto Reel Diagnosis](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/skills/reel-diagnosis/SKILL.md)** — Check watch-time units and skip-rate scale before comparing trial exports from different tools. Otto MCP with Instagram access. Filter the baseline to matched trial observations before comparing.<br>
   Otto Webmaster · [Upstream setup](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/README.md) · [MIT](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/LICENSE)
 - **[Supermetrics Instagram Analytics](https://github.com/supermetrics-public/claude-marketing-plugin/blob/9a2cf968cbddbbb663584d09f9e16ac875eba71c/plugins/supermetrics-marketing/skills/instagram/SKILL.md)** — Read skip rate alongside watch time for known trial IDs. Bring placement labels from a separate ledger. Authorized Supermetrics connection to Instagram Insights. Verify plan and field availability.<br>
