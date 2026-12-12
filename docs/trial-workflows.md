@@ -9,7 +9,7 @@ Decide what you want to learn before choosing an editor or a publishing service.
 - **Drafts** · [Start from Threads](#turn-a-threads-question-into-a-reel) · [Choose the opening](#test-one-opening) · [Count distinct lines](#how-many-distinct-openings-did-you-make) · [Check text on screen](#inspect-the-text-in-the-export) · [Review captions](#can-a-viewer-read-the-captions) · [Review a translation](#review-an-opening-in-another-language) · [Verify delivery](#verify-the-delivered-video) · [Check sound](#does-the-sound-still-match)
 - **Client work** · [Count deliverables](#what-did-the-creator-agree-to-deliver) · [Check a sponsorship](#review-a-sponsored-trial) · [Find a second post](#will-this-create-another-post)
 - **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
-- **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Refused trials](#what-happens-if-a-trial-is-refused) · [Interrupted uploads](#resume-an-interrupted-upload) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
+- **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Pending or blocked](#is-the-trial-blocked-or-still-pending) · [Refused trials](#what-happens-if-a-trial-is-refused) · [Interrupted uploads](#resume-an-interrupted-upload) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
 - **Reports** · [Identify trials](#identify-the-trial-before-ranking-it) · [Choose a comparison group](#choose-the-comparison-group) · [Inspect imported data](#check-the-imported-numbers)
 - **Results** · [Check time zones](#check-the-review-clock) · [Compare equal ages](#example-with-staggered-posts) · [Separate platform totals](#separate-platform-totals) · [Check the deciding metric](#which-metric-picked-the-winner) · [Compare follows](#which-opening-earned-more-follows) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check a changed link](#did-the-profile-link-change) · [Check performance after sharing](#did-a-strong-trial-carry-over)
 
@@ -227,12 +227,25 @@ OpenQuok’s [field table](https://github.com/Ratimon/openquok-monorepo/blob/22c
 
 **Inspect error handling.** In one [third-party publishing script](https://github.com/bnelce/dark-business-os/blob/2eae1d29a8ac37e284215c99a1fa9a74c16df58b/scripts/reels/publicar.js), an eligibility error can trigger a second request for a regular Reel. For a trial-only request, stop on rejection and preserve the original draft. Confirm the actual outcome before retrying. This is a caution about that script, not a recommendation to install it.
 
+### Is the trial blocked or still pending?
+
+| Evidence | What to record | Next check |
+| --- | --- | --- |
+| A spinning progress indicator with no error, as in [an upload that never finished](https://www.reddit.com/r/InstagramMarketing/comments/1yh02pa/trial_reels_is_not_working/) | Delivery unknown | Check for a live post and a pending job before trying again. A hang alone cannot establish a quota. |
+| The provider explicitly rejects trial eligibility | Account, connection type, time and complete error | Check access on that account. A visible switch in [Metricool Trial Reels](https://github.com/ewaewianda/claude-skills/blob/02bf5c6337beb93aeefc17aa506b11c2318cf0c7/trial-reels/SKILL.md) is insufficient. |
+| An explicit trial publishing limit | Affected account, failed target and outstanding jobs | Hold affected trials. Avoid promising a midnight reset. [Metricool’s publishing guide](https://help.metricool.com/how-to-publish-instagram-trial-reels-in-metricool-q27tj) says the allowance can change and a block can exceed 24 hours. |
+| A generic failure | Provider timeline, any existing media ID and planned retries | Check whether the tool retries or changes distribution automatically. Reconcile the first attempt before creating a new one. |
+
+The [Metricool error guide](https://help.metricool.com/instagram-posting-errors-troubleshooting-fkhpc) distinguishes the two explicit refusals. Remove access tokens and private media URLs before sharing diagnostic records.
+
 ### What happens if a trial is refused?
 
 If the creator approves **trial distribution only**, choose a route that stops on failure. Check the exact account, saved job and product version. Providers describe different outcomes.
 
 | Route | Documented response | Review before proceeding |
 | --- | --- | --- |
+| [Autoposter](https://theautoposter.ai/help/common-errors) | The provider documents a standard Reel by default at the trial limit. Workspace alternatives include holding the post or leaving it unpublished. | Inspect pending jobs and the timeline for an automatic retry or change of audience. |
+| [MB Suite changelog](https://developers.mb-suite.com/es/changelog) | Its November 2026 entry describes an immediate failure for the specific unavailable-trial error. | Check the reason on the Instagram job. Inspect the saved settings again after any update. |
 | [Post Socials](https://post-socials.com/docs/scheduling/instagram-trial-reels) | A refusal leaves the post unpublished. A scheduled or queued item can be retried as an ordinary Reel. | That retry changes the audience. Get separate approval. |
 | [Tebar](https://docs.tebar.app/en/changelog/) | The Instagram target distinguishes unavailable trials from a trial limit. | Keep the error code. Check other targets independently. |
 | [Kobu](https://usekobu.com/blog/instagram-trial-reels) | After the eligibility error, a button offers an ordinary Reel about a minute later. | Treat the button as a publishing action. |
@@ -240,6 +253,8 @@ If the creator approves **trial distribution only**, choose a route that stops o
 | [Postzee 4.3.2 settings](https://github.com/Zee-Labs/postzee-skill/blob/f86a829b2e899a1df60ec3993481c7bb3b378b0f/skills/postzee/reference/platform-settings.md) | `fail` is the documented default. `publish_normal` permits ordinary posting instead. | Confirm the saved fallback. Keep the graduation choice separate. |
 
 In Postzee, exclude `NOT_ELIGIBLE`, `UNAVAILABLE` and `PUBLISHED_AS_NORMAL` from trial results. The last status describes an ordinary post. Missing status calls for a check against the publication record. For manual sharing, the creator shares in Instagram. `POSTZEE_MARK_TRIAL_SHARED` records their confirmation.
+
+**Check the next job too.** The [Foldville poster](https://github.com/ecomfold/foldville-instagram/blob/b2c043652cba1b0c521216a2235efbec13e954c8/poster.py) remembers a prior eligibility refusal. In its code, the default fallback attempts ordinary posting during the waiting period. The `skip` setting instead omits the item. With the default interval, exactly 20 hours still falls inside the hold. One second later a trial can be attempted again. This is the script’s clock, not a prediction of when Instagram will accept a trial. Its test run uses fresh state and can prepare a remote container, so it may disagree with a live queue.
 
 **Review side effects before installation.** Postzee’s [setup guide](https://github.com/Zee-Labs/postzee-skill/blob/f86a829b2e899a1df60ec3993481c7bb3b378b0f/README.md) describes uploading supplied images. The Short-Form Content Agent’s [README](https://github.com/cudam321/shortform-content-agent/blob/74a8ce0eae2b5e348b7eb29a285edeb17463d08e/README.md) and [exclusion list](https://github.com/cudam321/shortform-content-agent/blob/74a8ce0eae2b5e348b7eb29a285edeb17463d08e/.gitignore) keep runtime state private, but its trial skill instructs a Git push. Omit that step and keep account records, media links and credentials out of shared repositories.
 

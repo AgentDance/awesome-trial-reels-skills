@@ -114,6 +114,7 @@ def render(rows,view):
                nav(['Trial-native skills','Trial-aware skills','Supporting skills','Workflow','Platform references']),
                f"**{len(skills)} skills · {levels['native']} trial-native · {levels['aware']} trial-aware · {levels['supporting']} supporting** across {len({r['repo'] for r in skills})} upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills]({WIDE}).",
                '**Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)',
+               '**Troubleshooting** · [Upload stuck or refused](docs/trial-workflows.md#is-the-trial-blocked-or-still-pending) · [Unexpected second post](docs/trial-workflows.md#will-this-create-another-post) · [Views disagree](docs/trial-workflows.md#separate-platform-totals) · [Follow rates disagree](docs/trial-workflows.md#which-opening-earned-more-follows)',
                '**Before posting variants** · Compare drafts first. If Instagram flags a version, [pause the comparison](docs/trial-workflows.md#check-for-distribution-warnings). Matching edits cannot guarantee equal distribution.',
                '**For skill authors** · [Adapt an existing project](docs/skill-ideas.md#projects-to-adapt) · [Explore requested capabilities](docs/skill-ideas.md#skill-briefs). These design notes are separate from the skill count.']
         parts.extend(trial_sections(skills))
