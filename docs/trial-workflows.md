@@ -8,9 +8,9 @@ Decide what you want to learn before choosing an editor or a publishing service.
 
 - **Drafts** · [Start from Threads](#turn-a-threads-question-into-a-reel) · [Choose the opening](#test-one-opening) · [Diagnose the opening](#which-part-of-the-opening-needs-work) · [Count distinct lines](#how-many-distinct-openings-did-you-make) · [Check text on screen](#inspect-the-text-in-the-export) · [Review captions](#can-a-viewer-read-the-captions) · [Review a translation](#review-an-opening-in-another-language) · [Verify delivery](#verify-the-delivered-video) · [Check sound](#does-the-sound-still-match)
 - **Client work** · [Count deliverables](#what-did-the-creator-agree-to-deliver) · [Check agreed placement](#does-a-trial-count-toward-a-brand-brief) · [Check a sponsorship](#review-a-sponsored-trial) · [Find a second post](#will-this-create-another-post) · [Check a changed date](#why-does-the-date-look-new)
-- **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Inspect Zapier or n8n](#does-the-automation-request-a-trial) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
+- **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Inspect Zapier or n8n](#does-the-automation-request-a-trial) · [Review a time change](#which-clock-does-a-rescheduled-trial-use) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
 - **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Pending or blocked](#is-the-trial-blocked-or-still-pending) · [Refused trials](#what-happens-if-a-trial-is-refused) · [Interrupted uploads](#resume-an-interrupted-upload) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
-- **Reports** · [First trial](#is-my-first-trial-doing-well) · [Identify trials](#identify-the-trial-before-ranking-it) · [Choose a comparison group](#choose-the-comparison-group) · [Check the baseline](#does-todays-trial-change-its-own-baseline) · [Inspect imported data](#check-the-imported-numbers)
+- **Reports** · [First trial](#is-my-first-trial-doing-well) · [Identify trials](#identify-the-trial-before-ranking-it) · [Choose a comparison group](#choose-the-comparison-group) · [Check the baseline](#does-todays-trial-change-its-own-baseline) · [Zero or dash](#why-does-a-scheduled-trial-show-zero-or-a-dash) · [Inspect imported data](#check-the-imported-numbers)
 - **Results** · [Check time zones](#check-the-review-clock) · [Compare equal ages](#example-with-staggered-posts) · [Separate platform totals](#separate-platform-totals) · [Check the deciding metric](#which-metric-picked-the-winner) · [Compare follows](#which-opening-earned-more-follows) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check a changed link](#did-the-profile-link-change) · [Check performance after sharing](#did-a-strong-trial-carry-over)
 
 ## Check for distribution warnings
@@ -284,6 +284,7 @@ If the creator approves **trial distribution only**, choose a route that stops o
 
 | Route | Documented response | Review before proceeding |
 | --- | --- | --- |
+| [Uplika’s help page](https://uplika.com/en/docs/help) and [error reference](https://uplika.com/en/docs/errors) | An invalid mode is rejected. After an eligibility refusal, the provider says retrying keeps the same trial setting. | Check the refusal date, how many trials are still queued for the affected account and the earliest slot. Keep the original audience unless the creator approves a change. |
 | [Autoposter](https://theautoposter.ai/help/common-errors) | The provider documents a standard Reel by default at the trial limit. Workspace alternatives include holding the post or leaving it unpublished. | Inspect pending jobs and the timeline for an automatic retry or change of audience. |
 | [MB Suite changelog](https://developers.mb-suite.com/es/changelog) | Its November 2026 entry describes an immediate failure for the specific unavailable-trial error. | Check the reason on the Instagram job. Inspect the saved settings again after any update. |
 | [Post Socials](https://post-socials.com/docs/scheduling/instagram-trial-reels) | A refusal leaves the post unpublished. A scheduled or queued item can be retried as an ordinary Reel. | That retry changes the audience. Get separate approval. |
@@ -297,6 +298,21 @@ In Postzee, exclude `NOT_ELIGIBLE`, `UNAVAILABLE` and `PUBLISHED_AS_NORMAL` from
 **Check the next job too.** The [Foldville poster](https://github.com/ecomfold/foldville-instagram/blob/b2c043652cba1b0c521216a2235efbec13e954c8/poster.py) remembers a prior eligibility refusal. In its code, the default fallback attempts ordinary posting during the waiting period. The `skip` setting instead omits the item. With the default interval, exactly 20 hours still falls inside the hold. One second later a trial can be attempted again. This is the script’s clock, not a prediction of when Instagram will accept a trial. Its test run uses fresh state and can prepare a remote container, so it may disagree with a live queue.
 
 **Review side effects before installation.** Postzee’s [setup guide](https://github.com/Zee-Labs/postzee-skill/blob/f86a829b2e899a1df60ec3993481c7bb3b378b0f/README.md) describes uploading supplied images. The Short-Form Content Agent’s [README](https://github.com/cudam321/shortform-content-agent/blob/74a8ce0eae2b5e348b7eb29a285edeb17463d08e/README.md) and [exclusion list](https://github.com/cudam321/shortform-content-agent/blob/74a8ce0eae2b5e348b7eb29a285edeb17463d08e/.gitignore) keep runtime state private, but its trial skill instructs a Git push. Omit that step and keep account records, media links and credentials out of shared repositories.
+
+### Which clock does a rescheduled trial use?
+
+In [RecurPost’s OpenAPI document](https://apidev.recurpost.com/recurpost_api.json) and its [API reference](https://apidev.recurpost.com/), the same time without an offset can mean different things. Check the operation before approving the new slot.
+
+| Operation | Where trial mode is set | How a time without an offset is interpreted |
+| --- | --- | --- |
+| Save a draft (`draft_save`) | For a Reel, `in_trial_reel` takes `manual` or `performance` | No publication time needed |
+| Schedule that draft (`draft_schedule`) | Revalidates stored content for every account row | Each social account’s zone, falling back to the workspace owner’s zone |
+| Edit the queue item (`queue_post_update`) | The request schema includes `in_trial_reel`. Check the saved item after editing. | Workspace owner’s zone |
+| Retry a failed item (`post_retry`) | Uses the stored content. Omitting the time requests immediate publication. | Social account’s zone |
+
+**Example.** At 09:00 on June 2, 2027, a Shanghai account uses 01:00 UTC. The same wall time for a Los Angeles workspace owner is 16:00 UTC. A move can shift the trial by 15 hours. For a single intended instant, include the offset and compare the resulting UTC times. If each account should post at its own 09:00, verify each row separately.
+
+Both scheduling and retry errors can mention `in_trial_reel` even though their JSON request schemas omit it. Inspect the stored content before attempting a correction. The [web guide](https://knowledgebase.recurpost.com/instagram-trial-reels/) distinguishes editing before publication from changing an already sent Reel.
 
 ### Keep approval tied to the scheduled version
 
@@ -524,6 +540,19 @@ For a regular-post baseline, [Buzzfy Instagram Audit](https://github.com/Buzzfy/
 **Example for New York.** A Reel posted at 18:00 on March 7, 2026 reaches 24 hours at 19:00 on March 8. Checking at 18:00 would capture only 23 hours. The opposite happens on October 31. An 18:00 post reaches 24 hours at 17:00 on November 1.
 
 For a manual record, [Trial Reels Test Tracker](https://viewerboosts.com/tools/instagram/trial-reels-test-tracker/) lets you leave an unavailable result blank. With [knit.bio Trial Bench](https://knit.bio/instagram/trial-reels), label the variable and version consistently. Compare a question opening with a demonstration opening only when the test is about opening style. Group caption changes separately.
+
+### Why does a scheduled trial show zero or a dash?
+
+Creators have reported [a dash or zero after scheduling](https://www.reddit.com/r/InstagramMarketing/comments/1w13djw/scheduled_trial_reels_getting_0_views/) and [a changed notification and a missing trial entry](https://www.reddit.com/r/InstagramMarketing/comments/1t0q6zl/trial_reel_glitch/). These reports describe what appeared on screen. They do not establish a cause.
+
+| Evidence | Record | Next check |
+| --- | --- | --- |
+| A confirmed trial displays `0` | Zero at that observation time | Keep the next reading separately. Rates per view are undefined at zero. |
+| The count shows `-` or is blank | Missing, with the original display value | Check the same metric and post again. Leave this cell out of numeric summaries. |
+| The trial list is empty or the notification changed | Distribution unresolved | Verify the account, media ID, pending job and Instagram status before rating the edit or trying again. |
+| Only a scheduled time is available | Publication unconfirmed | Do not start the observation clock at the planned time. |
+
+For [a creator comparing posting routes](https://www.reddit.com/r/InstagramMarketing/comments/1tpnpx0/trial_reels_posted_scheduled_in_app_vs_scheduled/), keep editor, publishing tool and delivery method in separate columns. A video edited in Edits can still be scheduled in Instagram. If the publishing route, timing and creative all changed, the difference cannot isolate the effect of scheduling.
 
 ### Check the imported numbers
 
