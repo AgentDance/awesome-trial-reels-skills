@@ -87,6 +87,7 @@ Read the Instagram destination back from the saved job when the provider exposes
 
 | Skill | Provider-specific setting | Common mistake |
 | --- | --- | --- |
+| [Aghost](https://github.com/Thinking-Sound-Lab/aghost/blob/18d830adbd4b1ca9c70c91cab6ebeedf6a201392/packages/api/src/mcp/skills/aghost/SKILL.md) | Use one video with `trialReel.graduationStrategy` set to `manual` or `automatic`. | Sending `trialReel: null` during an edit to a waiting trial. The [Aghost update tests](https://github.com/Thinking-Sound-Lab/aghost/blob/18d830adbd4b1ca9c70c91cab6ebeedf6a201392/packages/api/src/__tests__/scheduled-posts.integration.test.ts) show that this clears the trial setting. |
 | [BulkPublish Video Publishing](https://github.com/bulkpublish/bulkpublish-ai-toolkit/blob/ae38ca4645390ba5e1c7a9004413ac10bab81a9a/skills/video-publishing/SKILL.md) | Select `reel` or `feed_video` and enable `trialReel` for Instagram. Its [Instagram reference](https://www.bulkpublish.com/instagram-api/) lists `manual` and `auto`. | Setting only `graduationStrategy` or hiding a regular Reel from the feed |
 | [Bolta](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/skills/bolta/SKILL.md) | Its [Instagram settings](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/skills/bolta/references/post-settings-instagram.md) require a single video in `REELS` and a network-level trial flag | Assuming a misspelled strategy is rejected. The reference says it falls back to manual. |
 | [VibeSchedule CLI](https://github.com/vibelabsdotto/vibeschedule/blob/d7bf462d10606e0a41a0fae22be9a2cb78f3624a/apps/cli/SKILL.md) | The [Instagram target](https://github.com/vibelabsdotto/vibeschedule/blob/d7bf462d10606e0a41a0fae22be9a2cb78f3624a/apps/cli/PLATFORM_SETTINGS.md) accepts `trial_reel_type` set to `manual` or `performance` | Using `--manual`, which asks a person to publish the post |
@@ -111,6 +112,22 @@ Record **scheduled**, **published as a trial** and **shared with everyone** sepa
 | --- | --- | --- |
 | Can this tool publish a trial? | Antwork’s [capability response](https://github.com/polynode-co/antwork/blob/8bddcbd17475ba0f0e93b0a1dfd62b821048ac8c/agent-service/app/mcp/missing_capability_answers.py) at this revision explicitly excludes trial publishing. Its [test for a combined request](https://github.com/polynode-co/antwork/blob/8bddcbd17475ba0f0e93b0a1dfd62b821048ac8c/agent-service/tests/mcp/test_missing_capability_answers.py) still returns an answer about analytics. | Keep the trial unpublished. Offer a native handoff. Check reporting access separately for the actual media ID. |
 | Did the setting reach the publisher? | [Delulu Social](https://github.com/opcodehq/delulu/blob/77e67a555346bbe78338bff48d9e9eb990c2dae6/skills/manage-social-publishing/SKILL.md) has a [request test](https://github.com/opcodehq/delulu/blob/77e67a555346bbe78338bff48d9e9eb990c2dae6/packages/connections/src/platforms/instagram/instagram.test.ts) for trial parameters and versioned publishing calls. A [past repair](https://github.com/opcodehq/delulu/pull/250) changed the publishing route. | Check the installed version and actual saved request. Passing a local test cannot confirm Instagram delivery. |
+
+**Check each interface separately.** The [OpusClip calendar](https://www.opus.pro/calendar) lists Instagram Reels. Its [MCP overview](https://www.opus.pro/mcp) lists `schedule_publish`. Neither page establishes a trial option. An [OpusClip feature request](https://opusclip.canny.io/feature-requests/p/instagram-trial-reels) asks for it on both surfaces. Keep that capability unverified until the chosen interface shows an explicit trial setting. HighLevel’s [Share to Feed control](https://ideas.gohighlevel.com/changelog/instagram-reels-share-to-feed-toggle) documents profile placement, a separate choice.
+
+### Keep approval tied to the scheduled version
+
+Keep one review record for the account, export ID, caption, cover, time with zone, placement and graduation setting. Compare that record with the saved post before relying on approval. The following checks come from different products. Apply each only to its documented route.
+
+| Event | Decision |
+| --- | --- |
+| Someone approves a media file. | Check what drafts that event creates. [Clipflow’s automation recipes](https://www.clipflow.co/help/automations/automation-recipes) use separate trial and feed conditions. An unlabelled file needs a decision. Check for existing drafts before approving the same file again. |
+| A scheduled trial moves to a different time. | In [Aghost](https://github.com/Thinking-Sound-Lab/aghost/blob/18d830adbd4b1ca9c70c91cab6ebeedf6a201392/packages/api/src/mcp/skills/aghost/SKILL.md), omit `trialReel` to preserve it on update. Read back the new time and mode. An absent field in the response leaves the mode unverified. |
+| A reviewer changes the distribution choice. | [ShipContent](https://mcp.shipcontent.com/docs/channels/instagram) includes the trial value in the reviewed version. A change after approval invalidates it. Recheck the affected version and request a new decision. |
+| A pending post gets a new slot. | [OmniSocials](https://github.com/OmniSocials/omnisocials-agent-skills/blob/852049c74c8071543ff615d53f790dd37ff31cb2/skills/omnisocials/SKILL.md) documents that changing the schedule alone can leave a pending review pending. Read the reviewer’s note and current state before proceeding. |
+| An approved file is replaced. | The [AttentionOS batch service](https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/modules/trial-reels/src/service.ts) checks file hashes and a human decision. Hold a changed file for review. A dry run is only a preview. |
+
+**Worked edit.** A trial at 13:00 with manual sharing moves to 15:00 in the same time zone. If the new record says regular Reel, hold it. If it still says manual trial, confirm that the time change is covered by the approval and that no other live job remains for 13:00.
 
 ### Verify the cover and soundtrack
 

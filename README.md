@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**128 skills · 73 trial-native · 33 trial-aware · 22 supporting** across 113 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**129 skills · 74 trial-native · 33 trial-aware · 22 supporting** across 114 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -18,7 +18,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 | --- | --- | --- | --- |
 | Plan & design trials | [8 skills](#plan--design-trials) | [11 skills](#plan--design-trials--trial-aware) | [4 skills](#plan--design-trials--supporting) |
 | Prepare variants | [14 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [12 skills](#prepare-variants--supporting) |
-| Publish trials | [42 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [1 skill](#publish-trials--supporting) |
+| Publish trials | [43 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [1 skill](#publish-trials--supporting) |
 | Measure & iterate | [9 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [5 skills](#measure--iterate--supporting) |
 
 ## Trial-native skills
@@ -81,6 +81,8 @@ These skills implement a trial setting, create trial variants or use trial resul
   Nasser Al-Ostath · [Upstream setup](https://github.com/artisanv/200bps-publish/blob/8e7eb4bff303ff6a18c707cc8dfe2cde408fd098/README.en.md) · [Custom terms (MIT with brand notice)](https://github.com/artisanv/200bps-publish/blob/8e7eb4bff303ff6a18c707cc8dfe2cde408fd098/LICENSE)
 - **[AdaptlyPost](https://github.com/adaptlypost/agent/blob/8e06b36a49e102cba5c5f0c98b516f5751439daa/skills/adaptlypost/SKILL.md)** — Send the trial setting in the Instagram API body and inspect the result for that target if a multi-platform request partially fails. AdaptlyPost API token and connected account. The pinned skill says its CLI flags alone cannot set trial mode.<br>
   AdaptlyPost · [Upstream setup](https://github.com/adaptlypost/agent/blob/8e06b36a49e102cba5c5f0c98b516f5751439daa/README.md) · [MIT](https://github.com/adaptlypost/agent/blob/8e06b36a49e102cba5c5f0c98b516f5751439daa/LICENSE)
+- **[Aghost](https://github.com/Thinking-Sound-Lab/aghost/blob/18d830adbd4b1ca9c70c91cab6ebeedf6a201392/packages/api/src/mcp/skills/aghost/SKILL.md)** — Schedule one video with trialReel set to manual or automatic graduation. On a waiting post, omitting trialReel preserves the setting while an explicit null clears it. Recheck the saved mode after edits. Aghost plan, an Instagram account and authenticated MCP access. Use the configured endpoint. Workspace keys grant broad access.<br>
+  Thinking Sound Lab · [Upstream setup](https://github.com/Thinking-Sound-Lab/aghost/blob/18d830adbd4b1ca9c70c91cab6ebeedf6a201392/README.md) · license unconfirmed
 - **[AI Social Media Publisher](https://github.com/Blackhawkup/social-upload-skil/blob/a30089ab2846790ee6356e9102453c1e2fd5e759/skill/social-media-publisher/SKILL.md)** — Distinguish manual trials from ordinary Reels-tab visibility before handing a video to the local publisher. Confirm the selected Instagram account. Node 22+, FFmpeg, ffprobe, Meta authorization and media staging. Review the OS-specific credential setup.<br>
   Blackhawkup · [Upstream setup](https://github.com/Blackhawkup/social-upload-skil/blob/a30089ab2846790ee6356e9102453c1e2fd5e759/README.md) · [MIT](https://github.com/Blackhawkup/social-upload-skil/blob/a30089ab2846790ee6356e9102453c1e2fd5e759/LICENSE)
 - **[Bolta](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/skills/bolta/SKILL.md)** — Review the Instagram draft after a batch import. The trial setting needs one video and Reel format. Confirm the effective sharing strategy after saving. Bolta MCP, browser sign-in and the intended workspace. Trial settings apply to the Instagram network on a post.<br>

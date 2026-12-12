@@ -4481,6 +4481,41 @@
         "checked_at": "2026-12-12T16:01:15.867139+00:00",
         "default_branch": "main"
       }
+    },
+    {
+      "id": "Thinking-Sound-Lab/aghost/packages/api/src/mcp/skills/aghost/SKILL.md",
+      "canonical_id": "Thinking-Sound-Lab/aghost/packages/api/src/mcp/skills/aghost/SKILL.md",
+      "name": "Aghost",
+      "repo": "Thinking-Sound-Lab/aghost",
+      "author": "Thinking Sound Lab",
+      "family": "thinking-sound-lab",
+      "kind": "agent-skill",
+      "origin": "external",
+      "skill_path": "packages/api/src/mcp/skills/aghost/SKILL.md",
+      "source_url": "https://github.com/Thinking-Sound-Lab/aghost/blob/18d830adbd4b1ca9c70c91cab6ebeedf6a201392/packages/api/src/mcp/skills/aghost/SKILL.md",
+      "install_url": "https://github.com/Thinking-Sound-Lab/aghost/blob/18d830adbd4b1ca9c70c91cab6ebeedf6a201392/README.md",
+      "wide_category": "Publishing & scheduling",
+      "trial_level": "native",
+      "trial_stage": "Publish trials",
+      "trial_reason": "Schedule one video with trialReel set to manual or automatic graduation. On a waiting post, omitting trialReel preserves the setting while an explicit null clears it. Recheck the saved mode after edits.",
+      "summary": "Schedule one video with trialReel set to manual or automatic graduation. On a waiting post, omitting trialReel preserves the setting while an explicit null clears it. Recheck the saved mode after edits.",
+      "requirements": "Aghost plan, an Instagram account and authenticated MCP access. Use the configured endpoint. Workspace keys grant broad access.",
+      "notes": "No root license file found at the pinned revision. Check terms with the author before reuse.",
+      "license": "Unconfirmed",
+      "license_url": null,
+      "distribution": "link_only",
+      "state": "listed",
+      "runtime_status": "not_tested",
+      "reviewer": "AgentDance directory editorial review (Codex)",
+      "checked_at": "2026-12-12",
+      "reviewed_at": "2026-12-12",
+      "evidence": {
+        "url": "https://github.com/Thinking-Sound-Lab/aghost/blob/18d830adbd4b1ca9c70c91cab6ebeedf6a201392/packages/api/src/mcp/skills/aghost/SKILL.md",
+        "blob_sha": "f9c6fab78f3d7ebe28a90abb1e5d88078a3d15d9",
+        "pinned_ref": "18d830adbd4b1ca9c70c91cab6ebeedf6a201392",
+        "checked_at": "2026-12-12T16:44:49.232097+00:00",
+        "default_branch": "main"
+      }
     }
   ]
 }
