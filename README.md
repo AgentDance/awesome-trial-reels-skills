@@ -6,18 +6,27 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**56 trial-native · 22 trial-aware · 13 supporting** across 78 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**100 skills · 61 trial-native · 26 trial-aware · 13 supporting** across 87 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
 **For skill authors** · [Adapt an existing project](docs/skill-ideas.md#projects-to-adapt) · [Explore requested capabilities](docs/skill-ideas.md#skill-briefs). These design notes are separate from the skill count.
 
+| Stage | Trial-native | Trial-aware | Supporting |
+| --- | --- | --- | --- |
+| Plan & design trials | [8 skills](#plan--design-trials) | [9 skills](#plan--design-trials--trial-aware) | [1 skill](#plan--design-trials--supporting) |
+| Prepare variants | [11 skills](#prepare-variants) | [9 skills](#prepare-variants--trial-aware) | [8 skills](#prepare-variants--supporting) |
+| Publish trials | [33 skills](#publish-trials) | [3 skills](#publish-trials--trial-aware) | [1 skill](#publish-trials--supporting) |
+| Measure & iterate | [9 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [3 skills](#measure--iterate--supporting) |
+
 ## Trial-native skills
 
-These sources implement a trial setting, create specifically designed trial variants, or make decisions from trial observations. Choose by the stage you need.
+These skills implement a trial setting, create trial variants or use trial results to guide a decision.
 
 ### Plan & design trials
 
+- **[Broomva Reel Loop](https://github.com/broomva/skills/blob/e0e08fec14a0c8749f1e3a5762e487857966f234/skills/video/reel-loop/SKILL.md)** — Use the local winner report to plan a new opening, grade or crop. The script excludes marked trials from the regular-post median. Review the sharing strategy on every proposed variant. Python 3 and a labeled post export for planning. The wider workflow uses companion skills, Meta access and explicit approval of the rendered file.<br>
+  Carlos D. Escobar-Valbuena · [Upstream setup](https://github.com/broomva/skills/blob/e0e08fec14a0c8749f1e3a5762e487857966f234/README.md) · [MIT](https://github.com/broomva/skills/blob/e0e08fec14a0c8749f1e3a5762e487857966f234/LICENSE)
 - **[Claudia Growth Experiments](https://github.com/claudia-onchain/Claudia-Skills/blob/42eb2195e6dfb90ea72775b872a6ef7e07add6b3/skills/grow/growth-experiments/SKILL.md)** — Write the decision rule for a pair of trial openings and repeat the comparison on another clip. Treat results as directional because distribution can differ. Past post data and Insights. The optional local calculator needs Node 20+. Post the trials manually.<br>
   Claudia contributors · [Upstream setup](https://github.com/claudia-onchain/Claudia-Skills/blob/42eb2195e6dfb90ea72775b872a6ef7e07add6b3/README.md) · [MIT](https://github.com/claudia-onchain/Claudia-Skills/blob/42eb2195e6dfb90ea72775b872a6ef7e07add6b3/LICENSE)
 - **[CP Hook (Russian)](https://github.com/imMeeto/midi-skills/blob/8683dd9c8022b84c081647ca71a498b0e17ea552/skills/cp-hook/SKILL.md)** — Pair a curiosity opener with a proof or constraint opener. Keep the composition, sound and editing fixed while testing the first spoken line. A premise, audience and factual material for both opening lines. Check trial access in the app.<br>
@@ -78,6 +87,8 @@ These sources implement a trial setting, create specifically designed trial vari
   Henrisoho · [Upstream setup](https://github.com/Henrisoho/henri-gram/blob/b5d9dfaecd26880d1c0ff764a7a3ad69c23f9776/README.md) · [MIT](https://github.com/Henrisoho/henri-gram/blob/b5d9dfaecd26880d1c0ff764a7a3ad69c23f9776/LICENSE)
 - **[Hermoso Instagram](https://github.com/hermoso-ai/hermoso/blob/74d7e24d40f72a4be4cf1b89eec34d250f911764/skills/hermoso-instagram/SKILL.md)** — Choose a graduation strategy when scheduling a Reel through Hermoso’s Instagram connector. Hermoso CLI and an authorized account. The connector also has messaging and other write capabilities.<br>
   Hermoso · [Upstream setup](https://github.com/hermoso-ai/hermoso/blob/74d7e24d40f72a4be4cf1b89eec34d250f911764/README.md) · [MIT for the CLI and skills (upstream README)](https://github.com/hermoso-ai/hermoso/blob/74d7e24d40f72a4be4cf1b89eec34d250f911764/README.md)
+- **[HookMyApp Integration](https://github.com/hookmyapp/agent-skills/blob/6d308015aba9c7e53ab9fac85695e0e593575527/skills/integrate-hookmyapp/SKILL.md)** — Check the trial setting against the chosen interface. The REST guide and MCP reference use different field names and strategy values. Connected HookMyApp channel. CLI use needs Node 20+ and npm. The root license and skill metadata disagree. Confirm terms before reuse.<br>
+  HookMyApp · [Upstream setup](https://github.com/hookmyapp/agent-skills/blob/6d308015aba9c7e53ab9fac85695e0e593575527/README.md) · [MIT at root, Apache-2.0 in skill](https://github.com/hookmyapp/agent-skills/blob/6d308015aba9c7e53ab9fac85695e0e593575527/LICENSE)
 - **[IG Publish](https://github.com/postzen-dev/instagram-agent-skill/blob/b345e91bdf1c16d5f1c2d57c238d9cfbfb9d5786/skills/ig-publish/SKILL.md)** — Build an Instagram Reel publication with manual or performance-based graduation and check the returned post status. PostZen MCP and account authorization. A write-capable extension of Jake Schincariol’s suite.<br>
   PostZen, extending Jake Schincariol’s suite · [Upstream setup](https://github.com/postzen-dev/instagram-agent-skill/blob/b345e91bdf1c16d5f1c2d57c238d9cfbfb9d5786/README.md) · [MIT](https://github.com/postzen-dev/instagram-agent-skill/blob/b345e91bdf1c16d5f1c2d57c238d9cfbfb9d5786/LICENSE)
 - **[Inrō Client Post Scheduler](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/client-post-scheduler/SKILL.md)** — Review a client’s account, time zone and trial label on an approval card before setting the strategy at creation. Inrō connector, eligible plan and publishing permission for each client. Without access, prepare a manual handoff.<br>
@@ -94,10 +105,14 @@ These sources implement a trial setting, create specifically designed trial vari
   OmniSocials · [Upstream setup](https://github.com/OmniSocials/omnisocials-agent-skills/blob/852049c74c8071543ff615d53f790dd37ff31cb2/README.md) · [MIT](https://github.com/OmniSocials/omnisocials-agent-skills/blob/852049c74c8071543ff615d53f790dd37ff31cb2/LICENSE)
 - **[Post Bridge](https://github.com/post-bridge-hq/agent-mode/blob/fa84799d3baba7ace6788f32210179752b397a65/skills/post-bridge/SKILL.md)** — Set the trial flag and graduation option independently for Instagram. Check the target settings again before sending the draft. Post Bridge API key, connected account and CLI or API access. Confirm eligibility and limits with the provider.<br>
   Jack Friks · [Upstream setup](https://github.com/post-bridge-hq/agent-mode/blob/fa84799d3baba7ace6788f32210179752b397a65/README.md) · [MIT](https://github.com/post-bridge-hq/agent-mode/blob/fa84799d3baba7ace6788f32210179752b397a65/LICENSE)
+- **[Postemi CLI](https://github.com/norbertlevente/postemi-agent/blob/dc6654d01a48fddb10b557f6b8e9d19f8e0e4ff7/SKILL.md)** — Authorize the intended workspace and channels, select the Instagram trial flag and review the sharing strategy in the post confirmation. Postemi CLI and workspace login. Based on Postiz, with separate authentication and calendar access.<br>
+  Kiss Industries · [Upstream setup](https://github.com/norbertlevente/postemi-agent/blob/dc6654d01a48fddb10b557f6b8e9d19f8e0e4ff7/README.md) · [AGPL-3.0-or-later](https://github.com/norbertlevente/postemi-agent/blob/dc6654d01a48fddb10b557f6b8e9d19f8e0e4ff7/LICENSE)
 - **[PostFast](https://github.com/peturgeorgievv-factory/postfast-skills/blob/b44a325c09ee9b60b83ff7db38912872d55efac2/skills/postfast/SKILL.md)** — Check the Reel type and collaborator settings before scheduling. The repository includes a sample Instagram trial request. A connected Instagram profile and PostFast API key on an active plan or trial.<br>
   Petar Georgiev · [Upstream setup](https://github.com/peturgeorgievv-factory/postfast-skills/blob/b44a325c09ee9b60b83ff7db38912872d55efac2/README.md) · [MIT-0](https://github.com/peturgeorgievv-factory/postfast-skills/blob/b44a325c09ee9b60b83ff7db38912872d55efac2/LICENSE)
 - **[PostFast MCP Scheduling](https://github.com/peturgeorgievv-factory/postfast-mcp/blob/a3639d5d112e93d2b08ecbc6962353d708d6e3d5/skills/social-media-post/SKILL.md)** — Pass the trial strategy through the MCP scheduling tools and confirm the destination and time. Hosted PostFast with OAuth or a local server and API key. This is the connector workflow for the PostFast family.<br>
   Petar Georgiev · [Upstream setup](https://github.com/peturgeorgievv-factory/postfast-mcp/blob/a3639d5d112e93d2b08ecbc6962353d708d6e3d5/README.md) · [MIT](https://github.com/peturgeorgievv-factory/postfast-mcp/blob/a3639d5d112e93d2b08ecbc6962353d708d6e3d5/LICENSE)
+- **[Postiz Agent](https://github.com/gitroomhq/postiz-agent/blob/b31d76cbdbb1c1e2c9d81d814f5fa9f948c2dda7/SKILL.md)** — Look up the connected Instagram channel’s settings before scheduling. Pair the trial flag with the intended graduation strategy and check the returned post. Postiz CLI or connector, a connected channel and uploaded media. Consult provider settings for the exact fields.<br>
+  Nevo David · [Upstream setup](https://github.com/gitroomhq/postiz-agent/blob/b31d76cbdbb1c1e2c9d81d814f5fa9f948c2dda7/README.md) · [AGPL-3.0-or-later](https://github.com/gitroomhq/postiz-agent/blob/b31d76cbdbb1c1e2c9d81d814f5fa9f948c2dda7/LICENSE)
 - **[Postkey Schedule Posts](https://github.com/Rabbithole-llc/postkey-claude-plugin/blob/4bbf38731538bbdbb702cc667dd42cdecab0561c/skills/schedule-posts/SKILL.md)** — Use a library clip, add the requested trial option and review the exact preview before scheduling. Check each account’s result afterward. Postkey connector, authorized destination and uploaded file. Check weekly plan limits.<br>
   Rabbithole LLC · [Upstream setup](https://github.com/Rabbithole-llc/postkey-claude-plugin/blob/4bbf38731538bbdbb702cc667dd42cdecab0561c/README.md) · [MIT](https://github.com/Rabbithole-llc/postkey-claude-plugin/blob/4bbf38731538bbdbb702cc667dd42cdecab0561c/LICENSE)
 - **[PostPen](https://github.com/vikashsparxit/postpen-skill/blob/d1fa490242bbc17fcba604b139707175e665d754/skills/postpen/SKILL.md)** — Prepare one video as a Reel, set manual or automatic sharing and check that the destination can still publish. PostPen MCP, OAuth and a connected Instagram profile. Keep a draft if reconnection is needed.<br>
@@ -133,6 +148,8 @@ These sources implement a trial setting, create specifically designed trial vari
   jameselle · [Upstream setup](https://github.com/jameselle/hook-tester/blob/2747b625b91a0d45f0120fe80d907fe517909b49/README.md) · [MIT](https://github.com/jameselle/hook-tester/blob/2747b625b91a0d45f0120fe80d907fe517909b49/LICENSE)
 - **[Neuro Trials](https://github.com/kewinfuture/neuro-skills/blob/a9f40e7d21e7ea47a82373318a917650d380c83c/neuro-trials/SKILL.md)** — Review an opening round, collect two later snapshots and carry promising edits into a music or pacing test. The initial round can vary both words and first shot. Python and an Instagram token with publishing and Insights permissions. Minimum views are the author’s rule.<br>
   Kevin Ďurčík · [Upstream setup](https://github.com/kewinfuture/neuro-skills/blob/a9f40e7d21e7ea47a82373318a917650d380c83c/README.md) · [MIT](https://github.com/kewinfuture/neuro-skills/blob/a9f40e7d21e7ea47a82373318a917650d380c83c/LICENSE)
+- **[Postar e Medir (Portuguese)](https://github.com/autonom-ia/video-edit-autonomia/blob/ed33c133cd27727be377ca731caa7c9947a2e573/.agents/skills/postar-e-medir/SKILL.md)** — Compare three creator-supplied trial readings 72 hours after each individual post. Record an inconclusive result if too few qualify. Keep the selected winner out of the ordinary profile median. Estúdio de Reels on Mac or Windows, Claude Code or Codex and your own screenshots or metrics. Check the studio’s separate third-party credits.<br>
+  Autonom.ia · [Upstream setup](https://github.com/autonom-ia/video-edit-autonomia/blob/ed33c133cd27727be377ca731caa7c9947a2e573/README.md) · [MIT](https://github.com/autonom-ia/video-edit-autonomia/blob/ed33c133cd27727be377ca731caa7c9947a2e573/LICENSE)
 - **[Reel Loop](https://github.com/bagelunit/bagelunit-reel-kit/blob/42cbf840aca03fed71c038872c14985b3ac710bb/template/.claude/skills/reel-loop/SKILL.md)** — Turn a batch of mature trial results into one proposed change to the next cut, with an owner review between cycles. BagelUnit kit, Node and either connected Instagram Insights or the kit’s metrics CSV.<br>
   BagelUnit · [Upstream setup](https://github.com/bagelunit/bagelunit-reel-kit/blob/42cbf840aca03fed71c038872c14985b3ac710bb/README.md) · [see upstream terms](https://github.com/bagelunit/bagelunit-reel-kit/blob/42cbf840aca03fed71c038872c14985b3ac710bb/LICENSE)
 - **[Reel Scorecard](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/social/reel-scorecard/SKILL.md)** — Join a posting ledger to an analytics export and see which hook led on skip rate and watch time at comparable ages. CSV or Zernio analytics and a ledger with idea and hook IDs. The thresholds are the author’s defaults.<br>
@@ -142,10 +159,14 @@ These sources implement a trial setting, create specifically designed trial vari
 
 ## Trial-aware skills
 
-Broader skills with an explicit trial-testing step in their instructions.
+These broader skills include a specific trial step. Check which tasks need an operator or another service.
+
+### Plan & design trials — trial-aware
 
 - **[Claudia Reels Playbook](https://github.com/claudia-onchain/Claudia-Skills/blob/42eb2195e6dfb90ea72775b872a6ef7e07add6b3/skills/grow/instagram-reels-playbook/SKILL.md)** — Place the trial decision in a weekly calendar. Its worked example links a three-opening comparison to one wider release and a separate collaboration. Professional Instagram account, owned vertical media and an operator for the in-app steps. The wider playbook includes Threads.<br>
   Claudia contributors · [Upstream setup](https://github.com/claudia-onchain/Claudia-Skills/blob/42eb2195e6dfb90ea72775b872a6ef7e07add6b3/README.md) · [MIT](https://github.com/claudia-onchain/Claudia-Skills/blob/42eb2195e6dfb90ea72775b872a6ef7e07add6b3/LICENSE)
+- **[Hook Shortlist](https://github.com/alexgodlewski/ai-skills/blob/81702ef65aabdda8748d1821f596e3d5d44fe35f/claude/hook/SKILL.md)** — Choose two contrasting alternatives from the shortlist for a trial. Treat the writing score as an editorial preference until you have audience observations. Claude with the hook skill, a topic or a draft script.<br>
+  Alex Godlewski · [Upstream setup](https://github.com/alexgodlewski/ai-skills/blob/81702ef65aabdda8748d1821f596e3d5d44fe35f/README.md) · [MIT](https://github.com/alexgodlewski/ai-skills/blob/81702ef65aabdda8748d1821f596e3d5d44fe35f/LICENSE)
 - **[Instagram Growth](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/instagram-growth/SKILL.md)** — Recommends trials for testing a format with people outside the existing audience. Brand profile and native Insights. Strategy only.<br>
   Frank Heijdenrijk · [Upstream setup](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/README.md) · [MIT](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
 - **[Instagram Manager](https://github.com/codelady-ship/instagram-manager/blob/e2151d24a093e3315d1f97bed414be44aad7c04d/SKILL.md)** — Plan a two-hook trial from pasted metrics. If the account lacks the Trial toggle, keep the backup idea separate for review. Text agent and pasted context. No login needed for planning.<br>
@@ -160,6 +181,9 @@ Broader skills with an explicit trial-testing step in their instructions.
   Eric Risco · [Upstream setup](https://github.com/ericrisco/rsc-harness/blob/deb7f0945dc44392899b6462193c69f8193d289b/README.md) · [MIT](https://github.com/ericrisco/rsc-harness/blob/deb7f0945dc44392899b6462193c69f8193d289b/LICENSE)
 - **[Viral Instagram Reels](https://github.com/vyralcontent/content-skills/blob/349e495d97029a3e6303a7510e3f39c73f36d8fe/skills/viral-instagram-reels/SKILL.md)** — Routes unproven ideas to a trial-specific decision guide. Uses a draft and audience brief. Check eligibility in Instagram. Ranking thresholds are the author’s heuristics.<br>
   Vyral · [Upstream setup](https://github.com/vyralcontent/content-skills/blob/349e495d97029a3e6303a7510e3f39c73f36d8fe/README.md) · [MIT](https://github.com/vyralcontent/content-skills/blob/349e495d97029a3e6303a7510e3f39c73f36d8fe/LICENSE)
+
+### Prepare variants — trial-aware
+
 - **[Alcance (Spanish)](https://github.com/deniscorral3am/alcance-skill/blob/30fadcc4c3d549065f1f7c8502f70e2c7a4c067c/SKILL.md)** — Inspect the export and hand it to the creator for the Trial option in the Edits share window. Apple silicon Mac, Edits, Claude Code, the insta-edits bridge and FFmpeg.<br>
   Denis Corral · [Upstream setup](https://github.com/deniscorral3am/alcance-skill/blob/30fadcc4c3d549065f1f7c8502f70e2c7a4c067c/README.md) · [MIT](https://github.com/deniscorral3am/alcance-skill/blob/30fadcc4c3d549065f1f7c8502f70e2c7a4c067c/LICENSE)
 - **[Dialogue Reels Editing](https://github.com/icelab-research/skills/blob/694afcf80314e806bb97a6ea07a0d56c4462f8c5/skills/dialogue-reels-editing/SKILL.md)** — Export a single interview master, change one hypothesis and track the published trial alongside source timecodes. A multi-speaker recording and an editor capable of returning a timeline and captions.<br>
@@ -178,6 +202,18 @@ Broader skills with an explicit trial-testing step in their instructions.
   Frank Heijdenrijk · [Upstream setup](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/README.md) · [MIT](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
 - **[Viral Hooks](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/viral-hooks/SKILL.md)** — The instructions explicitly offer a two-opening trial with the body held constant. Creator profile and the shared Instagram playbook. Hook scores are editorial judgments.<br>
   Fliqr AI · [Upstream setup](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/README.md) · [MIT](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
+
+### Publish trials — trial-aware
+
+- **[AttentionOS Cross-Post](https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/modules/publishing/skills/cross-post/SKILL.md)** — Exclude trials when preparing past Instagram posts for other networks. Verify the proposed list against your media IDs before approving it. Self-hosted AttentionOS, Docker Compose and connected publishing destinations. Use the preview before any transfer.<br>
+  The AttentionOS Authors · [Upstream setup](https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/README.md) · [MIT](https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/LICENSE)
+- **[iHatePosting](https://github.com/iHatePostingOrg/iHatePosting-Agent/blob/ea0f7c1234a728d36265a6e1fd3ad5ecd4d6cd7a/SKILL.md)** — The provider notes leave the trial flag’s type unspecified. Check the live integration settings and stop if the flag is unavailable or ambiguous. iHatePosting workspace, authorized channel and CLI or hosted MCP access.<br>
+  iHatePostingOrg · [Upstream setup](https://github.com/iHatePostingOrg/iHatePosting-Agent/blob/ea0f7c1234a728d36265a6e1fd3ad5ecd4d6cd7a/README.md) · [MIT](https://github.com/iHatePostingOrg/iHatePosting-Agent/blob/ea0f7c1234a728d36265a6e1fd3ad5ecd4d6cd7a/LICENSE)
+- **[Social Midia Instagram](https://github.com/Leostruka/devin-bundle/blob/df9704d0c8b74a3b7cec92d2ed2fb7418e7b10e3/skills/social-midia/instagram/SKILL.md)** — Locate trial_params separately from feed visibility and check login and container requirements. This is a reference for preparing a request. Devin bundle and a professional Instagram account. Confirm the permissions for the chosen login route.<br>
+  Leostruka · [Upstream setup](https://github.com/Leostruka/devin-bundle/blob/df9704d0c8b74a3b7cec92d2ed2fb7418e7b10e3/README.md) · [MIT](https://github.com/Leostruka/devin-bundle/blob/df9704d0c8b74a3b7cec92d2ed2fb7418e7b10e3/LICENSE)
+
+### Measure & iterate — trial-aware
+
 - **[Build Until Reels](https://github.com/jessefwood/build-until-plugins/blob/1ff01ded1ee964bc23ad6a204f8caacf1bfcb57c/plugins/build-until/skills/reels/SKILL.md)** — The review checks early exits and proposes a new three-second opening for another trial. Build Until plugin, FFmpeg for edits and a transcript or speech tool. Screenshots can supply the readings.<br>
   Build Until · [Upstream setup](https://github.com/jessefwood/build-until-plugins/blob/1ff01ded1ee964bc23ad6a204f8caacf1bfcb57c/README.md) · [MIT](https://github.com/jessefwood/build-until-plugins/blob/1ff01ded1ee964bc23ad6a204f8caacf1bfcb57c/LICENSE)
 - **[Buzzfy Instagram Audit](https://github.com/Buzzfy/buzzfy/blob/47d0a82e39a344402ca50f77ecc686af4042fa33/skills/instagram-audit/SKILL.md)** — The post query requests exclusion of Buzzfy trials. Check the returned set for trials from other publishing routes before using it as a baseline. Buzzfy OAuth, MCP client and a professional account.<br>
@@ -191,7 +227,7 @@ Broader skills with an explicit trial-testing step in their instructions.
 
 ## Supporting skills
 
-Use these for one step. For a trial publication use a source in the trial-native section.
+Use these for one part of a test. Confirm trial support separately before publishing.
 
 ### Plan & design trials — supporting
 

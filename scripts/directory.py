@@ -65,6 +65,31 @@ def entries(rows, specialized=False):
         parts.append(f"- **{source(r)}** — {text} {r['requirements']}<br>\n  {r['author']} · [Upstream setup]({r['install_url']}) · {license_link}")
     return '\n'.join(parts)
 
+def trial_sections(skills):
+    levels = [
+        ('native', 'Trial-native', '', 'These skills implement a trial setting, create trial variants or use trial results to guide a decision.'),
+        ('aware', 'Trial-aware', ' — trial-aware', 'These broader skills include a specific trial step. Check which tasks need an operator or another service.'),
+        ('supporting', 'Supporting', ' — supporting', 'Use these for one part of a test. Confirm trial support separately before publishing.'),
+    ]
+    columns = ['Stage'] + [label for _, label, _, _ in levels]
+    table = ['| ' + ' | '.join(columns) + ' |', '| --- | --- | --- | --- |']
+    sections = []
+    cells = {stage: [stage] for stage in STAGES}
+    for level, label, suffix, intro in levels:
+        sections.extend(['## ' + label + ' skills', intro])
+        for stage in STAGES:
+            group = [r for r in skills if r['trial_level'] == level and r['trial_stage'] == stage]
+            if not group:
+                cells[stage].append('—')
+                continue
+            heading = stage + suffix
+            noun = 'skill' if len(group) == 1 else 'skills'
+            cells[stage].append(f'[{len(group)} {noun}](#{anchor(heading)})')
+            sections.extend(['### ' + heading, entries(group, True)])
+    table.extend('| ' + ' | '.join(cells[stage]) + ' |' for stage in STAGES)
+    return ['\n'.join(table)] + sections
+
+
 def render(rows,view):
     validate(rows,view)
     skills=[r for r in rows if r['kind']=='agent-skill']
@@ -87,18 +112,10 @@ def render(rows,view):
                'Choose a meaningful change to an existing Reel, publish it as a trial and decide what deserves a second cut. The links go directly to the people who wrote the skills.',
                f"**Start with your next step** · Make variants with {by_name['OpenGrowth Trial Reels']} · Publish through {by_name['Trial Post']} · Compare hooks with {by_name['Reel Scorecard']}.",
                nav(['Trial-native skills','Trial-aware skills','Supporting skills','Workflow','Platform references']),
-               f"**{levels['native']} trial-native · {levels['aware']} trial-aware · {levels['supporting']} supporting** across {len({r['repo'] for r in skills})} upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills]({WIDE}).",
+               f"**{len(skills)} skills · {levels['native']} trial-native · {levels['aware']} trial-aware · {levels['supporting']} supporting** across {len({r['repo'] for r in skills})} upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills]({WIDE}).",
                '**Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)',
-               '**For skill authors** · [Adapt an existing project](docs/skill-ideas.md#projects-to-adapt) · [Explore requested capabilities](docs/skill-ideas.md#skill-briefs). These design notes are separate from the skill count.',
-               '## Trial-native skills','These sources implement a trial setting, create specifically designed trial variants, or make decisions from trial observations. Choose by the stage you need.']
-        for stage in STAGES:
-            group=[r for r in skills if r['trial_level']=='native' and r['trial_stage']==stage]
-            if group:parts.extend(['### '+stage,entries(group,True)])
-        parts.extend(['## Trial-aware skills','Broader skills with an explicit trial-testing step in their instructions.',entries([r for r in skills if r['trial_level']=='aware'],True),
-                      '## Supporting skills','Use these for one step. For a trial publication use a source in the trial-native section.'])
-        for stage in STAGES:
-            group=[r for r in skills if r['trial_level']=='supporting' and r['trial_stage']==stage]
-            if group:parts.extend(['### '+stage+' — supporting',entries(group,True)])
+               '**For skill authors** · [Adapt an existing project](docs/skill-ideas.md#projects-to-adapt) · [Explore requested capabilities](docs/skill-ideas.md#skill-briefs). These design notes are separate from the skill count.']
+        parts.extend(trial_sections(skills))
         parts.extend(['## Workflow',
             '1. **Check eligibility.** Look for the Trial option on the intended account. Choose a question a cold audience can answer, such as whether the opening shot makes the action clear.\n'
             '2. **Choose the source.** Use footage you own or have permission to edit. Keep a baseline export and note the source timecodes.\n'

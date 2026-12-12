@@ -48,6 +48,9 @@ Read the Instagram destination back from the saved job when the provider exposes
 
 | Skill | Provider-specific setting | Common mistake |
 | --- | --- | --- |
+| [Postiz Agent](https://github.com/gitroomhq/postiz-agent/blob/b31d76cbdbb1c1e2c9d81d814f5fa9f948c2dda7/SKILL.md) | `is_trial_reel` plus `graduation_strategy` in the [Instagram settings](https://github.com/gitroomhq/postiz-agent/blob/b31d76cbdbb1c1e2c9d81d814f5fa9f948c2dda7/PROVIDER_SETTINGS.md) | Treating the [documented options](https://postiz.com/codex/instagram) as proof that a queued job was delivered |
+| [HookMyApp Integration](https://github.com/hookmyapp/agent-skills/blob/6d308015aba9c7e53ab9fac85695e0e593575527/skills/integrate-hookmyapp/SKILL.md) | [MCP](https://github.com/hookmyapp/agent-skills/blob/6d308015aba9c7e53ab9fac85695e0e593575527/skills/integrate-hookmyapp/references/mcp.md) uses `trialParams.graduationStrategy` with `manual` or `automatic` | Sending the values from its [Instagram reference](https://github.com/hookmyapp/agent-skills/blob/6d308015aba9c7e53ab9fac85695e0e593575527/skills/integrate-hookmyapp/references/instagram.md) (`MANUAL` or `SS_PERFORMANCE`) to the MCP tool |
+| [Post for Me](https://www.postforme.dev/resources/posting-reels-and-stories) | Reel placement plus `trial_reel_type` with `manual` or `performance` | Assuming the same video should use the same mode on two accounts |
 | [PostFast](https://github.com/peturgeorgievv-factory/postfast-skills/blob/b44a325c09ee9b60b83ff7db38912872d55efac2/skills/postfast/SKILL.md) | `instagramPublishType` set to `REEL`, with `instagramTrialReelStrategy` | Leaving collaborators attached to a trial, which [PostFast disallows](https://postfa.st/docs/posts/create) |
 | [AdaptlyPost](https://github.com/adaptlypost/agent/blob/8e06b36a49e102cba5c5f0c98b516f5751439daa/skills/adaptlypost/SKILL.md) | `instagramConfigs.trialGraduation` in the API body | Relying on CLI flags that omit trial mode at the pinned revision |
 | [Post Bridge](https://github.com/post-bridge-hq/agent-mode/blob/fa84799d3baba7ace6788f32210179752b397a65/skills/post-bridge/SKILL.md) | `is_trial_reel` plus `trial_graduation` | Setting only a graduation policy |
@@ -55,6 +58,14 @@ Read the Instagram destination back from the saved job when the provider exposes
 | [Socialync Weekly Shorts](https://github.com/JackVitick/socialync-mcp/blob/46eaabc12fa1739d7c923ab61debdd8a341e962d/skills/film-once-week-of-shorts/SKILL.md) | `instagramTrialReel` set to `MANUAL` or `AUTO` | Sending a different provider’s automatic sharing value |
 
 Record **scheduled**, **published as a trial** and **shared with everyone** separately. A scheduling receipt establishes only the first state. When the creator chooses manual release, verify the existing trial in Instagram before sharing it. A fresh upload creates another observation.
+
+### Which audience saw it?
+
+**A Reel is off the profile grid.** Check the saved placement. A Reels-tab-only post and a trial can both be absent from the main grid. In [Ludy’s implementation](https://github.com/DOS/Ludy/blob/bca4c7ed049b2c3046531c1149c22305a795bec5/packages/channel/src/instagram.ts), `reels_only` sets `share_to_feed` to false, while a trial needs separate trial parameters. Preserve the actual publishing receipt and the owner's in-app confirmation.
+
+**A follower interacted.** [Meta’s explanation](https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/) describes other ways to encounter a trial, including a direct share or a page for the same audio, location or filter. One comment cannot tell you whether the Reel was shared with everyone or how someone found it.
+
+**Another channel announced the test.** Check scheduled announcements and cross-post previews independently. [AttentionOS Cross-Post](https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/modules/publishing/skills/cross-post/SKILL.md) excludes trials from its backfill instructions. Review other connected tools separately.
 
 ## Compare results
 
@@ -76,6 +87,12 @@ Record **scheduled**, **published as a trial** and **shared with everyone** sepa
 For example, a capture at **21 hours** and another at **24 hours** both round to the 24-hour window. The first can still be useful for a trend. Only the second matches a comparison taken exactly 24 hours after posting. A later import cannot recreate a missing earlier reading.
 
 For a regular-post baseline, [Buzzfy Instagram Audit](https://github.com/Buzzfy/buzzfy/blob/47d0a82e39a344402ca50f77ecc686af4042fa33/skills/instagram-audit/SKILL.md) filters the post query with `buzzfy_trial_reels: exclude`. Check for trials from other routes. For a trial baseline, use previous trials from the same account, stage and age. With no suitable history, report the observations directly.
+
+### Compare three openings
+
+[Postar e Medir (Portuguese)](https://github.com/autonom-ia/video-edit-autonomia/blob/ed33c133cd27727be377ca731caa7c9947a2e573/.agents/skills/postar-e-medir/SKILL.md) uses a [three-version review](https://github.com/autonom-ia/video-edit-autonomia/blob/ed33c133cd27727be377ca731caa7c9947a2e573/guias/postagem.md) with an observation 72 hours after each publication. Check that each version was still a trial at that age. Keep the duration alongside average watch time. A 6-second average on a 12-second clip is 50% of its length. The same average on a 15-second clip is 40%. This ratio does not tell you how many viewers finished.
+
+If both the beginning and the closing line changed, credit the version as a whole. With fewer than two usable versions, defer the comparison. Keep the winning trial out of the regular-post reference set. The timing and decision rules belong to this workflow.
 
 ### Example with staggered posts
 
