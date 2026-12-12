@@ -8,7 +8,7 @@ Decide what you want to learn before choosing an editor or a publishing service.
 
 - **Drafts** · [Choose the opening](#test-one-opening) · [Count distinct lines](#how-many-distinct-openings-did-you-make) · [Check text on screen](#inspect-the-text-in-the-export) · [Review a translation](#review-an-opening-in-another-language)
 - **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
-- **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
+- **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Interrupted uploads](#resume-an-interrupted-upload) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
 - **Results** · [Compare equal ages](#example-with-staggered-posts) · [Separate platform totals](#separate-platform-totals) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check performance after sharing](#did-a-strong-trial-carry-over)
 
 ## Check for distribution warnings
@@ -94,6 +94,8 @@ Read the Instagram destination back from the saved job when the provider exposes
 
 | Skill | Provider-specific setting | Common mistake |
 | --- | --- | --- |
+| [bundle.social CLI](https://github.com/bundleglobal/bundlesocial-cli/blob/142be51f9d53bd6e0b9499bbadcc320fe53ad2c7/SKILL.md) | Select `REEL` and verify `data.INSTAGRAM.trialParams.graduationStrategy` in the [CLI field guide](https://github.com/bundleglobal/bundlesocial-cli/blob/142be51f9d53bd6e0b9499bbadcc320fe53ad2c7/PROVIDER_SETTINGS.md) or [MCP reference](https://github.com/bundleglobal/bundlesocial-mcp/blob/978950092c2ad09cea9da278c8fa199d42565e8a/src/platform-reference.ts). | Assuming the [n8n form](https://github.com/bundleglobal/bundlesocial-n8n/blob/8c6642983e11a9fe682fa9f0263be40ed8a392c7/nodes/BundleSocial/generated/post.ts) enables a trial automatically. The inner selector defaults to manual, but its parent collection starts empty. |
+| [Postoria](https://github.com/postoria-app/postoria-mcp-server/blob/7ac042eef432a17e712569e414b05a244e50ea2d/README.md) | The [Postoria MCP schema](https://github.com/postoria-app/postoria-mcp-server/blob/7ac042eef432a17e712569e414b05a244e50ea2d/src/postoria/postSchemas.ts) requires a single video for trial mode. Set `publish_as_trial_reel` to true. | Setting only `auto_share_if_performs_well`. Trial mode defaults to false. A saved setting cannot establish actual release. |
 | [OpenQuok Core](https://github.com/Ratimon/openquok-monorepo/blob/9b8126a63cedf9d4a9b71aaf5db8f15bbe67d934/agent/skills/openquok-core/SKILL.md) | The [Instagram Login reference](https://github.com/Ratimon/openquok-monorepo/blob/9b8126a63cedf9d4a9b71aaf5db8f15bbe67d934/agent/skills/openquok-core/resources/instagram-standalone-examples.md) uses `is_trial_reel: true` and `graduation_strategy` for a single MP4. | Mixing a flat CLI field with the editor’s nested settings. See the [field check](#check-field-names-when-changing-interfaces). |
 | [Aghost](https://github.com/Thinking-Sound-Lab/aghost/blob/18d830adbd4b1ca9c70c91cab6ebeedf6a201392/packages/api/src/mcp/skills/aghost/SKILL.md) | Use one video with `trialReel.graduationStrategy` set to `manual` or `automatic`. | Sending `trialReel: null` during an edit to a waiting trial. The [Aghost update tests](https://github.com/Thinking-Sound-Lab/aghost/blob/18d830adbd4b1ca9c70c91cab6ebeedf6a201392/packages/api/src/__tests__/scheduled-posts.integration.test.ts) show that this clears the trial setting. |
 | [BulkPublish Video Publishing](https://github.com/bulkpublish/bulkpublish-ai-toolkit/blob/ae38ca4645390ba5e1c7a9004413ac10bab81a9a/skills/video-publishing/SKILL.md) | Select `reel` or `feed_video` and enable `trialReel` for Instagram. Its [Instagram reference](https://www.bulkpublish.com/instagram-api/) lists `manual` and `auto`. | Setting only `graduationStrategy` or hiding a regular Reel from the feed |
@@ -181,6 +183,18 @@ Start with one row per file and destination. Record the requested account, origi
 **Another channel announced the test.** Check scheduled announcements and cross-post previews independently. [AttentionOS Cross-Post](https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/modules/publishing/skills/cross-post/SKILL.md) excludes trials from its backfill instructions. [Nuelink’s cross-posting FAQ](https://help.nuelink.com/article/68-how-to-create-an-instagram-reel) documents a case where a connected workflow can also send trials to TikTok and YouTube Shorts. Review each target separately.
 
 **A collaborator is missing.** First identify the stage. Buffer and PostFast restrict collaborator settings while creating a trial. A [creator report](https://www.reddit.com/r/InstagramMarketing/comments/1uxd38d/trial_reels_w_collaboration/) concerns a later invitation after public release. Verify the release time, invitation status and supported options on the account. The scheduling restriction alone cannot explain a later missing invitation.
+
+### Resume an interrupted upload
+
+A [creator saw an error at 100%](https://www.reddit.com/r/Instagram/comments/1tizcao/unable_to_upload_trial_reel/). Keep the export and check the account for a published or pending copy. The progress bar alone cannot confirm publication. For a third-party tool, also check what its retry command does.
+
+With [Instagram Caption to Publish](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/skills/instagram-caption-to-publish/SKILL.md), the sample previews an ordinary Reel. The [Reel tool](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/src/tools/publishing-composites.ts) accepts `trialGraduation` on creation. Confirm the exact trial setting in the initial preview before any approved write.
+
+| Known state | Next check |
+| --- | --- |
+| The job already published | Keep its media ID. Do not submit another copy. |
+| A container is still processing | Compare its original audience and approval with the intended release. The [resume logic](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/src/tools/publish-flow.ts) ignores new content settings, including trial mode. See the [test for ignored settings](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/test/tools/publishing.test.ts). |
+| The existing container was created for ordinary distribution or its settings are unknown | Hold the job. Adding a trial option while resuming cannot convert that container. Reconcile its state before considering a replacement. |
 
 ### Is the Reel still live?
 

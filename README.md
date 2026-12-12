@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**134 skills · 76 trial-native · 34 trial-aware · 24 supporting** across 117 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**136 skills · 77 trial-native · 34 trial-aware · 25 supporting** across 118 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -18,7 +18,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 | --- | --- | --- | --- |
 | Plan & design trials | [8 skills](#plan--design-trials) | [12 skills](#plan--design-trials--trial-aware) | [4 skills](#plan--design-trials--supporting) |
 | Prepare variants | [15 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [12 skills](#prepare-variants--supporting) |
-| Publish trials | [44 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [1 skill](#publish-trials--supporting) |
+| Publish trials | [45 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [2 skills](#publish-trials--supporting) |
 | Measure & iterate | [9 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [7 skills](#measure--iterate--supporting) |
 
 ## Trial-native skills
@@ -91,6 +91,8 @@ These skills implement a trial setting, create trial variants or use trial resul
   Bolta Platforms Inc. · [Upstream setup](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/README.md) · [AGPL-3.0-or-later](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/LICENSE)
 - **[BulkPublish Video Publishing](https://github.com/bulkpublish/bulkpublish-ai-toolkit/blob/ae38ca4645390ba5e1c7a9004413ac10bab81a9a/skills/video-publishing/SKILL.md)** — Choose an Instagram video type, set trialReel and check graduationStrategy. Verify the effective cover and audio on the connected channel before accepting a shared video draft. BulkPublish account, hosted MCP and a connected Instagram channel. Adding library music through this tool requires a Facebook connection.<br>
   BulkPublish · [Upstream setup](https://github.com/bulkpublish/bulkpublish-ai-toolkit/blob/ae38ca4645390ba5e1c7a9004413ac10bab81a9a/README.md) · [MIT](https://github.com/bulkpublish/bulkpublish-ai-toolkit/blob/ae38ca4645390ba5e1c7a9004413ac10bab81a9a/LICENSE)
+- **[bundle.social CLI](https://github.com/bundleglobal/bundlesocial-cli/blob/142be51f9d53bd6e0b9499bbadcc320fe53ad2c7/SKILL.md)** — Build an Instagram Reel request with the trial settings in the linked provider reference. Inspect the platform schema offline, then check the team, single video and graduation strategy before scheduling. Node.js 20+. Publishing needs a bundle.social API key, a selected team and a connected Instagram account.<br>
+  bundle.social · [Upstream setup](https://github.com/bundleglobal/bundlesocial-cli/blob/142be51f9d53bd6e0b9499bbadcc320fe53ad2c7/README.md) · [MIT](https://github.com/bundleglobal/bundlesocial-cli/blob/142be51f9d53bd6e0b9499bbadcc320fe53ad2c7/LICENSE)
 - **[Chirpie Posting](https://github.com/Firefloco/chirpie-skills/blob/bdfc73b6bf0065c31432ce237c63c9719d2ae2f1/chirpie-posting/SKILL.md)** — Configure manual or performance-based graduation separately from feed visibility. Check processing status before attempting a retry. Chirpie API key for REST or SDK use and a connected Instagram account.<br>
   Chirpie · [Upstream setup](https://github.com/Firefloco/chirpie-skills/blob/bdfc73b6bf0065c31432ce237c63c9719d2ae2f1/README.md) · [MIT per upstream README](https://github.com/Firefloco/chirpie-skills/blob/bdfc73b6bf0065c31432ce237c63c9719d2ae2f1/README.md)
 - **[ContentStudio Agent](https://github.com/contentstudioio/contentstudio-agent/blob/e0a7fc0a3aa484dfdf3a77059d91730db8847f4e/SKILL.md)** — Prepare a trial Reel draft and catch incompatible collaborator options before publication. ContentStudio CLI, API key and a connected Instagram account. Check the account’s plan and permissions.<br>
@@ -317,6 +319,8 @@ Use these for one part of a test. Confirm trial support separately before publis
 
 ### Publish trials — supporting
 
+- **[Instagram Caption to Publish](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/skills/instagram-caption-to-publish/SKILL.md)** — Review the exact preview and recover an interrupted post with its container ID. The sample omits trial mode. Check the original trial setting before resuming because new settings are ignored on resume. Node.js 22+, Instagram MCP with publishing access, a professional account and a video URL accessible to Instagram.<br>
+  Ivan Baev · [Upstream setup](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/README.md) · [MIT](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/LICENSE)
 - **[Reels Queue (Portuguese)](https://github.com/GoldenSolutionsm10/lab-ia-na-pratica/blob/4eccb34ca33d2ae6b3c6c8be53d281b37e794784/skills/agendar-reels-sozinho/SKILL.md)** — Use the queue checklist to avoid resending a manually posted variant. Trial mode needs a separate integration. A server and an authorized publishing path for live use. Test with a mock publisher first.<br>
   Murilo Fachini · [Upstream setup](https://github.com/GoldenSolutionsm10/lab-ia-na-pratica/blob/4eccb34ca33d2ae6b3c6c8be53d281b37e794784/README.md) · [MIT](https://github.com/GoldenSolutionsm10/lab-ia-na-pratica/blob/4eccb34ca33d2ae6b3c6c8be53d281b37e794784/LICENSE)
 
