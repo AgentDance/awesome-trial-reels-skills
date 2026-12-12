@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**123 skills · 73 trial-native · 33 trial-aware · 17 supporting** across 109 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**127 skills · 73 trial-native · 33 trial-aware · 21 supporting** across 112 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -17,9 +17,9 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 | Stage | Trial-native | Trial-aware | Supporting |
 | --- | --- | --- | --- |
 | Plan & design trials | [8 skills](#plan--design-trials) | [11 skills](#plan--design-trials--trial-aware) | [4 skills](#plan--design-trials--supporting) |
-| Prepare variants | [14 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [9 skills](#prepare-variants--supporting) |
+| Prepare variants | [14 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [11 skills](#prepare-variants--supporting) |
 | Publish trials | [42 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [1 skill](#publish-trials--supporting) |
-| Measure & iterate | [9 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [3 skills](#measure--iterate--supporting) |
+| Measure & iterate | [9 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [5 skills](#measure--iterate--supporting) |
 
 ## Trial-native skills
 
@@ -296,6 +296,10 @@ Use these for one part of a test. Confirm trial support separately before publis
   Frank Heijdenrijk · [Upstream setup](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/README.md) · [MIT](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
 - **[OpenGrowth Clip Shorts](https://github.com/monid-ai/skills/blob/ee3bec4b759c063143aa7489343d62b2457fb9fb/opengrowth/skills/clip-shorts/SKILL.md)** — Hands the best approved clip to OpenGrowth Trial Reels for alternate openings. Node 22.19+, Python, FFmpeg and HyperFrames.<br>
   Monid · [Upstream setup](https://github.com/monid-ai/skills/blob/ee3bec4b759c063143aa7489343d62b2457fb9fb/README.md) · [MIT](https://github.com/monid-ai/skills/blob/ee3bec4b759c063143aa7489343d62b2457fb9fb/LICENSE)
+- **[Qiyas Reels Edit Director](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/skills/reels-edit-director/SKILL.md)** — Check the first caption at playback speed in each language. Treat the organic Reel overlay as an estimate and verify text placement in the actual preview. An agent and a script or footage description. Optional Python helpers for timing and placement.<br>
+  Qiyas CC · [Upstream setup](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/README.md) · [MIT](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/LICENSE)
+- **[Qiyas Reels Music Picker](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/skills/reels-music-picker/SKILL.md)** — Line up track changes with the opening beat. Compare voice and music levels across exports, then listen on a phone. Keep the same mix when testing only the text. A script or edit and permission to use the selected audio. Optional Python and FFmpeg for local loudness measurements.<br>
+  Qiyas CC · [Upstream setup](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/README.md) · [MIT](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/LICENSE)
 - **[Reel Captions](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/video/reel-captions/SKILL.md)** — Freezes Instagram post copy while a different element is tested. Supply the final script or video and the creator’s caption settings. These are post descriptions.<br>
   Johann (@johannships) · [Upstream setup](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/README.md) · [MIT](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/LICENSE)
 - **[Reel Kit Talking Head](https://github.com/donnfelker/reel-kit/blob/177b2839b2cd426ec8413b0581eaa3cd2fd6f893/skills/talking-head/SKILL.md)** — When replacing a cold open, shift the existing body clips by the change in duration. Check the join, captions and styling before comparing edits. Claude Code plugin, Python 3.10+, FFmpeg, Node 18+, HyperFrames and Chromium. Work on a copy of the project.<br>
@@ -308,12 +312,16 @@ Use these for one part of a test. Confirm trial support separately before publis
 
 ### Measure & iterate — supporting
 
+- **[Hyper Instagram Insights](https://github.com/hyperfx-ai/marketing-skills/blob/b1096699ecbfbe12d0385808aae0c6f155f40a6d/skills/instagram/SKILL.md)** — Keep reached, engaged and follower populations separate. Match Reel results by media ID. An account demographic breakdown cannot establish the audience of a single trial. Hyper MCP with Instagram Login, a professional account and Insights access. Available metrics vary by account.<br>
+  hyperfx.ai · [Upstream setup](https://github.com/hyperfx-ai/marketing-skills/blob/b1096699ecbfbe12d0385808aae0c6f155f40a6d/README.md) · [MIT](https://github.com/hyperfx-ai/marketing-skills/blob/b1096699ecbfbe12d0385808aae0c6f155f40a6d/LICENSE)
 - **[IG Audit](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-audit/SKILL.md)** — Helps interpret the shapes of retention curves after equal-age observations are collected. Pasted metrics or screenshots. Comparisons depend on consistent metric definitions.<br>
   Jake Schincariol · [Upstream setup](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/README.md) · [MIT](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
 - **[Otto Reel Diagnosis](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/skills/reel-diagnosis/SKILL.md)** — Check watch-time units and skip-rate scale before comparing trial exports from different tools. Otto MCP with Instagram access. Filter the baseline to matched trial observations before comparing.<br>
   Otto Webmaster · [Upstream setup](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/README.md) · [MIT](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/LICENSE)
 - **[Supermetrics Instagram Analytics](https://github.com/supermetrics-public/claude-marketing-plugin/blob/9a2cf968cbddbbb663584d09f9e16ac875eba71c/plugins/supermetrics-marketing/skills/instagram/SKILL.md)** — Read skip rate alongside watch time for known trial IDs. Bring placement labels from a separate ledger. Authorized Supermetrics connection to Instagram Insights. Verify plan and field availability.<br>
   Supermetrics · [Upstream setup](https://github.com/supermetrics-public/claude-marketing-plugin/blob/9a2cf968cbddbbb663584d09f9e16ac875eba71c/README.md) · [MIT](https://github.com/supermetrics-public/claude-marketing-plugin/blob/9a2cf968cbddbbb663584d09f9e16ac875eba71c/LICENSE)
+- **[Two Minute Reports Instagram Insights](https://github.com/twominutereports/marketing-skills/blob/c9c50fe6bb2e4cf1eda2b32a052559d86c0d29a4/plugins/tmr-marketing-skills/skills/tmr-instagram-insights-report/SKILL.md)** — Use its current follower-country table for account context. Check any target-market mismatch against separate evidence for the individual Reel before interpreting trial results. Two Minute Reports MCP with an authorized Instagram connector. The plugin includes other reporting skills.<br>
+  Two Minute Reports · [Upstream setup](https://github.com/twominutereports/marketing-skills/blob/c9c50fe6bb2e4cf1eda2b32a052559d86c0d29a4/README.md) · license unconfirmed
 
 ## Workflow
 

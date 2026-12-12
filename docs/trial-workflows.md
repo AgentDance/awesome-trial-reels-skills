@@ -34,6 +34,13 @@ For an existing HyperFrames edit, [Reel Kit Talking Head](https://github.com/don
 
 For a rearranged story, [Sunith Reel Editor](https://github.com/sunithvs/video-agent-skill/blob/6ccc8f2fdbd177a3306377e866c8724a512bffcb/plugins/video-editor/skills/reel-editor/SKILL.md) moves graphics and cues with source segments. Inspect both sides of each join and check the [per-version renders](https://github.com/sunithvs/video-agent-skill/blob/6ccc8f2fdbd177a3306377e866c8724a512bffcb/plugins/video-editor/skills/reel-editor/assets/project/scripts/render_variants.sh). When duration changes, record it as a second difference even if the body stayed intact.
 
+### Review an opening in another language
+
+1. Record the exact spoken line, visible text and first shot for each version. Ask a fluent reviewer to check that the promise, numbers and call to action still match. If the voice, pace and wording all change, compare the complete localized versions.
+2. [Qiyas Reels Edit Director](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/skills/reels-edit-director/SKILL.md) supplies a [text timing helper](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/skills/reels-edit-director/scripts/text_timing.py). It counts word-like runs. A long phrase without spaces can count as one. Check the actual line breaks and playback speed on a phone.
+3. [Qiyas Reels Music Picker](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/skills/reels-music-picker/SKILL.md) includes a [loudness check](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/skills/reels-music-picker/scripts/loudness_check.py) for separate stems or the final mix. Check whether the voice is intelligible over the same backing track.
+4. Distinguish a translation you exported from one a viewer heard in the app. [Meta’s translation overview](https://about.fb.com/news/2025/10/discover-reels-around-world-meta-ai-translation/) describes a label and controls for translated Reels. Record any visible label. A translation feature for Reels generally does not establish availability or use on a specific trial.
+
 ### When the opening lines are already written
 
 [Six Text Hooks (Spanish)](https://github.com/clabza16/skills-edicion/blob/830dea78ccb80ac693b26aa6b52b783a006d7f19/trial-reels/SKILL.md) takes a clean video and a list of text lines. Its [renderer](https://github.com/clabza16/skills-edicion/blob/830dea78ccb80ac693b26aa6b52b783a006d7f19/trial-reels/scripts/variantes.py) reads one nonempty line per variant. The default overlay lasts five seconds, so specify the intended duration. Review each cover still for legibility. Use a new folder because the helper reuses numbered filenames.
@@ -171,6 +178,18 @@ Use [Reel Scorecard](https://github.com/jsath/claude-skills/blob/e84c14576a2a800
 **Example request for an agent**
 
 > Use only the supplied snapshots. Group by account, source, test and distribution state. Show elapsed ages and flag missing fields. Compare only matching ages. Explain one alternative reason for the difference and suggest a follow-up. Leave sharing to me.
+
+### Did the trial reach the intended market?
+
+A [London food business](https://www.reddit.com/r/InstagramMarketing/comments/1ybn24c/trial_reels_being_pushed_to_india/) reported high views and few follows. An [Indian brand](https://www.reddit.com/r/InstagramMarketing/comments/1ybvsja/trail_reel_went_viral_in_us_new_trial_reels_are/) wanted to reach its home market after a US breakout. Set the service area before reviewing the numbers.
+
+| Evidence | What it can answer |
+| --- | --- |
+| [Two Minute Reports Instagram Insights](https://github.com/twominutereports/marketing-skills/blob/c9c50fe6bb2e4cf1eda2b32a052559d86c0d29a4/plugins/tmr-marketing-skills/skills/tmr-instagram-insights-report/SKILL.md) and its [country query](https://github.com/twominutereports/marketing-skills/blob/c9c50fe6bb2e4cf1eda2b32a052559d86c0d29a4/plugins/tmr-marketing-skills/skills/tmr-instagram-insights-report/queries.json) | Where current followers are located. [Metricool](https://help.metricool.com/instagram-metrics-ght51) also describes its demographic panel as a current snapshot. |
+| [Hyper Instagram Insights](https://github.com/hyperfx-ai/marketing-skills/blob/b1096699ecbfbe12d0385808aae0c6f155f40a6d/skills/instagram/SKILL.md) account breakdowns | Which population the account report describes. Reached accounts, engaged accounts and followers are separate groups. |
+| A location breakdown explicitly tied to this Reel, if available | The share for the named location, population and reading time. A country total cannot establish city reach. An omitted location in a top list is unknown. |
+
+**Illustrative comparison.** Suppose two trial reports at the same age explicitly give the target country’s share of all accounts reached. A reached 10,000 accounts with 12% in that country, about 1,200. B reached 3,000 at 60%, about 1,800. If the percentages instead describe account followers or the totals count plays, skip this calculation. Neither figure measures customers or orders.
 
 ### Did a strong trial carry over?
 
