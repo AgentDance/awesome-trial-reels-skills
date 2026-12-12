@@ -5916,6 +5916,41 @@
         "checked_at": "2026-12-12T15:53:06.559898+00:00",
         "default_branch": "main"
       }
+    },
+    {
+      "id": "boqo-ai/boqount/skills/boqount/SKILL.md",
+      "canonical_id": "boqo-ai/boqount/skills/boqount/SKILL.md",
+      "name": "Boqount",
+      "repo": "boqo-ai/boqount",
+      "author": "boqo",
+      "family": "boqo-ai",
+      "kind": "agent-skill",
+      "origin": "external",
+      "skill_path": "skills/boqount/SKILL.md",
+      "source_url": "https://github.com/boqo-ai/boqount/blob/f7f6d9c788d272b8b71fc3f95bf16167f864498f/skills/boqount/SKILL.md",
+      "install_url": "https://github.com/boqo-ai/boqount/blob/f7f6d9c788d272b8b71fc3f95bf16167f864498f/README.md",
+      "wide_category": "Reels editing & repurposing",
+      "trial_level": "native",
+      "trial_stage": "Prepare variants",
+      "trial_reason": "Prepare a shared film with different opening lines and motion. Its posting guide describes trial-only batches and a manual handoff. Review every opening and confirm which uploads were held before starting the comparison clock.",
+      "summary": "Prepare a shared film with different opening lines and motion. Its posting guide describes trial-only batches and a manual handoff. Review every opening and confirm which uploads were held before starting the comparison clock.",
+      "requirements": "A skill runner, Node.js 20+ and FFmpeg. Check the film project’s Node and Remotion requirements. Automated delivery needs boqo, credits and a connected account. Review local commits and auto-posting settings first.",
+      "notes": "",
+      "license": "MIT",
+      "license_url": "https://github.com/boqo-ai/boqount/blob/f7f6d9c788d272b8b71fc3f95bf16167f864498f/LICENSE",
+      "distribution": "link_only",
+      "state": "listed",
+      "runtime_status": "not_tested",
+      "reviewer": "AgentDance directory editorial review (Codex)",
+      "checked_at": "2026-12-12",
+      "reviewed_at": "2026-12-12",
+      "evidence": {
+        "url": "https://github.com/boqo-ai/boqount/blob/f7f6d9c788d272b8b71fc3f95bf16167f864498f/skills/boqount/SKILL.md",
+        "blob_sha": "21aef52dd4037e22913e4e25faef64942e5ee487",
+        "pinned_ref": "f7f6d9c788d272b8b71fc3f95bf16167f864498f",
+        "checked_at": "2026-12-12T18:37:26.062399+00:00",
+        "default_branch": "main"
+      }
     }
   ]
 }

@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**169 skills · 83 trial-native · 41 trial-aware · 45 supporting** across 137 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**170 skills · 84 trial-native · 41 trial-aware · 45 supporting** across 138 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -19,7 +19,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 | Stage | Trial-native | Trial-aware | Supporting |
 | --- | --- | --- | --- |
 | Plan & design trials | [9 skills](#plan--design-trials) | [18 skills](#plan--design-trials--trial-aware) | [10 skills](#plan--design-trials--supporting) |
-| Prepare variants | [15 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [22 skills](#prepare-variants--supporting) |
+| Prepare variants | [16 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [22 skills](#prepare-variants--supporting) |
 | Publish trials | [48 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [3 skills](#publish-trials--supporting) |
 | Measure & iterate | [11 skills](#measure--iterate) | [6 skills](#measure--iterate--trial-aware) | [10 skills](#measure--iterate--supporting) |
 
@@ -52,6 +52,8 @@ These skills implement a trial setting, create trial variants or use trial resul
 
 - **[BC Trial Reels](https://github.com/mastergreene/BC-Trial-Reels/blob/f9ff4ceaf58518d26ae2b0ab3c28f258bd579663/skills/make-trial-reels/SKILL.md)** — Choose segments from an owned recording and review stills before rendering each clip in Punchy, Raw and News styles. Pacing, framing and captions can all change, so compare complete edits. Claude Code on macOS, Node, FFmpeg, whisper.cpp and Remotion. Check model storage and rendering terms.<br>
   mastergreene · [Upstream setup](https://github.com/mastergreene/BC-Trial-Reels/blob/f9ff4ceaf58518d26ae2b0ab3c28f258bd579663/README.md) · license unconfirmed
+- **[Boqount](https://github.com/boqo-ai/boqount/blob/f7f6d9c788d272b8b71fc3f95bf16167f864498f/skills/boqount/SKILL.md)** — Prepare a shared film with different opening lines and motion. Its posting guide describes trial-only batches and a manual handoff. Review every opening and confirm which uploads were held before starting the comparison clock. A skill runner, Node.js 20+ and FFmpeg. Check the film project’s Node and Remotion requirements. Automated delivery needs boqo, credits and a connected account. Review local commits and auto-posting settings first.<br>
+  boqo · [Upstream setup](https://github.com/boqo-ai/boqount/blob/f7f6d9c788d272b8b71fc3f95bf16167f864498f/README.md) · [MIT](https://github.com/boqo-ai/boqount/blob/f7f6d9c788d272b8b71fc3f95bf16167f864498f/LICENSE)
 - **[Creator OS Reel](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/.claude/skills/creator-reel/SKILL.md)** — Turn an approved final into alternative openings before project cleanup. Use a retention screenshot for diagnosis when posting by hand. Creator OS, Claude Code, Python and Node. Meta access is optional. Save a copy of working files before cleanup.<br>
   Creator OS contributors · [Upstream setup](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/README.md) · [MIT](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/LICENSE)
 - **[Editor Superengine Reel Trials](https://github.com/joeoliveimpact/revxl-marketplace/blob/460c81cd428dc96d37c950a2a8d5dff640592959/plugins/editor-superengine/skills/reel-trials/SKILL.md)** — Render one declared change per version from an approved cut. The review board records keep or skip decisions. A changed base cut invalidates the plan. Claude Code with Editor Superengine, its Python environment and an approved preview. Review tool installation and optional error reporting first.<br>

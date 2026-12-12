@@ -7,7 +7,7 @@ Decide what you want to learn before choosing an editor or a publishing service.
 **Jump to a decision**
 
 - **Drafts** · [Start from Threads](#turn-a-threads-question-into-a-reel) · [Choose the opening](#test-one-opening) · [Count distinct lines](#how-many-distinct-openings-did-you-make) · [Check text on screen](#inspect-the-text-in-the-export) · [Review captions](#can-a-viewer-read-the-captions) · [Review a translation](#review-an-opening-in-another-language) · [Verify delivery](#verify-the-delivered-video) · [Check sound](#does-the-sound-still-match)
-- **Client work** · [Count deliverables](#what-did-the-creator-agree-to-deliver) · [Check a sponsorship](#review-a-sponsored-trial) · [Find a second post](#will-this-create-another-post)
+- **Client work** · [Count deliverables](#what-did-the-creator-agree-to-deliver) · [Check a sponsorship](#review-a-sponsored-trial) · [Find a second post](#will-this-create-another-post) · [Check a changed date](#why-does-the-date-look-new)
 - **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Inspect Zapier or n8n](#does-the-automation-request-a-trial) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
 - **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Pending or blocked](#is-the-trial-blocked-or-still-pending) · [Refused trials](#what-happens-if-a-trial-is-refused) · [Interrupted uploads](#resume-an-interrupted-upload) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
 - **Reports** · [First trial](#is-my-first-trial-doing-well) · [Identify trials](#identify-the-trial-before-ranking-it) · [Choose a comparison group](#choose-the-comparison-group) · [Check the baseline](#does-todays-trial-change-its-own-baseline) · [Inspect imported data](#check-the-imported-numbers)
@@ -311,6 +311,7 @@ Start with one row per file and destination. Record the requested account, origi
 
 | Observed draft or job | Decision |
 | --- | --- |
+| [Boqount](https://github.com/boqo-ai/boqount/blob/f7f6d9c788d272b8b71fc3f95bf16167f864498f/skills/boqount/SKILL.md) starts one item and holds the others. | Its [posting guide](https://github.com/boqo-ai/boqount/blob/f7f6d9c788d272b8b71fc3f95bf16167f864498f/skills/boqount/posting.md) describes a first-use account check. Match each variant to its own delivery receipt. A held item has no trial age yet. Reconcile the batch before retrying. |
 | [Bolta](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/skills/bolta/SKILL.md) saved the batch, but there are no Instagram settings on the items. | Review each saved post by ID. The [batch instructions](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/skills/bolta/references/post-per-network.md) require a separate edit for per-network fields. Split posts if two Instagram accounts need different modes. |
 | A VibeSchedule job says a person will publish it. The request was to publish automatically and let the creator decide on wider sharing. | Correct the delivery setting separately from the graduation choice. Reconfirm the account and time. |
 | [vidIQ Publishing](https://github.com/vid-io/vidiq-mcp/blob/a8b3c5b701d9cbf033555688351e90c2836cf641/skills/vidiq-publishing/SKILL.md) includes the same Instagram account in a multi-network draft and the [dedicated Reel flow](https://github.com/vid-io/vidiq-mcp/blob/a8b3c5b701d9cbf033555688351e90c2836cf641/skills/vidiq-publishing/references/platforms-and-media.md). | Hold both until the duplicate destination is resolved. The dedicated tool publishes directly and uses its own approval and job tracking. |
@@ -342,6 +343,16 @@ Classify each combination as confirmed for that route, ruled out by the provider
 This addresses [a creator’s repost question](https://www.reddit.com/r/InstagramMarketing/comments/1n51dbx/do_you_repost_trial_reels_to_your_followers/). Two publication records can establish two posts. They cannot show whether a particular viewer saw both.
 
 **Check other networks independently.** The [Creator OS hosted trial skill](https://www.creatoros.ca/skills/trial-reel) can offer a second automation after trial posting. With that feature enabled, its [autoblast settings](https://www.creatoros.ca/docs/trial-reel-autoblast) can send a video past a chosen view threshold to other connected destinations. Inspect workspace defaults, the Instagram account’s destinations and any post override. Record each resulting post separately. A view count or a post on another network cannot confirm wider Instagram sharing.
+
+### Why does the date look new?
+
+After wider sharing, [a creator’s month-old trial](https://www.reddit.com/r/Instagram/comments/1x78w8x/did_instagram_start_posting_trial_reels_as_new/) reportedly appeared at the top of the grid with a recent date and older comments. In [a creator’s feed question](https://www.reddit.com/r/InstagramEmpire/comments/1xfq84a/trial_reel_to_main_grid_issue/), a profile appearance left follower distribution uncertain. Neither report establishes a platform-wide ordering rule.
+
+Keep the **original publication time**, **confirmed wider share time** and **displayed date** separate. Record which screen showed the date. A relative label such as “two days ago” is approximate.
+
+- Same Instagram account and media ID before and after the change? Keep one publication record and append any confirmed sharing event. [Postzee](https://github.com/Zee-Labs/postzee-skill/blob/f86a829b2e899a1df60ec3993481c7bb3b378b0f/skills/postzee/SKILL.md) can record the owner’s confirmation. The logging action itself does not change distribution.
+- Two distinct published Instagram media IDs on that account? Keep two results, even with matching captions. Job IDs alone cannot establish this.
+- Only a screenshot, grid position or [a follower notification](https://www.reddit.com/r/InstagramMarketing/comments/1xjo2v9/followers_getting_notified_that_i_posted_a_trial/)? Preserve the observation and leave publication identity or audience changes unresolved. Remove account names before sharing evidence.
 
 ### Which audience saw it?
 
