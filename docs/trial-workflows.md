@@ -9,7 +9,7 @@ Decide what you want to learn before choosing an editor or a publishing service.
 - **Drafts** · [Start from Threads](#turn-a-threads-question-into-a-reel) · [Choose the opening](#test-one-opening) · [Count distinct lines](#how-many-distinct-openings-did-you-make) · [Check text on screen](#inspect-the-text-in-the-export) · [Review a translation](#review-an-opening-in-another-language) · [Verify delivery](#verify-the-delivered-video)
 - **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
 - **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Interrupted uploads](#resume-an-interrupted-upload) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
-- **Results** · [Compare equal ages](#example-with-staggered-posts) · [Separate platform totals](#separate-platform-totals) · [Check the deciding metric](#which-metric-picked-the-winner) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check performance after sharing](#did-a-strong-trial-carry-over)
+- **Results** · [Check time zones](#check-the-review-clock) · [Compare equal ages](#example-with-staggered-posts) · [Separate platform totals](#separate-platform-totals) · [Check the deciding metric](#which-metric-picked-the-winner) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check performance after sharing](#did-a-strong-trial-carry-over)
 
 ## Check for distribution warnings
 
@@ -24,6 +24,7 @@ If B receives a distribution warning, save the exact notice, its time and the af
 | One topic, no footage | [Instagram Reels Hooks](https://github.com/iamvasee/instagram-reels-hooks/blob/b45e2beb3acf490aacb6ba80336fa50e3256c061/skills/instagram-reels-hooks/SKILL.md) | Pick two distinct promises you can substantiate with the same demonstration. |
 | An idea and a creator profile | [Content Creator Reel Pipeline](https://github.com/SDeath-Scythe/Content-creator-plugin/blob/c62c6b6c3d9ae36b0926fa90e617e102a6d2fc9c/skills/reel-pipeline/SKILL.md) | Compare the proposed first three seconds with the script and record the intended distribution in the plan. |
 | Retakes of a scripted talk | [Script Cut Reel](https://github.com/Talha199/script-cut-reel/blob/5d00b64961da87bb61373a77008e22498297561c/SKILL.md) | Identify the first segment in each render and inspect the phone previews. A checklist records intent. It does not publish the file. |
+| Scripts for different audiences | [Fábrica de Vídeos Reel Script (Portuguese)](https://github.com/eduardogalbiati/fabrica-de-video-skills/blob/34a572edf68fbe65aba793319a7bf0dfc6bd219e/.claude/skills/fabrica-videos-reels-roteiro/SKILL.md) | Mark the shared middle and every changed block. A new opener and a different closing invitation form a new audience version. Hold the invitation fixed for an opening test. |
 | A shot list | [PostOnce Reel Script](https://github.com/postoncehq/instagram-mcp/blob/916620361489a682627cf0c68e0eb3838f5dea3e/skills/instagram-reel-script/SKILL.md) | Separate the spoken line, opening image and text. If all three move together, judge the opening as a whole. |
 | Two kinds of text | [Social Media Skills Hook Writer](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/skills/hook-writer-sms/SKILL.md) | Label the text in the first frame separately from line one of the post caption. |
 | A long recording | [Long Form Clip Finder](https://github.com/orgrowth/long-form-clip-finder/blob/a4783dbf4d69bbbeaa960ed4ce56756570ab4082/SKILL.md) | Choose one self-contained segment. Record the source timecodes before making a second opening. |
@@ -305,6 +306,18 @@ B leads by 200 plays on Instagram. A leads by 200 across both platforms. Choose 
 For example, a capture at **21 hours** and another at **24 hours** both round to the 24-hour window. The first can still be useful for a trend. Only the second matches a comparison taken exactly 24 hours after posting. A later import cannot recreate a missing earlier reading.
 
 For a regular-post baseline, [Buzzfy Instagram Audit](https://github.com/Buzzfy/buzzfy/blob/47d0a82e39a344402ca50f77ecc686af4042fa33/skills/instagram-audit/SKILL.md) filters the post query with `buzzfy_trial_reels: exclude`. Check for trials from other routes. For a trial baseline, use previous trials from the same account, stage and age. With no suitable history, report the observations directly.
+
+### Check the review clock
+
+[Insta Plan](https://github.com/Ethos6/instagram-growth-os/blob/c4ee6234ad41d99b7bfc927f8209ad725e927c51/skills/insta-plan/SKILL.md) produces calendar reminders. Its [calendar exporter](https://github.com/Ethos6/instagram-growth-os/blob/c4ee6234ad41d99b7bfc927f8209ad725e927c51/igos/plan.py) writes a local start without a time zone identifier or UTC suffix. Under [the iCalendar specification](https://www.rfc-editor.org/rfc/rfc5545.html#section-3.3.5) this is a floating time. Two people opening the same event in different zones can see the same clock reading at different instants.
+
+1. Record when the trial actually went live, including the UTC offset. A planned slot or reminder does not establish that time.
+2. Add the review interval in UTC, then convert the result to each reviewer’s local time. If the post goes out two hours late, its review moves by two hours.
+3. Keep any early observation with its actual age. A review deadline is a checkpoint. It does not authorize wider sharing.
+
+**Example for New York.** A Reel posted at 18:00 on March 7, 2026 reaches 24 hours at 19:00 on March 8. Checking at 18:00 would capture only 23 hours. The opposite happens on October 31. An 18:00 post reaches 24 hours at 17:00 on November 1.
+
+For a manual record, [Trial Reels Test Tracker](https://viewerboosts.com/tools/instagram/trial-reels-test-tracker/) lets you leave an unavailable result blank. With [knit.bio Trial Bench](https://knit.bio/instagram/trial-reels), label the variable and version consistently. Compare a question opening with a demonstration opening only when the test is about opening style. Group caption changes separately.
 
 ### Check the imported numbers
 
