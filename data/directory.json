@@ -5076,6 +5076,41 @@
         "checked_at": "2026-12-12T17:33:39.862303+00:00",
         "default_branch": "main"
       }
+    },
+    {
+      "id": "nextwork-projects/ai-video-editor-cooked/plugins/ai-editor/skills/post/SKILL.md",
+      "canonical_id": "nextwork-projects/ai-video-editor-cooked/plugins/ai-editor/skills/post/SKILL.md",
+      "name": "NextWork Post",
+      "repo": "nextwork-projects/ai-video-editor-cooked",
+      "author": "NextWork",
+      "family": "nextwork-projects",
+      "kind": "agent-skill",
+      "origin": "external",
+      "skill_path": "plugins/ai-editor/skills/post/SKILL.md",
+      "source_url": "https://github.com/nextwork-projects/ai-video-editor-cooked/blob/9ac7dafd5a273baf006e58a30b622636a247e923/plugins/ai-editor/skills/post/SKILL.md",
+      "install_url": "https://github.com/nextwork-projects/ai-video-editor-cooked/blob/9ac7dafd5a273baf006e58a30b622636a247e923/README.md",
+      "wide_category": "Publishing & scheduling",
+      "trial_level": "native",
+      "trial_stage": "Publish trials",
+      "trial_reason": "Publish or schedule a finished video through Zernio. The Instagram trial option defaults to performance-based sharing. Check the strategy, account list and prior post ID before retrying an edited request.",
+      "summary": "Publish or schedule a finished video through Zernio. The Instagram trial option defaults to performance-based sharing. Check the strategy, account list and prior post ID before retrying an edited request.",
+      "requirements": "The NextWork editor plugin, Python 3.9+, a Zernio key and connected accounts. The creator must approve the file, caption, destinations, timing and sharing policy.",
+      "notes": "",
+      "license": "MIT",
+      "license_url": "https://github.com/nextwork-projects/ai-video-editor-cooked/blob/9ac7dafd5a273baf006e58a30b622636a247e923/LICENSE",
+      "distribution": "link_only",
+      "state": "listed",
+      "runtime_status": "not_tested",
+      "reviewer": "AgentDance directory editorial review (Codex)",
+      "checked_at": "2026-12-12",
+      "reviewed_at": "2026-12-12",
+      "evidence": {
+        "url": "https://github.com/nextwork-projects/ai-video-editor-cooked/blob/9ac7dafd5a273baf006e58a30b622636a247e923/plugins/ai-editor/skills/post/SKILL.md",
+        "blob_sha": "ebbbf231a4f26bf2191905257da8f648e6ca1920",
+        "pinned_ref": "9ac7dafd5a273baf006e58a30b622636a247e923",
+        "checked_at": "2026-12-12T17:38:03.523178+00:00",
+        "default_branch": "main"
+      }
     }
   ]
 }

@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**145 skills · 79 trial-native · 35 trial-aware · 31 supporting** across 123 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**146 skills · 80 trial-native · 35 trial-aware · 31 supporting** across 123 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -18,7 +18,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 | --- | --- | --- | --- |
 | Plan & design trials | [8 skills](#plan--design-trials) | [13 skills](#plan--design-trials--trial-aware) | [7 skills](#plan--design-trials--supporting) |
 | Prepare variants | [15 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [14 skills](#prepare-variants--supporting) |
-| Publish trials | [45 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [3 skills](#publish-trials--supporting) |
+| Publish trials | [46 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [3 skills](#publish-trials--supporting) |
 | Measure & iterate | [11 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [7 skills](#measure--iterate--supporting) |
 
 ## Trial-native skills
@@ -123,6 +123,8 @@ These skills implement a trial setting, create trial variants or use trial resul
   Yogeshwar Kumar · [Upstream setup](https://github.com/inyogeshwar/meta-social-technologies-mcp/blob/7b86219db142b42fb9b68d42442ef2e1680c6296/README.md) · [MIT](https://github.com/inyogeshwar/meta-social-technologies-mcp/blob/7b86219db142b42fb9b68d42442ef2e1680c6296/LICENSE)
 - **[Metricool Trial Reels](https://github.com/ewaewianda/claude-skills/blob/02bf5c6337beb93aeefc17aa506b11c2318cf0c7/trial-reels/SKILL.md)** — Approve captions and dates, protect existing calendar slots and verify the trial setting again after scheduling. Metricool API access, browser control and reachable media. Recheck the current interface and account eligibility.<br>
   ewaewianda · [Upstream setup](https://github.com/ewaewianda/claude-skills/blob/02bf5c6337beb93aeefc17aa506b11c2318cf0c7/README.md) · [MIT](https://github.com/ewaewianda/claude-skills/blob/02bf5c6337beb93aeefc17aa506b11c2318cf0c7/LICENSE)
+- **[NextWork Post](https://github.com/nextwork-projects/ai-video-editor-cooked/blob/9ac7dafd5a273baf006e58a30b622636a247e923/plugins/ai-editor/skills/post/SKILL.md)** — Publish or schedule a finished video through Zernio. The Instagram trial option defaults to performance-based sharing. Check the strategy, account list and prior post ID before retrying an edited request. The NextWork editor plugin, Python 3.9+, a Zernio key and connected accounts. The creator must approve the file, caption, destinations, timing and sharing policy.<br>
+  NextWork · [Upstream setup](https://github.com/nextwork-projects/ai-video-editor-cooked/blob/9ac7dafd5a273baf006e58a30b622636a247e923/README.md) · [MIT](https://github.com/nextwork-projects/ai-video-editor-cooked/blob/9ac7dafd5a273baf006e58a30b622636a247e923/LICENSE)
 - **[NoimosAI CLI](https://github.com/AGOS-Labs/noimosai_skill/blob/8ac256699388c574fc4cba0a3bffa395d2b81a2a/skills/noimosai-cli/SKILL.md)** — Prepare an Instagram draft in the workspace with an explicit trial strategy in the Reel settings. Select scheduling only after the creator reviews the draft. NoimosAI Marketing Workspace, CLI authentication, workspace credits and a connected account.<br>
   AGOS Labs · [Upstream setup](https://github.com/AGOS-Labs/noimosai_skill/blob/8ac256699388c574fc4cba0a3bffa395d2b81a2a/README.md) · [Apache-2.0](https://github.com/AGOS-Labs/noimosai_skill/blob/8ac256699388c574fc4cba0a3bffa395d2b81a2a/LICENSE)
 - **[OmniSocials](https://github.com/OmniSocials/omnisocials-agent-skills/blob/852049c74c8071543ff615d53f790dd37ff31cb2/skills/omnisocials/SKILL.md)** — Inspect a post’s trial setting and choose how Instagram should handle graduation when preparing a Reel. Authorized OmniSocials account and CLI. The stored setting alone cannot confirm graduation.<br>

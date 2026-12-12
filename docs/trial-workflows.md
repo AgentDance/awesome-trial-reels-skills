@@ -121,6 +121,7 @@ Read the Instagram destination back from the saved job when the provider exposes
 
 | Skill | Provider-specific setting | Common mistake |
 | --- | --- | --- |
+| [NextWork Post](https://github.com/nextwork-projects/ai-video-editor-cooked/blob/9ac7dafd5a273baf006e58a30b622636a247e923/plugins/ai-editor/skills/post/SKILL.md) | The [NextWork sender](https://github.com/nextwork-projects/ai-video-editor-cooked/blob/9ac7dafd5a273baf006e58a30b622636a247e923/plugins/ai-editor/lib/ai_editor/post.py) applies `--trial` to Instagram destinations. It defaults to automatic sharing. Add `--graduate manual` when the creator wants to decide. | Leaving other networks in the request. The Instagram flag does not remove them. |
 | [SocialClaw](https://github.com/ndesv21/socialclaw/blob/2071b1046251633205e894e974202ca54a79278a/skill/SKILL.md) | In the [standalone Instagram settings](https://github.com/ndesv21/socialclaw/blob/2071b1046251633205e894e974202ca54a79278a/src/lib/publish-settings.mjs), verify `instagramTrialReelGraduationStrategy` on the video. | Sending a Story or a blank strategy. The standalone path omits the trial field in both cases. |
 | [PostOnce API](https://postonce.to/api/openapi.json) | Set `publish_as_trial_reel` on the Instagram target and confirm `trial_graduation`. | Assuming a manual graduation default turns on trial mode. The trial flag defaults to false. |
 | [bundle.social CLI](https://github.com/bundleglobal/bundlesocial-cli/blob/142be51f9d53bd6e0b9499bbadcc320fe53ad2c7/SKILL.md) | Select `REEL` and verify `data.INSTAGRAM.trialParams.graduationStrategy` in the [CLI field guide](https://github.com/bundleglobal/bundlesocial-cli/blob/142be51f9d53bd6e0b9499bbadcc320fe53ad2c7/PROVIDER_SETTINGS.md) or [MCP reference](https://github.com/bundleglobal/bundlesocial-mcp/blob/978950092c2ad09cea9da278c8fa199d42565e8a/src/platform-reference.ts). | Assuming the [n8n form](https://github.com/bundleglobal/bundlesocial-n8n/blob/8c6642983e11a9fe682fa9f0263be40ed8a392c7/nodes/BundleSocial/generated/post.ts) enables a trial automatically. The inner selector defaults to manual, but its parent collection starts empty. |
@@ -183,6 +184,18 @@ Keep one review record for the account, export ID, caption, cover, time with zon
 
 **Worked edit.** A trial at 13:00 with manual sharing moves to 15:00 in the same time zone. If the new record says regular Reel, hold it. If it still says manual trial, confirm that the time change is covered by the approval and that no other live job remains for 13:00.
 
+### What does a preview send?
+
+Ask which of three actions the creator has approved. A file can leave the device before it is posted.
+
+| Action | Example | Evidence to retain |
+| --- | --- | --- |
+| Local review | Inspect the file and opening frame without uploading. | File hash, version and timecoded comments. |
+| Remote processing | The [CampusAI Trial Reels](https://github.com/CampusAI-app/campusai-studio/blob/d759e493f75bf2f212bc450f5433d2a0e62d3cea/companion-skills/trial-reels/SKILL.md) [upload check](https://github.com/CampusAI-app/campusai-studio/blob/d759e493f75bf2f212bc450f5433d2a0e62d3cea/companion-skills/trial-reels/scripts/post_trial.py) creates a container, uploads the file and checks processing before `--check` returns. | Destination and container ID. No publication confirmed. |
+| Publication | A separate publish request makes the post available. | Media ID, account, trial setting and receipt. |
+
+Keep each cut’s decision separate. In [an agency’s draft review workflow](https://playpause.io/blogs/how-to-share-a-draft-reel-on-instagram), feedback on a screen recording had to be matched back to an edit. If the first second is removed, recheck the affected comments against the new file. [Timeliner](https://timeliner.io/features/instagram-trial-reels) describes approving each opening independently.
+
 ### Verify the cover and soundtrack
 
 Take the approved preview and compare it with the effective settings for **this** channel. A successful video upload does not settle either question.
@@ -229,6 +242,10 @@ With [Instagram Caption to Publish](https://github.com/IvanBBaev/instagram-mcp/b
 | The job already published | Keep its media ID. Do not submit another copy. |
 | A container is still processing | Compare its original audience and approval with the intended release. The [resume logic](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/src/tools/publish-flow.ts) ignores new content settings, including trial mode. See the [test for ignored settings](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/test/tools/publishing.test.ts). |
 | The existing container was created for ordinary distribution or its settings are unknown | Hold the job. Adding a trial option while resuming cannot convert that container. Reconcile its state before considering a replacement. |
+
+**Retry or revision?** The [NextWork sender](https://github.com/nextwork-projects/ai-video-editor-cooked/blob/9ac7dafd5a273baf006e58a30b622636a247e923/plugins/ai-editor/lib/ai_editor/post.py) derives its retry key from the resolved path, destinations, caption and scheduled time string. It omits file bytes, time zone, title, trial mode and graduation strategy. [Zernio’s retry guide](https://docs.zernio.com/guides/idempotency) explains that reusing a key for a different post can return the earlier post.
+
+For example, switching a regular request to manual trial at the same path, targets, caption and time leaves this key unchanged. Look up the existing job first. Compare the returned ID and approved version. Reconcile the earlier job before approving any replacement. A successful response by itself does not confirm that a revised trial was created.
 
 ### Is the Reel still live?
 
