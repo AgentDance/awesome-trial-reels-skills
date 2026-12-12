@@ -7,7 +7,7 @@ Decide what you want to learn before choosing an editor or a publishing service.
 **Jump to a decision**
 
 - **Drafts** · [Start from Threads](#turn-a-threads-question-into-a-reel) · [Choose the opening](#test-one-opening) · [Count distinct lines](#how-many-distinct-openings-did-you-make) · [Check text on screen](#inspect-the-text-in-the-export) · [Review captions](#can-a-viewer-read-the-captions) · [Review a translation](#review-an-opening-in-another-language) · [Verify delivery](#verify-the-delivered-video) · [Check sound](#does-the-sound-still-match)
-- **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
+- **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release) · [Check a sponsorship](#review-a-sponsored-trial) · [Find a second post](#will-this-create-another-post)
 - **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Interrupted uploads](#resume-an-interrupted-upload) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
 - **Reports** · [Identify trials](#identify-the-trial-before-ranking-it) · [Choose a comparison group](#choose-the-comparison-group) · [Inspect imported data](#check-the-imported-numbers)
 - **Results** · [Check time zones](#check-the-review-clock) · [Compare equal ages](#example-with-staggered-posts) · [Separate platform totals](#separate-platform-totals) · [Check the deciding metric](#which-metric-picked-the-winner) · [Compare follows](#which-opening-earned-more-follows) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check a changed link](#did-the-profile-link-change) · [Check performance after sharing](#did-a-strong-trial-carry-over)
@@ -253,6 +253,31 @@ Start with one row per file and destination. Record the requested account, origi
 | A VibeSchedule job says a person will publish it. The request was to publish automatically and let the creator decide on wider sharing. | Correct the delivery setting separately from the graduation choice. Reconfirm the account and time. |
 | [vidIQ Publishing](https://github.com/vid-io/vidiq-mcp/blob/a8b3c5b701d9cbf033555688351e90c2836cf641/skills/vidiq-publishing/SKILL.md) includes the same Instagram account in a multi-network draft and the [dedicated Reel flow](https://github.com/vid-io/vidiq-mcp/blob/a8b3c5b701d9cbf033555688351e90c2836cf641/skills/vidiq-publishing/references/platforms-and-media.md). | Hold both until the duplicate destination is resolved. The dedicated tool publishes directly and uses its own approval and job tracking. |
 | An [OmniSocials badge](https://omnisocials.com/changelog/2026-11-03) says Trial. | Record how the Reel started. Check Instagram for whether it was later shared with everyone. |
+
+### Review a sponsored trial
+
+Record the required audience, approved cut, disclosure wording, partner accounts and release deadline. [Make Influence’s campaign checklist](https://www.makeinfluence.com/en/academy/instagram-trial-reels-testing-content-on-non-followers-first-and-what-it-means-for-sponsored-content) raises a practical question. If the brief requires a follower release on a fixed date, who will confirm it if automatic sharing never happens?
+
+| Requirement | Evidence to check |
+| --- | --- |
+| Paid partnership and named sponsor | Confirm the label and intended brand are available **together with trial mode** on this route. [ShortSync’s Reel settings](https://www.shortsync.app/docs/platforms/instagram-reels) describes a brand approval step and linked controls across destinations. Verify every selected network. |
+| Collaborator invitation | [Vista Social MCP controls](https://support.vistasocial.com/hc/en-us/articles/50115412758683-Post-customizations-available-per-network-via-Vista-Social-s-MCP) excludes collaborators on trial Reels. [William Gao’s Instagram MCP](https://github.com/William-Gao/instagram-mcp/blob/d8e1adf7ae1cb071c490d0fca379386d020b6cd0/src/instagram_mcp/tools/publish.py) drops the collaborator list when trial mode is on. Ask for a new delivery decision if the invitation was required. |
+| Tagged product | Check the shop, product and account on the chosen route. A tag does not confirm the named sponsor. |
+| Partner identity | [OpenCore’s Instagram implementation](https://github.com/opencoredev/social-sdk/blob/a67a9e94cf8d4b2155c6828ebca733a203b59676/packages/social-sdk/src/platforms/instagram.ts) accepts numeric Instagram sponsor IDs as strings. Preserve the exact characters from the source. ShortSync asks for usernames in its interface. Confirm they refer to the intended accounts. |
+
+**Synthetic ID check.** JavaScript converts both `"9007199254740992"` and `"9007199254740993"` to the same value with `Number()`. Keep the strings intact when joining approvals to requests.
+
+Classify each combination as confirmed for that route, ruled out by the provider or unverified. A provider listing both controls separately, a serialized request or a mock test leaves the combination unverified. Keep the draft on hold if required details cannot be confirmed.
+
+### Will this create another post?
+
+[ShortSync’s Reel settings](https://www.shortsync.app/docs/platforms/instagram-reels) describes an optional second, ordinary Reel scheduled after the trial. It has its own entry. Sharing the existing trial more widely and creating a new post are separate actions.
+
+1. Match the trial’s media ID with the source file and any pending job ID. Record the intended number of posts.
+2. If automatic sharing is enabled or wider sharing already happened, flag any later job for the same file. Manual mode still allows the creator to share the trial before that job runs.
+3. Verify which action the creator approved. Leave unconfirmed jobs for review. If another post already exists, report its own ID and counts.
+
+This addresses [a creator’s repost question](https://www.reddit.com/r/InstagramMarketing/comments/1n51dbx/do_you_repost_trial_reels_to_your_followers/). Two publication records can establish two posts. They cannot show whether a particular viewer saw both.
 
 ### Which audience saw it?
 
