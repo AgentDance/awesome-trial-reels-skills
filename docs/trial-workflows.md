@@ -1,0 +1,54 @@
+# Choose a Trial Reels workflow
+
+[Directory](../README.md) · [Projects and skill ideas](skill-ideas.md)
+
+Decide what you want to learn before choosing an editor or a publishing service. A change to a whole cut can tell you which **version** to explore. To learn about an **opening**, keep the rest of the cut fixed.
+
+## Test one opening
+
+| Starting point | Use | What to keep |
+| --- | --- | --- |
+| One topic, no footage | [Instagram Reels Hooks](https://github.com/iamvasee/instagram-reels-hooks/blob/b45e2beb3acf490aacb6ba80336fa50e3256c061/skills/instagram-reels-hooks/SKILL.md) | Pick two distinct promises you can substantiate with the same demonstration. |
+| A long recording | [Long Form Clip Finder](https://github.com/orgrowth/long-form-clip-finder/blob/a4783dbf4d69bbbeaa960ed4ce56756570ab4082/SKILL.md) | Choose one self-contained segment. Record the source timecodes before making a second opening. |
+| A finished clip | [OpenGrowth Trial Reels](https://github.com/monid-ai/skills/blob/ee3bec4b759c063143aa7489343d62b2457fb9fb/opengrowth/skills/trial-reels/SKILL.md) and [A/B Hook Tester](https://github.com/bagelunit/bagelunit-reel-kit/blob/42cbf840aca03fed71c038872c14985b3ac710bb/template/.claude/skills/ab-hook-tester/SKILL.md) | Keep the same body, audio, duration, post caption and export settings. Give each file its own version ID. |
+| An Edits project on Mac | [Edits Variants](https://github.com/TaricaTarica/instagram-edits-agent-skills/blob/960af12b26a2d561239fb476858b0ee77656105c/plugin/skills/edits-variants/SKILL.md) and [Edits QA](https://github.com/TaricaTarica/instagram-edits-agent-skills/blob/960af12b26a2d561239fb476858b0ee77656105c/plugin/skills/edits-qa/SKILL.md) | Make separate drafts. For a text-only test, freeze the timeline and inspect both the first frame and the transition into the shared body. |
+| Several creative directions | [Trial Reels for Codex (Spanish)](https://github.com/CarlesFor/editar-reels-y-crear-trial-reels-con-codex/blob/2e9fe295778f21dfcedc9c50d4766f3124f28f52/skills/trial-reels/SKILL.md) | List the differences in order, sound and pacing. Report this as a comparison of complete edits. |
+
+**Example brief for an agent**
+
+> Use my pottery clip to test whether naming the problem helps. A says “Watch the rim as I lift.” B says “Why does the rim buckle?” Change only that text from 0 to 2 seconds. Preserve the original. Return two previews, a list of differences and an export check. Stop before uploading. I’ll compare skip rate at 24 hours and use shares per reached account as context.
+
+## Check a publishing integration
+
+For each version, confirm the account, approved file, caption, local time with time zone, trial setting and sharing choice. Use only an authorized account. If trial mode is unavailable, leave the draft unsent. A regular Reel changes the audience.
+
+| Route | Where the trial choice appears | What to verify |
+| --- | --- | --- |
+| Instagram app | [Meta’s walkthrough](https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/) | Check the Trial switch and automatic sharing on the intended account. Some followers may still encounter a trial through a share or other surfaces. |
+| Metricool | [Metricool Trial Reels](https://github.com/ewaewianda/claude-skills/blob/02bf5c6337beb93aeefc17aa506b11c2318cf0c7/trial-reels/SKILL.md) and [Planner documentation](https://help.metricool.com/how-to-publish-instagram-trial-reels-in-metricool-q27tj) | Reopen the draft after changes. A visible option in Planner does not establish account eligibility. Inspect the publish result. |
+| Zernio | [Trial Post](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/social/trial-post/SKILL.md) or [Schedule Post](https://github.com/tenfoldmarc/schedule-post/blob/803b116e194e3e677865e84394faec87d6fa6fc2/SKILL.md) and the [provider changelog](https://docs.zernio.com/changelog) | Look for `isTrialReel` and `trialGraduationStrategy` on the Instagram target when available. Record an absent field as unverified. |
+| Upload-Post | [Reels Publisher (Russian)](https://github.com/artemiimillier/reels-autopost-skill/blob/9cf64bd0d9ed5f0ef849d0e6f8d03016aabb91d8/skills/reels-publisher/SKILL.md) and the [share mode reference](https://docs.upload-post.com/api/upload-video/) | Verify the Instagram `share_mode`. If processing is pending, look up the original request before retrying. |
+| Inrō | [Inrō Client Post Scheduler](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/client-post-scheduler/SKILL.md) | Verify the client ID, publishing permission and trial label at creation. An approval card alone is a draft. |
+| Self-managed queue | [Shorts Schedule](https://github.com/MarioRodrigues10/shorts/blob/4c582cab0d9791c9c0d608c3012e870df5c55b25/.claude/skills/shorts-schedule/SKILL.md) | Review cloud permissions and cost. Preview the time slot, then reconcile the job with the published media ID. |
+
+Record **scheduled**, **published as a trial** and **shared with everyone** separately. A scheduling receipt establishes only the first state. When the creator chooses manual release, verify the existing trial in Instagram before sharing it. A fresh upload creates another observation.
+
+## Compare results
+
+[Meta describes](https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/) an initial look at engagement around 24 hours and an optional automatic sharing decision based on views during the first 72 hours. Neither is a universal threshold for choosing a winning edit.
+
+**Illustrative observations** from one account and one Insights source, all times UTC. Both clips were still trials when measured. Each snapshot is cumulative.
+
+| Opening | Published | Measured | Age | Views | Skip rate |
+| --- | --- | --- | ---: | ---: | ---: |
+| A | May 4, 09:00 | May 5, 09:00 | 24 h | 1,200 | 42% |
+| B | May 4, 12:00 | May 5, 09:00 | 21 h | 1,000 | — |
+| B | May 4, 12:00 | May 5, 12:00 | 24 h | 1,500 | 32% |
+
+At 09:00 the two clips are three hours apart in age. Wait for B’s 24-hour snapshot. At equal ages B has **300 more views** (300 ÷ 1,200 = **25%** lift) and **10 percentage points lower** skip rate (32% − 42%). Do not add B’s snapshots together. If the control has zero views, report only the absolute difference. Missing skip rate stays unknown.
+
+Use [Reel Scorecard](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/social/reel-scorecard/SKILL.md) for a ledger, [Reels Hook Lab](https://github.com/Sarsher/reels-hook-lab/blob/a7764d85bd1a8017b9149d7d812686875737b1e7/SKILL.md) to interpret placement and audience, or [Post-Mortem](https://github.com/corbinsylk/post-mortem/blob/38d2c9c9b9c74086b9ad42e9c8c267fadae37366/.claude/skills/post-mortem/SKILL.md) to connect a visible drop to a spoken line. Separate any snapshot taken after wider sharing. Audiences and distribution times can still differ, so try the same opening pattern on a second clip before generalizing.
+
+**Example request for an agent**
+
+> Use only the supplied snapshots. Group by account, source, test and distribution state. Show elapsed ages and flag missing fields. Compare only matching ages. Explain one alternative reason for the difference and suggest a follow-up. Leave sharing to me.

@@ -87,7 +87,9 @@ def render(rows,view):
                'Choose a meaningful change to an existing Reel, publish it as a trial and decide what deserves a second cut. The links go directly to the people who wrote the skills.',
                f"**Start with your next step** · Make variants with {by_name['OpenGrowth Trial Reels']} · Publish through {by_name['Trial Post']} · Compare hooks with {by_name['Reel Scorecard']}.",
                nav(['Trial-native skills','Trial-aware skills','Supporting skills','Workflow','Platform references']),
-               f"**{levels['native']} trial-native · {levels['aware']} trial-aware · {levels['supporting']} supporting.** For profiles, Stories and carousels, see [Awesome Instagram Skills]({WIDE}).",
+               f"**{levels['native']} trial-native · {levels['aware']} trial-aware · {levels['supporting']} supporting** across {len({r['repo'] for r in skills})} upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills]({WIDE}).",
+               '**Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)',
+               '**For skill authors** · [Adapt an existing project](docs/skill-ideas.md#projects-to-adapt) · [Explore requested capabilities](docs/skill-ideas.md#skill-briefs). These design notes are separate from the skill count.',
                '## Trial-native skills','These sources implement a trial setting, create specifically designed trial variants, or make decisions from trial observations. Choose by the stage you need.']
         for stage in STAGES:
             group=[r for r in skills if r['trial_level']=='native' and r['trial_stage']==stage]
