@@ -4,11 +4,19 @@
 
 Decide what you want to learn before choosing an editor or a publishing service. A change to a whole cut can tell you which **version** to explore. To learn about an **opening**, keep the rest of the cut fixed.
 
+## Check for distribution warnings
+
+Design alternatives as **drafts**. A matched edit does not guarantee equal distribution or permission to post similar files repeatedly. Two creators reported warnings even after changing their openings. These are individual reports about their accounts. [Creator report](https://www.reddit.com/r/InstagramMarketing/comments/1y9yxov/trial_reels_keep_getting_flagged_as_duplicate/) · [Second case](https://www.reddit.com/r/InstagramMarketing/comments/1wup880/can_we_really_test_with_trial_reel_in_late_2026/)
+
+If B receives a distribution warning, save the exact notice, its time and the affected version. Pause related uploads. Even at equal ages, lower views on B cannot establish that its opening was weaker. Mark the pair **inconclusive**. Low views alone do not establish a restriction. Review drafts privately or try the idea on a new original recording and document the other changes.
+
 ## Test one opening
 
 | Starting point | Use | What to keep |
 | --- | --- | --- |
 | One topic, no footage | [Instagram Reels Hooks](https://github.com/iamvasee/instagram-reels-hooks/blob/b45e2beb3acf490aacb6ba80336fa50e3256c061/skills/instagram-reels-hooks/SKILL.md) | Pick two distinct promises you can substantiate with the same demonstration. |
+| A shot list | [PostOnce Reel Script](https://github.com/postoncehq/instagram-mcp/blob/916620361489a682627cf0c68e0eb3838f5dea3e/skills/instagram-reel-script/SKILL.md) | Separate the spoken line, opening image and text. If all three move together, judge the opening as a whole. |
+| Two kinds of text | [Social Media Skills Hook Writer](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/skills/hook-writer-sms/SKILL.md) | Label the text in the first frame separately from line one of the post caption. |
 | A long recording | [Long Form Clip Finder](https://github.com/orgrowth/long-form-clip-finder/blob/a4783dbf4d69bbbeaa960ed4ce56756570ab4082/SKILL.md) | Choose one self-contained segment. Record the source timecodes before making a second opening. |
 | A finished clip | [OpenGrowth Trial Reels](https://github.com/monid-ai/skills/blob/ee3bec4b759c063143aa7489343d62b2457fb9fb/opengrowth/skills/trial-reels/SKILL.md) and [A/B Hook Tester](https://github.com/bagelunit/bagelunit-reel-kit/blob/42cbf840aca03fed71c038872c14985b3ac710bb/template/.claude/skills/ab-hook-tester/SKILL.md) | Keep the same body, audio, duration, post caption and export settings. Give each file its own version ID. |
 | An Edits project on Mac | [Edits Variants](https://github.com/TaricaTarica/instagram-edits-agent-skills/blob/960af12b26a2d561239fb476858b0ee77656105c/plugin/skills/edits-variants/SKILL.md) and [Edits QA](https://github.com/TaricaTarica/instagram-edits-agent-skills/blob/960af12b26a2d561239fb476858b0ee77656105c/plugin/skills/edits-qa/SKILL.md) | Make separate drafts. For a text-only test, freeze the timeline and inspect both the first frame and the transition into the shared body. |
@@ -17,6 +25,12 @@ Decide what you want to learn before choosing an editor or a publishing service.
 | Three graphic treatments | [Shorts Layouts Trial Reels](https://github.com/aibeforeyouclick/shorts-layouts/blob/edc42cda2c3e179e2dfe5dcdf53318bd4d0a08df/.claude/skills/trial-reels/SKILL.md) | Hold the voice and footage constant. If both typography and wording change, name the whole title screen as the variable. |
 | A client-approved edit | [Editor Superengine Reel Trials](https://github.com/joeoliveimpact/revxl-marketplace/blob/460c81cd428dc96d37c950a2a8d5dff640592959/plugins/editor-superengine/skills/reel-trials/SKILL.md) | Use the original as the control. A client’s keep/skip choice records a preference. Test the chosen version with an audience separately. |
 | Several creative directions | [Trial Reels for Codex (Spanish)](https://github.com/CarlesFor/editar-reels-y-crear-trial-reels-con-codex/blob/2e9fe295778f21dfcedc9c50d4766f3124f28f52/skills/trial-reels/SKILL.md) | List the differences in order, sound and pacing. Report this as a comparison of complete edits. |
+
+### Check a different-length opening
+
+For an existing HyperFrames edit, [Reel Kit Talking Head](https://github.com/donnfelker/reel-kit/blob/177b2839b2cd426ec8413b0581eaa3cd2fd6f893/skills/talking-head/SKILL.md) includes a [replacement script](https://github.com/donnfelker/reel-kit/blob/177b2839b2cd426ec8413b0581eaa3cd2fd6f893/skills/talking-head/scripts/variants/rehook_hf.py) that updates files in place. Duplicate the project first. If an opening grows from 1.5 to 2.0 seconds with the same transition, check that the first body clip starts 0.5 seconds later and its captions still match the voice.
+
+For a rearranged story, [Sunith Reel Editor](https://github.com/sunithvs/video-agent-skill/blob/6ccc8f2fdbd177a3306377e866c8724a512bffcb/plugins/video-editor/skills/reel-editor/SKILL.md) moves graphics and cues with source segments. Inspect both sides of each join and check the [per-version renders](https://github.com/sunithvs/video-agent-skill/blob/6ccc8f2fdbd177a3306377e866c8724a512bffcb/plugins/video-editor/skills/reel-editor/assets/project/scripts/render_variants.sh). When duration changes, record it as a second difference even if the body stayed intact.
 
 ### When the opening lines are already written
 
@@ -134,3 +148,17 @@ Use [Reel Scorecard](https://github.com/jsath/claude-skills/blob/e84c14576a2a800
 **Example request for an agent**
 
 > Use only the supplied snapshots. Group by account, source, test and distribution state. Show elapsed ages and flag missing fields. Compare only matching ages. Explain one alternative reason for the difference and suggest a follow-up. Leave sharing to me.
+
+### Did a strong trial carry over?
+
+Keep the trial reading at a fixed age. For the same media ID, also capture cumulative views at wider sharing and exactly one agreed interval later. Subtract only comparable readings from the same counter and source. A missing boundary, a counter reset or a new upload leaves the increment unknown.
+
+**Illustrative example** with both releases at trial age 24 hours.
+
+| Reel | Trial views at release | Total 24 h later | Added in the next 24 h |
+| --- | ---: | ---: | ---: |
+| A | 2,000 | 2,300 | 300 |
+| B | 800 | 1,700 | 900 |
+| C | 600 at trial age 24 h, never released | — | — |
+
+A still leads on total views. B added more after sharing. The added views can include non-followers. Keep C in the trial list with no release outcome. If only strong trials get released, their results cannot tell you how the others would have performed. [Prediction question](https://www.reddit.com/r/Instagram/comments/1y843w6/trial_reels_has_anyone_actually_used_them_and_did/)

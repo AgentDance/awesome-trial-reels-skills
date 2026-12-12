@@ -6,16 +6,18 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**114 skills · 70 trial-native · 30 trial-aware · 14 supporting** across 101 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**118 skills · 71 trial-native · 30 trial-aware · 17 supporting** across 105 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
+
+**Before posting variants** · Compare drafts first. If Instagram flags a version, [pause the comparison](docs/trial-workflows.md#check-for-distribution-warnings). Matching edits cannot guarantee equal distribution.
 
 **For skill authors** · [Adapt an existing project](docs/skill-ideas.md#projects-to-adapt) · [Explore requested capabilities](docs/skill-ideas.md#skill-briefs). These design notes are separate from the skill count.
 
 | Stage | Trial-native | Trial-aware | Supporting |
 | --- | --- | --- | --- |
-| Plan & design trials | [8 skills](#plan--design-trials) | [10 skills](#plan--design-trials--trial-aware) | [2 skills](#plan--design-trials--supporting) |
-| Prepare variants | [13 skills](#prepare-variants) | [12 skills](#prepare-variants--trial-aware) | [8 skills](#prepare-variants--supporting) |
+| Plan & design trials | [8 skills](#plan--design-trials) | [10 skills](#plan--design-trials--trial-aware) | [4 skills](#plan--design-trials--supporting) |
+| Prepare variants | [14 skills](#prepare-variants) | [12 skills](#prepare-variants--trial-aware) | [9 skills](#prepare-variants--supporting) |
 | Publish trials | [40 skills](#publish-trials) | [3 skills](#publish-trials--trial-aware) | [1 skill](#publish-trials--supporting) |
 | Measure & iterate | [9 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [3 skills](#measure--iterate--supporting) |
 
@@ -64,6 +66,8 @@ These skills implement a trial setting, create trial variants or use trial resul
   AI Before You Click · [Upstream setup](https://github.com/aibeforeyouclick/shorts-layouts/blob/edc42cda2c3e179e2dfe5dcdf53318bd4d0a08df/README.md) · [MIT](https://github.com/aibeforeyouclick/shorts-layouts/blob/edc42cda2c3e179e2dfe5dcdf53318bd4d0a08df/LICENSE)
 - **[Six Text Hooks (Spanish)](https://github.com/clabza16/skills-edicion/blob/830dea78ccb80ac693b26aa6b52b783a006d7f19/trial-reels/SKILL.md)** — Read approved lines from a text file, render opening overlays and review a cover still for every version. The creator uploads the chosen files. A clean export without an existing title, Python, Pillow and FFmpeg. Use a fresh output folder to avoid overwriting files.<br>
   Claudio Albornoz · [Upstream setup](https://github.com/clabza16/skills-edicion/blob/830dea78ccb80ac693b26aa6b52b783a006d7f19/README.md) · [MIT](https://github.com/clabza16/skills-edicion/blob/830dea78ccb80ac693b26aa6b52b783a006d7f19/LICENSE)
+- **[Sunith Reel Editor](https://github.com/sunithvs/video-agent-skill/blob/6ccc8f2fdbd177a3306377e866c8724a512bffcb/plugins/video-editor/skills/reel-editor/SKILL.md)** — Recut a recording for Instagram trials using source time ranges. Inspect stills around each join and check that captions, graphics and sound cues moved with their segments. Compare whole edits if the order changes. Claude Code on macOS or Linux, FFmpeg, Node 18+, uv, Chrome or Chromium and a local transcription model.<br>
+  sunithvs · [Upstream setup](https://github.com/sunithvs/video-agent-skill/blob/6ccc8f2fdbd177a3306377e866c8724a512bffcb/README.md) · [Apache-2.0](https://github.com/sunithvs/video-agent-skill/blob/6ccc8f2fdbd177a3306377e866c8724a512bffcb/LICENSE)
 - **[Talking-head Trial Reels](https://github.com/artemnovitckii/claude-editing-skills/blob/beff6b868a8c1bdfad8661bd8a298497e75568a3/skills/trial-reels/SKILL.md)** — Package the same take three ways, with a headline, a highlighted phrase or a visualized number. FFmpeg, Node and a Groq transcription key. Multiple visual changes make this a packaging comparison.<br>
   Artem Novitckii · [Upstream setup](https://github.com/artemnovitckii/claude-editing-skills/blob/beff6b868a8c1bdfad8661bd8a298497e75568a3/README.md) · [MIT for code, separate font and media terms](https://github.com/artemnovitckii/claude-editing-skills/blob/beff6b868a8c1bdfad8661bd8a298497e75568a3/LICENSE)
 - **[Trial Reel Lab](https://github.com/corbinsylk/trial-reel-lab/blob/59ebda50ab6ea79a0744b95f7d11ee913b4fa206/.claude/skills/trial-reel-lab/SKILL.md)** — Move a later sentence to the opening and draft captions for a set of exports. Review the cold open for context and skip cosmetic copies. Python, FFmpeg, whisper.cpp and a local model. The creator chooses what to post.<br>
@@ -261,6 +265,10 @@ Use these for one part of a test. Confirm trial support separately before publis
   Frank Heijdenrijk · [Upstream setup](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/README.md) · [MIT](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
 - **[Kabo Platform Rule Check](https://github.com/kabo-sh/kabo-mcp-plugin/blob/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a/skills/verify-platform-rule/SKILL.md)** — The source list distinguishes Meta’s trial announcements from claims they cannot establish. Record the scope, date and gaps before relying on a threshold. Kabo MCP, Python 3, local workspace access and network access to the sources.<br>
   Dealism · [Upstream setup](https://github.com/kabo-sh/kabo-mcp-plugin/blob/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a/README.md) · [MIT](https://github.com/kabo-sh/kabo-mcp-plugin/blob/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a/LICENSE)
+- **[PostOnce Reel Script](https://github.com/postoncehq/instagram-mcp/blob/916620361489a682627cf0c68e0eb3838f5dea3e/skills/instagram-reel-script/SKILL.md)** — Review the first shot, spoken line and on-screen text together. Keep two of the three fixed to isolate a single creative change in the draft. An agent for scripting. The separate publishing step needs an authorized PostOnce connection. Verify trial support separately.<br>
+  PostOnce · [Upstream setup](https://github.com/postoncehq/instagram-mcp/blob/916620361489a682627cf0c68e0eb3838f5dea3e/README.md) · [MIT](https://github.com/postoncehq/instagram-mcp/blob/916620361489a682627cf0c68e0eb3838f5dea3e/LICENSE)
+- **[Social Media Skills Hook Writer](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/skills/hook-writer-sms/SKILL.md)** — Separate the opening line of the post caption from the text inside the Reel. Freeze one when comparing drafts of the other. An agent with a topic, audience and draft. The companion social media context skill can supply voice preferences.<br>
+  Social Media Skills Contributors · [Upstream setup](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/README.md) · [MIT](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/LICENSE)
 
 ### Prepare variants — supporting
 
@@ -280,6 +288,8 @@ Use these for one part of a test. Confirm trial support separately before publis
   Monid · [Upstream setup](https://github.com/monid-ai/skills/blob/ee3bec4b759c063143aa7489343d62b2457fb9fb/README.md) · [MIT](https://github.com/monid-ai/skills/blob/ee3bec4b759c063143aa7489343d62b2457fb9fb/LICENSE)
 - **[Reel Captions](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/video/reel-captions/SKILL.md)** — Freezes Instagram post copy while a different element is tested. Supply the final script or video and the creator’s caption settings. These are post descriptions.<br>
   Johann (@johannships) · [Upstream setup](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/README.md) · [MIT](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/LICENSE)
+- **[Reel Kit Talking Head](https://github.com/donnfelker/reel-kit/blob/177b2839b2cd426ec8413b0581eaa3cd2fd6f893/skills/talking-head/SKILL.md)** — When replacing a cold open, shift the existing body clips by the change in duration. Check the join, captions and styling before comparing edits. Claude Code plugin, Python 3.10+, FFmpeg, Node 18+, HyperFrames and Chromium. Work on a copy of the project.<br>
+  Donn Felker · [Upstream setup](https://github.com/donnfelker/reel-kit/blob/177b2839b2cd426ec8413b0581eaa3cd2fd6f893/README.md) · [MIT](https://github.com/donnfelker/reel-kit/blob/177b2839b2cd426ec8413b0581eaa3cd2fd6f893/LICENSE)
 
 ### Publish trials — supporting
 
