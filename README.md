@@ -6,11 +6,16 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**11 trial-native · 7 trial-aware · 8 supporting.** For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**12 trial-native · 7 trial-aware · 8 supporting.** For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 ## Trial-native skills
 
 These sources implement a trial setting, create specifically designed trial variants, or make decisions from trial observations. Choose by the stage you need.
+
+### Plan & design trials
+
+- **[Trial Reels Studio](https://github.com/ritu-dadhwal4/instagram-video-skills/blob/e58f149e50659066fe3557544db70402fcf5f9af/skills/trial-reels-studio/SKILL.md)** — Compare two opening lines on phone mockups while keeping the rest of the Reel fixed. The board records the winner you report. Claude Whiteboard for the live board. Use the format table for private projects. The Python builders delete files in the output folder. Always supply a new empty directory.<br>
+  Ritu Dadhwal · [Upstream setup](https://github.com/ritu-dadhwal4/instagram-video-skills/blob/e58f149e50659066fe3557544db70402fcf5f9af/README.md) · [MIT](https://github.com/ritu-dadhwal4/instagram-video-skills/blob/e58f149e50659066fe3557544db70402fcf5f9af/LICENSE)
 
 ### Prepare variants
 
@@ -106,6 +111,6 @@ Use these for one step. For a trial publication use a source in the trial-native
 
 ## About this directory
 
-Last source review **2026-12-10**. Entries link to the reviewed upstream revision and setup instructions. Review covered source and documentation. Installation, connector charges and live publishing were not tested. See the [catalog evidence](data/directory.json) and [selection and update process](CONTRIBUTING.md).
+Last source review **2026-12-12**. Entries link to the reviewed upstream revision and setup instructions. Review covered source and documentation. Installation, connector charges and live publishing were not tested. See the [catalog evidence](data/directory.json) and [selection and update process](CONTRIBUTING.md).
 
 Maintained by [ReelTrials](https://reeltrials.com/), which develops Trial Reels automation.
