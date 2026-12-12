@@ -15,6 +15,8 @@ If B receives a distribution warning, save the exact notice, its time and the af
 | Starting point | Use | What to keep |
 | --- | --- | --- |
 | One topic, no footage | [Instagram Reels Hooks](https://github.com/iamvasee/instagram-reels-hooks/blob/b45e2beb3acf490aacb6ba80336fa50e3256c061/skills/instagram-reels-hooks/SKILL.md) | Pick two distinct promises you can substantiate with the same demonstration. |
+| An idea and a creator profile | [Content Creator Reel Pipeline](https://github.com/SDeath-Scythe/Content-creator-plugin/blob/c62c6b6c3d9ae36b0926fa90e617e102a6d2fc9c/skills/reel-pipeline/SKILL.md) | Compare the proposed first three seconds with the script and record the intended distribution in the plan. |
+| Retakes of a scripted talk | [Script Cut Reel](https://github.com/Talha199/script-cut-reel/blob/5d00b64961da87bb61373a77008e22498297561c/SKILL.md) | Identify the first segment in each render and inspect the phone previews. A checklist records intent. It does not publish the file. |
 | A shot list | [PostOnce Reel Script](https://github.com/postoncehq/instagram-mcp/blob/916620361489a682627cf0c68e0eb3838f5dea3e/skills/instagram-reel-script/SKILL.md) | Separate the spoken line, opening image and text. If all three move together, judge the opening as a whole. |
 | Two kinds of text | [Social Media Skills Hook Writer](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/skills/hook-writer-sms/SKILL.md) | Label the text in the first frame separately from line one of the post caption. |
 | A long recording | [Long Form Clip Finder](https://github.com/orgrowth/long-form-clip-finder/blob/a4783dbf4d69bbbeaa960ed4ce56756570ab4082/SKILL.md) | Choose one self-contained segment. Record the source timecodes before making a second opening. |
@@ -66,6 +68,7 @@ Read the Instagram destination back from the saved job when the provider exposes
 
 | Skill | Provider-specific setting | Common mistake |
 | --- | --- | --- |
+| [BulkPublish Video Publishing](https://github.com/bulkpublish/bulkpublish-ai-toolkit/blob/ae38ca4645390ba5e1c7a9004413ac10bab81a9a/skills/video-publishing/SKILL.md) | Select `reel` or `feed_video` and enable `trialReel` for Instagram. Its [Instagram reference](https://www.bulkpublish.com/instagram-api/) lists `manual` and `auto`. | Setting only `graduationStrategy` or hiding a regular Reel from the feed |
 | [Bolta](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/skills/bolta/SKILL.md) | Its [Instagram settings](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/skills/bolta/references/post-settings-instagram.md) require a single video in `REELS` and a network-level trial flag | Assuming a misspelled strategy is rejected. The reference says it falls back to manual. |
 | [VibeSchedule CLI](https://github.com/vibelabsdotto/vibeschedule/blob/d7bf462d10606e0a41a0fae22be9a2cb78f3624a/apps/cli/SKILL.md) | The [Instagram target](https://github.com/vibelabsdotto/vibeschedule/blob/d7bf462d10606e0a41a0fae22be9a2cb78f3624a/apps/cli/PLATFORM_SETTINGS.md) accepts `trial_reel_type` set to `manual` or `performance` | Using `--manual`, which asks a person to publish the post |
 | [TryPost](https://github.com/trypostit/trypost-docs/blob/9afb186d21a401e297448bb7b255ca3d9a407ded/platforms/instagram.mdx) | Choose Reel and set `meta.trial_graduation`. The audio picker requires the Facebook connection. | Relying on a single video in a feed post to carry Reel settings, or including collaborators |
@@ -82,6 +85,18 @@ Read the Instagram destination back from the saved job when the provider exposes
 | [Socialync Weekly Shorts](https://github.com/JackVitick/socialync-mcp/blob/46eaabc12fa1739d7c923ab61debdd8a341e962d/skills/film-once-week-of-shorts/SKILL.md) | `instagramTrialReel` set to `MANUAL` or `AUTO` | Sending a different provider’s automatic sharing value |
 
 Record **scheduled**, **published as a trial** and **shared with everyone** separately. A scheduling receipt establishes only the first state. When the creator chooses manual release, verify the existing trial in Instagram before sharing it. A fresh upload creates another observation.
+
+### Verify the cover and soundtrack
+
+Take the approved preview and compare it with the effective settings for **this** channel. A successful video upload does not settle either question.
+
+| Planned creative | What to check |
+| --- | --- |
+| A frame from the video at 1.5 seconds | In the [BulkPublish field reference](https://github.com/bulkpublish/bulkpublish-ai-toolkit/blob/ae38ca4645390ba5e1c7a9004413ac10bab81a9a/skills/platform-reference/SKILL.md), a supplied cover image takes precedence over the frame timestamp. Resolve conflicting inputs and preview the selected frame. |
+| An added track from the Instagram library | BulkPublish and [RecurPost](https://knowledgebase.recurpost.com/instagram-trial-reels/) document a Facebook connection requirement for this music option. If the connection lacks it, hold the job. Audio embedded in the file and a selected track are different inputs. |
+| A handoff to the Instagram app | [Content Creator Publish](https://github.com/SDeath-Scythe/Content-creator-plugin/blob/c62c6b6c3d9ae36b0926fa90e617e102a6d2fc9c/skills/publish/SKILL.md) collects the file, cover, caption, sound and trial choice. If an integration cannot carry one of them, review the manual route with the creator before posting. |
+
+For a music comparison, record what was actually audible. If the selected track was omitted or cannot be confirmed, mark that version unresolved. Do not generalize a provider’s connection requirements to other tools.
 
 ### Audit a batch before release
 
@@ -103,6 +118,14 @@ Start with one row per file and destination. Record the requested account, origi
 **Another channel announced the test.** Check scheduled announcements and cross-post previews independently. [AttentionOS Cross-Post](https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/modules/publishing/skills/cross-post/SKILL.md) excludes trials from its backfill instructions. [Nuelink’s cross-posting FAQ](https://help.nuelink.com/article/68-how-to-create-an-instagram-reel) documents a case where a connected workflow can also send trials to TikTok and YouTube Shorts. Review each target separately.
 
 **A collaborator is missing.** First identify the stage. Buffer and PostFast restrict collaborator settings while creating a trial. A [creator report](https://www.reddit.com/r/InstagramMarketing/comments/1uxd38d/trial_reels_w_collaboration/) concerns a later invitation after public release. Verify the release time, invitation status and supported options on the account. The scheduling restriction alone cannot explain a later missing invitation.
+
+### A viewer commented but did not receive the link
+
+Check existing records before changing a rule. [Manychat’s trigger guide](https://help.manychat.com/en/articles/17741897-instagram-post-and-reel-comments-trigger) distinguishes a specific post, all posts and the next post. It also limits this trigger to the first comment by a person on that post. A repeat comment is a poor test of delivery.
+
+1. Match the published media ID to the rule target. [Manychat Trial Trigger](https://github.com/slaw469/claude-content-system/blob/0080a802f5f68db558f5cd09e4ab4dc734799d9a/skills/manychat-trial-trigger/SKILL.md) warns that duplicating a specific-post rule can leave the original target selected.
+2. For a next-post rule, check which post actually went out next. Compare activation, publication and first-comment times. Keep missing times unknown.
+3. Separate an absent run from a run with no delivery confirmation. Check the promised link against the saved destination. Report the mismatch without switching on a rule, widening its scope or sending a message.
 
 ## Compare results
 
