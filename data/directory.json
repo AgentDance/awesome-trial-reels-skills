@@ -4621,6 +4621,41 @@
         "checked_at": "2026-12-12T16:54:54.905069+00:00",
         "default_branch": "main"
       }
+    },
+    {
+      "id": "lizonthewebauto/tinyposter-trial-reels/skills/trial-reels/SKILL.md",
+      "canonical_id": "lizonthewebauto/tinyposter-trial-reels/skills/trial-reels/SKILL.md",
+      "name": "Tinyposter Trial Reels",
+      "repo": "lizonthewebauto/tinyposter-trial-reels",
+      "author": "Tinyposter",
+      "family": "lizonthewebauto",
+      "kind": "agent-skill",
+      "origin": "external",
+      "skill_path": "skills/trial-reels/SKILL.md",
+      "source_url": "https://github.com/lizonthewebauto/tinyposter-trial-reels/blob/9a9227a6b76ebd6e59ed5bc92c0123e8e6020599/skills/trial-reels/SKILL.md",
+      "install_url": "https://github.com/lizonthewebauto/tinyposter-trial-reels/blob/9a9227a6b76ebd6e59ed5bc92c0123e8e6020599/README.md",
+      "wide_category": "Reels editing & repurposing",
+      "trial_level": "native",
+      "trial_stage": "Prepare variants",
+      "trial_reason": "Build five edits from one source. Several details may change together, so compare the edits as a whole. The workflow posts the first and schedules the rest. Require explicit approval before upload and verify trial mode for the chosen publishing method.",
+      "summary": "Build five edits from one source. Several details may change together, so compare the edits as a whole. The workflow posts the first and schedules the rest. Require explicit approval before upload and verify trial mode for the chosen publishing method.",
+      "requirements": "Node.js 20+, Remotion, Claude Code or Codex. Review Remotion terms. Publishing needs a connected Tinyposter account. Scheduling may require a paid plan.",
+      "notes": "",
+      "license": "MIT",
+      "license_url": "https://github.com/lizonthewebauto/tinyposter-trial-reels/blob/9a9227a6b76ebd6e59ed5bc92c0123e8e6020599/LICENSE",
+      "distribution": "link_only",
+      "state": "listed",
+      "runtime_status": "not_tested",
+      "reviewer": "AgentDance directory editorial review (Codex)",
+      "checked_at": "2026-12-12",
+      "reviewed_at": "2026-12-12",
+      "evidence": {
+        "url": "https://github.com/lizonthewebauto/tinyposter-trial-reels/blob/9a9227a6b76ebd6e59ed5bc92c0123e8e6020599/skills/trial-reels/SKILL.md",
+        "blob_sha": "ab7aac9e3848f19d10e7f62a297eaffa63816062",
+        "pinned_ref": "9a9227a6b76ebd6e59ed5bc92c0123e8e6020599",
+        "checked_at": "2026-12-12T17:00:03.022592+00:00",
+        "default_branch": "main"
+      }
     }
   ]
 }

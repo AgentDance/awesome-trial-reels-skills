@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**132 skills · 75 trial-native · 34 trial-aware · 23 supporting** across 115 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**133 skills · 76 trial-native · 34 trial-aware · 23 supporting** across 116 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -17,7 +17,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 | Stage | Trial-native | Trial-aware | Supporting |
 | --- | --- | --- | --- |
 | Plan & design trials | [8 skills](#plan--design-trials) | [12 skills](#plan--design-trials--trial-aware) | [4 skills](#plan--design-trials--supporting) |
-| Prepare variants | [14 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [12 skills](#prepare-variants--supporting) |
+| Prepare variants | [15 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [12 skills](#prepare-variants--supporting) |
 | Publish trials | [44 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [1 skill](#publish-trials--supporting) |
 | Measure & iterate | [9 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [6 skills](#measure--iterate--supporting) |
 
@@ -70,6 +70,8 @@ These skills implement a trial setting, create trial variants or use trial resul
   sunithvs · [Upstream setup](https://github.com/sunithvs/video-agent-skill/blob/6ccc8f2fdbd177a3306377e866c8724a512bffcb/README.md) · [Apache-2.0](https://github.com/sunithvs/video-agent-skill/blob/6ccc8f2fdbd177a3306377e866c8724a512bffcb/LICENSE)
 - **[Talking-head Trial Reels](https://github.com/artemnovitckii/claude-editing-skills/blob/beff6b868a8c1bdfad8661bd8a298497e75568a3/skills/trial-reels/SKILL.md)** — Package the same take three ways, with a headline, a highlighted phrase or a visualized number. FFmpeg, Node and a Groq transcription key. Multiple visual changes make this a packaging comparison.<br>
   Artem Novitckii · [Upstream setup](https://github.com/artemnovitckii/claude-editing-skills/blob/beff6b868a8c1bdfad8661bd8a298497e75568a3/README.md) · [MIT for code, separate font and media terms](https://github.com/artemnovitckii/claude-editing-skills/blob/beff6b868a8c1bdfad8661bd8a298497e75568a3/LICENSE)
+- **[Tinyposter Trial Reels](https://github.com/lizonthewebauto/tinyposter-trial-reels/blob/9a9227a6b76ebd6e59ed5bc92c0123e8e6020599/skills/trial-reels/SKILL.md)** — Build five edits from one source. Several details may change together, so compare the edits as a whole. The workflow posts the first and schedules the rest. Require explicit approval before upload and verify trial mode for the chosen publishing method. Node.js 20+, Remotion, Claude Code or Codex. Review Remotion terms. Publishing needs a connected Tinyposter account. Scheduling may require a paid plan.<br>
+  Tinyposter · [Upstream setup](https://github.com/lizonthewebauto/tinyposter-trial-reels/blob/9a9227a6b76ebd6e59ed5bc92c0123e8e6020599/README.md) · [MIT](https://github.com/lizonthewebauto/tinyposter-trial-reels/blob/9a9227a6b76ebd6e59ed5bc92c0123e8e6020599/LICENSE)
 - **[Trial Reel Lab](https://github.com/corbinsylk/trial-reel-lab/blob/59ebda50ab6ea79a0744b95f7d11ee913b4fa206/.claude/skills/trial-reel-lab/SKILL.md)** — Move a later sentence to the opening and draft captions for a set of exports. Review the cold open for context and skip cosmetic copies. Python, FFmpeg, whisper.cpp and a local model. The creator chooses what to post.<br>
   Corbin Sylk · [Upstream setup](https://github.com/corbinsylk/trial-reel-lab/blob/59ebda50ab6ea79a0744b95f7d11ee913b4fa206/README.md) · [MIT with separate asset terms](https://github.com/corbinsylk/trial-reel-lab/blob/59ebda50ab6ea79a0744b95f7d11ee913b4fa206/LICENSE)
 - **[Trial Reels for Codex (Spanish)](https://github.com/CarlesFor/editar-reels-y-crear-trial-reels-con-codex/blob/2e9fe295778f21dfcedc9c50d4766f3124f28f52/skills/trial-reels/SKILL.md)** — Choose between exploring several editorial approaches and holding a single variable apart. Review the rendered versions side by side. Codex with workspace access and a separate editor or rendering engine. Publishing requires a separate request.<br>
