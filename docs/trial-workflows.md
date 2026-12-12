@@ -7,7 +7,8 @@ Decide what you want to learn before choosing an editor or a publishing service.
 **Jump to a decision**
 
 - **Drafts** · [Start from Threads](#turn-a-threads-question-into-a-reel) · [Choose the opening](#test-one-opening) · [Count distinct lines](#how-many-distinct-openings-did-you-make) · [Check text on screen](#inspect-the-text-in-the-export) · [Review captions](#can-a-viewer-read-the-captions) · [Review a translation](#review-an-opening-in-another-language) · [Verify delivery](#verify-the-delivered-video) · [Check sound](#does-the-sound-still-match)
-- **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release) · [Check a sponsorship](#review-a-sponsored-trial) · [Find a second post](#will-this-create-another-post)
+- **Client work** · [Count deliverables](#what-did-the-creator-agree-to-deliver) · [Check a sponsorship](#review-a-sponsored-trial) · [Find a second post](#will-this-create-another-post)
+- **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
 - **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Interrupted uploads](#resume-an-interrupted-upload) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
 - **Reports** · [Identify trials](#identify-the-trial-before-ranking-it) · [Choose a comparison group](#choose-the-comparison-group) · [Inspect imported data](#check-the-imported-numbers)
 - **Results** · [Check time zones](#check-the-review-clock) · [Compare equal ages](#example-with-staggered-posts) · [Separate platform totals](#separate-platform-totals) · [Check the deciding metric](#which-metric-picked-the-winner) · [Compare follows](#which-opening-earned-more-follows) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check a changed link](#did-the-profile-link-change) · [Check performance after sharing](#did-a-strong-trial-carry-over)
@@ -37,6 +38,23 @@ If B receives a distribution warning, save the exact notice, its time and the af
 | Three graphic treatments | [Shorts Layouts Trial Reels](https://github.com/aibeforeyouclick/shorts-layouts/blob/edc42cda2c3e179e2dfe5dcdf53318bd4d0a08df/.claude/skills/trial-reels/SKILL.md) | Hold the voice and footage constant. If both typography and wording change, name the whole title screen as the variable. |
 | A client-approved edit | [Editor Superengine Reel Trials](https://github.com/joeoliveimpact/revxl-marketplace/blob/460c81cd428dc96d37c950a2a8d5dff640592959/plugins/editor-superengine/skills/reel-trials/SKILL.md) | Use the original as the control. A client’s keep/skip choice records a preference. Test the chosen version with an audience separately. |
 | Several creative directions | [Trial Reels for Codex (Spanish)](https://github.com/CarlesFor/editar-reels-y-crear-trial-reels-con-codex/blob/2e9fe295778f21dfcedc9c50d4766f3124f28f52/skills/trial-reels/SKILL.md) | List the differences in order, sound and pacing. Report this as a comparison of complete edits. |
+
+### What did the creator agree to deliver?
+
+**Example app brief.** One approved screen recording must show a working calendar export by 2.0 seconds. The client then requests three more opening ideas. Only the original cut has delivery approval. No distribution or paid use has been approved. The timing target is specific to this example.
+
+| Cut | Evidence received | Timing check | Next decision |
+| --- | --- | --- | --- |
+| A | Approved video, export shown at 1.2 s | Meets the brief | Deliver the approved file. Confirm any trial separately. |
+| B | Transcript mentions the export | Unknown | Request frames before judging when it appears. |
+| C | Review video, export shown at 3.2 s | Later than requested | Check whether a revision is in scope. |
+| D | One-line idea | Unknown | Agree on production before requesting a cut. |
+
+This produces **one approved deliverable, three proposed alternatives and zero confirmed posts**. A weak trial result would not change which files met the original brief. [QuickKOL’s creator concept test](https://www.quickkol.com/blog/trial-reels-creator-concept-test-design/) separates exploratory work from agreed delivery. See also [a UGC portfolio guide](https://ugc-portfolio.store/blog/instagram-trial-reels-for-ugc-creators) on confirming the proposed use with the brand.
+
+1. Use [Archive Campaign Brief Generator](https://github.com/archive-dot-com/creator-marketing-skills/blob/ecaf7cf79501741d140817ca346366fc8f828cae/skills/campaign-brief-generator/SKILL.md) to list what is owed, the review dates and who can approve new work.
+2. With [Appeeky Creator and UGC Marketing](https://github.com/appeeky/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/plugin/skills/creator-ugc-marketing/SKILL.md), specify the first action the viewer should see. A creator-specific referral link shared across four versions cannot identify which opening earned an install.
+3. Use [Archive Video Content Reviewer](https://github.com/archive-dot-com/creator-marketing-skills/blob/ecaf7cf79501741d140817ca346366fc8f828cae/skills/video-content-reviewer/SKILL.md) for time-stamped observations and [Archive Content to Brief Checker](https://github.com/archive-dot-com/creator-marketing-skills/blob/ecaf7cf79501741d140817ca346366fc8f828cae/skills/content-to-brief-compliance-checker/SKILL.md) for the requirement list. Keep approval for delivery, trial publication, wider sharing and paid use in separate fields.
 
 ### Turn a Threads question into a Reel
 

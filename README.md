@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**160 skills · 80 trial-native · 39 trial-aware · 41 supporting** across 132 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**164 skills · 80 trial-native · 39 trial-aware · 45 supporting** across 134 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -16,8 +16,8 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 | Stage | Trial-native | Trial-aware | Supporting |
 | --- | --- | --- | --- |
-| Plan & design trials | [8 skills](#plan--design-trials) | [17 skills](#plan--design-trials--trial-aware) | [8 skills](#plan--design-trials--supporting) |
-| Prepare variants | [15 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [20 skills](#prepare-variants--supporting) |
+| Plan & design trials | [8 skills](#plan--design-trials) | [17 skills](#plan--design-trials--trial-aware) | [10 skills](#plan--design-trials--supporting) |
+| Prepare variants | [15 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [22 skills](#prepare-variants--supporting) |
 | Publish trials | [46 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [3 skills](#publish-trials--supporting) |
 | Measure & iterate | [11 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [10 skills](#measure--iterate--supporting) |
 
@@ -297,6 +297,10 @@ Use these for one part of a test. Confirm trial support separately before publis
 
 ### Plan & design trials — supporting
 
+- **[Appeeky Creator and UGC Marketing](https://github.com/appeeky/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/plugin/skills/creator-ugc-marketing/SKILL.md)** — Give each opening a specific product moment. Mark whether an install link identifies the creator or the individual cut. Keep organic trials and paid placements separate. An app brief, approved claims, creator terms and a measurement plan. Separate permissions are needed for publishing or paid use.<br>
+  Appeeky · [Upstream setup](https://github.com/appeeky/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md) · [MIT](https://github.com/appeeky/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/LICENSE)
+- **[Archive Campaign Brief Generator](https://github.com/archive-dot-com/creator-marketing-skills/blob/ecaf7cf79501741d140817ca346366fc8f828cae/skills/campaign-brief-generator/SKILL.md)** — Count complete videos, alternative openings and publication slots separately. List the account and approval required for a trial before the scheduled release. A product brief, target audience, agreed scope and timeline. Written for Claude. Brand context can be supplied separately.<br>
+  Archive · [Upstream setup](https://github.com/archive-dot-com/creator-marketing-skills/blob/ecaf7cf79501741d140817ca346366fc8f828cae/README.md) · [MIT per upstream README](https://github.com/archive-dot-com/creator-marketing-skills/blob/ecaf7cf79501741d140817ca346366fc8f828cae/README.md)
 - **[Experimentation and A/B Testing](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/experimentation-and-ab-testing/SKILL.md)** — Uses the suite’s Reel script workflow to design controlled creative comparisons. Needs a goal and measurements. Scheduling is a separate WoopSocial step.<br>
   Frank Heijdenrijk · [Upstream setup](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/README.md) · [MIT](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
 - **[Kabo Platform Rule Check](https://github.com/kabo-sh/kabo-mcp-plugin/blob/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a/skills/verify-platform-rule/SKILL.md)** — The source list distinguishes Meta’s trial announcements from claims they cannot establish. Record the scope, date and gaps before relying on a threshold. Kabo MCP, Python 3, local workspace access and network access to the sources.<br>
@@ -316,6 +320,10 @@ Use these for one part of a test. Confirm trial support separately before publis
 
 ### Prepare variants — supporting
 
+- **[Archive Content to Brief Checker](https://github.com/archive-dot-com/creator-marketing-skills/blob/ecaf7cf79501741d140817ca346366fc8f828cae/skills/content-to-brief-compliance-checker/SKILL.md)** — Check each version against its own approval record. A matching script cannot confirm the visual product demonstration or the publication status. Agreed requirements, a submitted cut or description, target platform and review stage. Use only material the reviewer may access.<br>
+  Archive · [Upstream setup](https://github.com/archive-dot-com/creator-marketing-skills/blob/ecaf7cf79501741d140817ca346366fc8f828cae/README.md) · [MIT per upstream README](https://github.com/archive-dot-com/creator-marketing-skills/blob/ecaf7cf79501741d140817ca346366fc8f828cae/README.md)
+- **[Archive Video Content Reviewer](https://github.com/archive-dot-com/creator-marketing-skills/blob/ecaf7cf79501741d140817ca346366fc8f828cae/skills/video-content-reviewer/SKILL.md)** — Record when the product appears in each cut. Leave missing evidence unscored. Keep a reviewer’s judgment separate from measured trial performance. A brief plus an approved review copy, transcript or description. Visual checks need actual frames and sound checks need playable audio.<br>
+  Archive · [Upstream setup](https://github.com/archive-dot-com/creator-marketing-skills/blob/ecaf7cf79501741d140817ca346366fc8f828cae/README.md) · [MIT per upstream README](https://github.com/archive-dot-com/creator-marketing-skills/blob/ecaf7cf79501741d140817ca346366fc8f828cae/README.md)
 - **[Content Repurposer](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/content-repurposer/SKILL.md)** — Supplies traceable source cuts for a controlled opening test. SRT, VTT or source text. The Python segmenter uses the adjacent creator-core library.<br>
   Rajendra Prasad · [Upstream setup](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/README.md) · [MIT](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/LICENSE)
 - **[Edit Style](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/video/edit-style/SKILL.md)** — Creates a reviewed baseline cut to use across openings. Claude Code with a shell, FFmpeg and the upstream editing toolkit.<br>
