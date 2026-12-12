@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**127 skills · 73 trial-native · 33 trial-aware · 21 supporting** across 112 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**128 skills · 73 trial-native · 33 trial-aware · 22 supporting** across 113 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -17,7 +17,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 | Stage | Trial-native | Trial-aware | Supporting |
 | --- | --- | --- | --- |
 | Plan & design trials | [8 skills](#plan--design-trials) | [11 skills](#plan--design-trials--trial-aware) | [4 skills](#plan--design-trials--supporting) |
-| Prepare variants | [14 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [11 skills](#prepare-variants--supporting) |
+| Prepare variants | [14 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [12 skills](#prepare-variants--supporting) |
 | Publish trials | [42 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [1 skill](#publish-trials--supporting) |
 | Measure & iterate | [9 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [5 skills](#measure--iterate--supporting) |
 
@@ -288,6 +288,8 @@ Use these for one part of a test. Confirm trial support separately before publis
   Johann (@johannships) · [Upstream setup](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/README.md) · [MIT](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/LICENSE)
 - **[Edits QA](https://github.com/TaricaTarica/instagram-edits-agent-skills/blob/960af12b26a2d561239fb476858b0ee77656105c/plugin/skills/edits-qa/SKILL.md)** — Check the first two seconds and the cut into the common body on every export before handing it to the creator. Edits for Mac, MCP, FFmpeg and ffprobe.<br>
   TaricaTarica · [Upstream setup](https://github.com/TaricaTarica/instagram-edits-agent-skills/blob/960af12b26a2d561239fb476858b0ee77656105c/README.md) · [MIT](https://github.com/TaricaTarica/instagram-edits-agent-skills/blob/960af12b26a2d561239fb476858b0ee77656105c/LICENSE)
+- **[Ghost Editor](https://github.com/kurbaitaev/ghost-editor/blob/68584c7f4eb73690bb9f5b63c4039149222f16fc/SKILL.md)** — Compare style exports against one source cut. Check the caption size and contrast on the final render. Its Trial reels collection holds local files and does not request trial distribution. Claude Code on Apple silicon, FFmpeg, Node, Python, Whisper and OpenCV. Optional Gemini checks send sampled frames to Google.<br>
+  kurbaitaev · [Upstream setup](https://github.com/kurbaitaev/ghost-editor/blob/68584c7f4eb73690bb9f5b63c4039149222f16fc/README.md) · [MIT](https://github.com/kurbaitaev/ghost-editor/blob/68584c7f4eb73690bb9f5b63c4039149222f16fc/LICENSE)
 - **[IG Reel](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-reel/SKILL.md)** — Draft alternative openings before locking the common body. Voice notes and a premise. The included Python scores are writing heuristics.<br>
   Jake Schincariol · [Upstream setup](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/README.md) · [MIT](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
 - **[IG Repurpose](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-repurpose/SKILL.md)** — Turns a source passage into an edit brief before making variants. Supply material you own or can reuse and retain the surrounding context.<br>

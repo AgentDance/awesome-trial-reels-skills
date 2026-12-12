@@ -4446,6 +4446,41 @@
         "checked_at": "2026-12-12T16:32:36.918204+00:00",
         "default_branch": "main"
       }
+    },
+    {
+      "id": "kurbaitaev/ghost-editor/SKILL.md",
+      "canonical_id": "kurbaitaev/ghost-editor/SKILL.md",
+      "name": "Ghost Editor",
+      "repo": "kurbaitaev/ghost-editor",
+      "author": "kurbaitaev",
+      "family": "kurbaitaev",
+      "kind": "agent-skill",
+      "origin": "external",
+      "skill_path": "SKILL.md",
+      "source_url": "https://github.com/kurbaitaev/ghost-editor/blob/68584c7f4eb73690bb9f5b63c4039149222f16fc/SKILL.md",
+      "install_url": "https://github.com/kurbaitaev/ghost-editor/blob/68584c7f4eb73690bb9f5b63c4039149222f16fc/README.md",
+      "wide_category": "Reels editing & repurposing",
+      "trial_level": "supporting",
+      "trial_stage": "Prepare variants",
+      "trial_reason": "Compare style exports against one source cut. Check the caption size and contrast on the final render. Its Trial reels collection holds local files and does not request trial distribution.",
+      "summary": "Edit a talking-head recording, inspect the rendered captions and deliver approved versions to a local collection.",
+      "requirements": "Claude Code on Apple silicon, FFmpeg, Node, Python, Whisper and OpenCV. Optional Gemini checks send sampled frames to Google.",
+      "notes": "",
+      "license": "MIT",
+      "license_url": "https://github.com/kurbaitaev/ghost-editor/blob/68584c7f4eb73690bb9f5b63c4039149222f16fc/LICENSE",
+      "distribution": "link_only",
+      "state": "listed",
+      "runtime_status": "not_tested",
+      "reviewer": "AgentDance directory editorial review (Codex)",
+      "checked_at": "2026-12-12",
+      "reviewed_at": "2026-12-12",
+      "evidence": {
+        "url": "https://github.com/kurbaitaev/ghost-editor/blob/68584c7f4eb73690bb9f5b63c4039149222f16fc/SKILL.md",
+        "blob_sha": "5cc8206e5dc4671eec93fa19574338cf48ea240b",
+        "pinned_ref": "68584c7f4eb73690bb9f5b63c4039149222f16fc",
+        "checked_at": "2026-12-12T16:01:15.867139+00:00",
+        "default_branch": "main"
+      }
     }
   ]
 }

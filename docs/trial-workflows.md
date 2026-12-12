@@ -28,6 +28,18 @@ If B receives a distribution warning, save the exact notice, its time and the af
 | A client-approved edit | [Editor Superengine Reel Trials](https://github.com/joeoliveimpact/revxl-marketplace/blob/460c81cd428dc96d37c950a2a8d5dff640592959/plugins/editor-superengine/skills/reel-trials/SKILL.md) | Use the original as the control. A client’s keep/skip choice records a preference. Test the chosen version with an audience separately. |
 | Several creative directions | [Trial Reels for Codex (Spanish)](https://github.com/CarlesFor/editar-reels-y-crear-trial-reels-con-codex/blob/2e9fe295778f21dfcedc9c50d4766f3124f28f52/skills/trial-reels/SKILL.md) | List the differences in order, sound and pacing. Report this as a comparison of complete edits. |
 
+### How many distinct openings did you make?
+
+Keep a separate ID for the source passage, opening line, visual treatment and exported file. For example, four lines in three type styles yield twelve files. If two lines only shorten the same sentence, flag them for review. A shorter line may test timing, but the file count does not establish how many different promises you have.
+
+For a transcript-based brief, keep the timecodes and ask whether the line stands on its own. If only two passages meet the brief, report two and explain the shortfall. Review the rest as drafts. [A proposed fix for nested excerpts](https://github.com/Fleezyflo/fanops/pull/1082) describes this failure in a trial editing pipeline. The proposal was closed without merging.
+
+### Inspect the text in the export
+
+- Use the text’s actual visible interval. If the title appears from 0.8 to 2.0 seconds, a still at 0.4 seconds cannot verify it. Inspect a frame near 1.4 seconds, both transitions and the selected cover separately.
+- [Ghost Editor](https://github.com/kurbaitaev/ghost-editor/blob/68584c7f4eb73690bb9f5b63c4039149222f16fc/SKILL.md) includes [caption checks](https://github.com/kurbaitaev/ghost-editor/blob/68584c7f4eb73690bb9f5b63c4039149222f16fc/scripts/broll_qa.py) for size and contrast. Verify language support and whether the check ran. A local collection name does not establish publishing status.
+- Compare the visible words with the approved line. Detecting some readable text may only confirm a logo. An uncertain OCR result needs human review, especially for stylized or multilingual text. [An unmerged cover review proposal](https://github.com/Fleezyflo/fanops/pull/1070) describes the risk of a single fixed sample time.
+
 ### Check a different-length opening
 
 For an existing HyperFrames edit, [Reel Kit Talking Head](https://github.com/donnfelker/reel-kit/blob/177b2839b2cd426ec8413b0581eaa3cd2fd6f893/skills/talking-head/SKILL.md) includes a [replacement script](https://github.com/donnfelker/reel-kit/blob/177b2839b2cd426ec8413b0581eaa3cd2fd6f893/skills/talking-head/scripts/variants/rehook_hf.py) that updates files in place. Duplicate the project first. If an opening grows from 1.5 to 2.0 seconds with the same transition, check that the first body clip starts 0.5 seconds later and its captions still match the voice.
@@ -92,6 +104,13 @@ Read the Instagram destination back from the saved job when the provider exposes
 | [Socialync Weekly Shorts](https://github.com/JackVitick/socialync-mcp/blob/46eaabc12fa1739d7c923ab61debdd8a341e962d/skills/film-once-week-of-shorts/SKILL.md) | `instagramTrialReel` set to `MANUAL` or `AUTO` | Sending a different provider’s automatic sharing value |
 
 Record **scheduled**, **published as a trial** and **shared with everyone** separately. A scheduling receipt establishes only the first state. When the creator chooses manual release, verify the existing trial in Instagram before sharing it. A fresh upload creates another observation.
+
+### Verify what the integration can do
+
+| Question | Evidence | What to do |
+| --- | --- | --- |
+| Can this tool publish a trial? | Antwork’s [capability response](https://github.com/polynode-co/antwork/blob/8bddcbd17475ba0f0e93b0a1dfd62b821048ac8c/agent-service/app/mcp/missing_capability_answers.py) at this revision explicitly excludes trial publishing. Its [test for a combined request](https://github.com/polynode-co/antwork/blob/8bddcbd17475ba0f0e93b0a1dfd62b821048ac8c/agent-service/tests/mcp/test_missing_capability_answers.py) still returns an answer about analytics. | Keep the trial unpublished. Offer a native handoff. Check reporting access separately for the actual media ID. |
+| Did the setting reach the publisher? | [Delulu Social](https://github.com/opcodehq/delulu/blob/77e67a555346bbe78338bff48d9e9eb990c2dae6/skills/manage-social-publishing/SKILL.md) has a [request test](https://github.com/opcodehq/delulu/blob/77e67a555346bbe78338bff48d9e9eb990c2dae6/packages/connections/src/platforms/instagram/instagram.test.ts) for trial parameters and versioned publishing calls. A [past repair](https://github.com/opcodehq/delulu/pull/250) changed the publishing route. | Check the installed version and actual saved request. Passing a local test cannot confirm Instagram delivery. |
 
 ### Verify the cover and soundtrack
 
