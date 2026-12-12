@@ -14,7 +14,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 **Before posting variants** · Compare drafts first. If Instagram flags a version, [pause the comparison](docs/trial-workflows.md#check-for-distribution-warnings). Matching edits cannot guarantee equal distribution.
 
-**For skill authors** · [Adapt an existing project](docs/skill-ideas.md#projects-to-adapt) · [Explore requested capabilities](docs/skill-ideas.md#skill-briefs). These design notes are separate from the skill count.
+**More resources** · [Publisher downloads and hosted skills](docs/skill-ideas.md#skills-from-publisher-websites) · [Adapt an existing project](docs/skill-ideas.md#projects-to-adapt) · [Explore requested capabilities](docs/skill-ideas.md#skill-briefs). These design notes are separate from the skill count.
 
 | Stage | Trial-native | Trial-aware | Supporting |
 | --- | --- | --- | --- |

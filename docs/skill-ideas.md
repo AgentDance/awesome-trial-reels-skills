@@ -2,7 +2,30 @@
 
 [Directory](../README.md) · [Creator workflows](trial-workflows.md)
 
-The directory lists existing agent instructions. The resources below are libraries, connectors, articles and workflows that could supply one step of a new skill. The briefs describe proposed behavior. Related skills may already cover part of each job.
+The directory counts skills with inspectable instructions pinned to a GitHub commit. This page also covers downloads, hosted skills and projects that could supply one step of a new skill. The briefs describe proposed behavior. Related skills may already cover part of each job.
+
+## Skills from publisher websites
+
+These resources are outside the directory count. The links open publisher pages. Review the current files, permissions and terms before use.
+
+- **Compare a round of trials.** [TonitalMedia](https://tonitalmedia.at/guides/trial/) provides a German-language skill and a [prompt guide](https://tonitalmedia.at/guides/trial/dl/trial-prompts.pdf#page=2). It works with supplied figures or Metricool. It compares shares and saves per 1,000 views after at least 24 hours and defers unusually small samples. The timing and scoring are the author’s choices.
+- **Stage one video.** [Myrko Thum’s Trial Reels Lite](https://www.myrkothum.com/resources/trial/) includes a Python helper. Setup saves a Page token in a local configuration file. Staging creates a remote container, and the optional upload sends the file to a temporary host. Approve the destination before transferring footage and review publication separately.
+- **Review past clips.** [TMS AI Creator School](https://skills.tmsmedia.io/skills/trail-reels-auto-reposter) describes a 90-day search. Its bundled skill starts with 30 days. Confirm the date range before shortlisting. The workflow uses Meta, Dropbox and FFmpeg and can treat one approval as covering later scheduled posts. Use only authorized material and check each proposed release for originality and permission.
+
+<details>
+<summary>Identify the inspected downloads by SHA-256</summary>
+
+Each ZIP contained a SKILL.md file. No license file was found. These digests identify the archives inspected on 2026-12-12 UTC. Publishers can replace a download. A matching digest does not establish safety or verify that a script works.
+
+| Publisher | ZIP digest |
+| --- | --- |
+| TonitalMedia | `946205ba7aee2967c206e9ebe94bd8988838c9cc66d7625491eacfa0a1cfb3ff` |
+| Myrko Thum | `4f32b2e4bd98b0ac3994ca67465d6e7f22b17bfba4bf82d0e530ed9799ffe5f3` |
+| TMS | `baeabffd7c6c351c0759a3b40108b5a3c8b2a2a85f3dc160bfab874bd12703e7` |
+
+</details>
+
+**Hosted instructions.** The [Creator OS plugin](https://github.com/kevinbadi/creatoros-claude-plugin/blob/6992ce0f8f09cc08b9bcde36dd121b81692f4a48/README.md) exposes [Trial Reel](https://github.com/kevinbadi/creatoros-claude-plugin/blob/6992ce0f8f09cc08b9bcde36dd121b81692f4a48/creatoros/skills/trial-reel/SKILL.md) for initial sharing choices and [Trial Reel Autoblast](https://github.com/kevinbadi/creatoros-claude-plugin/blob/6992ce0f8f09cc08b9bcde36dd121b81692f4a48/creatoros/skills/trial-reel-autoblast/SKILL.md) for distribution to other networks after a view threshold. Both files request the current instructions from a connected account via `skills_get`. Only the public entry points are pinned here. Review the returned instructions and destination accounts before enabling either action.
 
 ## Projects to adapt
 
@@ -29,6 +52,7 @@ The directory lists existing agent instructions. The resources below are librari
 | [CampusAI product film template](https://github.com/CampusAI-app/campusai-studio/blob/d759e493f75bf2f212bc450f5433d2a0e62d3cea/companion-skills/light-trial-reel/SKILL.md) | This studio-specific skill pairs product captures with a source for each on-screen claim. It calls for a contact sheet and a first-frame check. | Use your own authorized screen recordings and product facts. Verify the audio and all optional assets in the final render. No root license confirmed. |
 | [Reel Studio caption review](https://github.com/melnikoff-oleg/reel-studio/blob/309624f2620c0ebad952e75c8a60ab57f63a2834/.claude/skills/photo-reel/scripts/safe_zones.py) | Check visible text bounds against faces and interface areas, including a right-side control strip that starts partway down the frame. | The script uses a fixed 1080 × 1920 template. Confirm its assumptions against the actual playback screen and check for additional overlays. |
 | [Rea Pictures overlap check](https://github.com/ninkld804-dev/rea-pictures/blob/42a783299247bb268ee55a351a52f4c23c8b6d3e/skills/rea-pictures/scripts/safe_zone_check.py) | Combine OCR rectangles with an image overlay and report the fraction of each rectangle in a reserved area. | The Meta preset models ads. Test a frame from the Reel on the intended screen. The percentage describes area, not the number of unreadable words. |
+| [Grow With Alex’s editing demonstration](https://www.youtube.com/watch?v=vKPeVDiEkhQ) and [chapter notes](https://moderncreator.app/2026-10-17-grow-with-alex-claude-video-editing-trial-reels-instagram-is-now-on-easy-mode) | Keep a clean master, five candidate edits and a discarded direction separate. | Give every cut an ID. Retain rejection reasons and require a published media ID before attaching results. Group changes to pacing and structure separately from opening-only tests. |
 
 ### Connect and publish
 
