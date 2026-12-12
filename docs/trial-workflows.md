@@ -31,6 +31,7 @@ For each version, confirm the account, approved file, caption, local time with t
 | Route | Where the trial choice appears | What to verify |
 | --- | --- | --- |
 | Instagram app | [Meta’s walkthrough](https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/) | Check the Trial switch and automatic sharing on the intended account. Some followers may still encounter a trial through a share or other surfaces. |
+| Edits on Mac | [Alcance (Spanish)](https://github.com/deniscorral3am/alcance-skill/blob/30fadcc4c3d549065f1f7c8502f70e2c7a4c067c/SKILL.md) or [IG Edits for Mac](https://github.com/iamjeeth/claude-edits-skill/blob/94f99e28ea8dfbcac288e81ec4991d7991f426f4/ig-edits/SKILL.md) | Review the rendered file, then inspect the Trial control on the share sheet. Keep the file as a draft if the expected option is absent. |
 | Metricool | [Metricool Trial Reels](https://github.com/ewaewianda/claude-skills/blob/02bf5c6337beb93aeefc17aa506b11c2318cf0c7/trial-reels/SKILL.md) and [Planner documentation](https://help.metricool.com/how-to-publish-instagram-trial-reels-in-metricool-q27tj) | Reopen the draft after changes. A visible option in Planner does not establish account eligibility. Inspect the publish result. |
 | Zernio | [Trial Post](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/social/trial-post/SKILL.md) or [Schedule Post](https://github.com/tenfoldmarc/schedule-post/blob/803b116e194e3e677865e84394faec87d6fa6fc2/SKILL.md) and the [provider changelog](https://docs.zernio.com/changelog) | Look for `isTrialReel` and `trialGraduationStrategy` on the Instagram target when available. Record an absent field as unverified. |
 | Upload-Post | [Reels Publisher (Russian)](https://github.com/artemiimillier/reels-autopost-skill/blob/9cf64bd0d9ed5f0ef849d0e6f8d03016aabb91d8/skills/reels-publisher/SKILL.md) and the [share mode reference](https://docs.upload-post.com/api/upload-video/) | Verify the Instagram `share_mode`. If processing is pending, look up the original request before retrying. |
@@ -43,7 +44,7 @@ Read the Instagram destination back from the saved job when the provider exposes
 
 | Skill | Provider-specific setting | Common mistake |
 | --- | --- | --- |
-| [PostFast](https://github.com/peturgeorgievv-factory/postfast-skills/blob/b44a325c09ee9b60b83ff7db38912872d55efac2/skills/postfast/SKILL.md) | `instagramPublishType` set to `REEL`, with `instagramTrialReelStrategy` | Leaving collaborators attached to a trial |
+| [PostFast](https://github.com/peturgeorgievv-factory/postfast-skills/blob/b44a325c09ee9b60b83ff7db38912872d55efac2/skills/postfast/SKILL.md) | `instagramPublishType` set to `REEL`, with `instagramTrialReelStrategy` | Leaving collaborators attached to a trial, which [PostFast disallows](https://postfa.st/docs/posts/create) |
 | [AdaptlyPost](https://github.com/adaptlypost/agent/blob/8e06b36a49e102cba5c5f0c98b516f5751439daa/skills/adaptlypost/SKILL.md) | `instagramConfigs.trialGraduation` in the API body | Relying on CLI flags that omit trial mode at the pinned revision |
 | [Post Bridge](https://github.com/post-bridge-hq/agent-mode/blob/fa84799d3baba7ace6788f32210179752b397a65/skills/post-bridge/SKILL.md) | `is_trial_reel` plus `trial_graduation` | Setting only a graduation policy |
 | [PostPen](https://github.com/vikashsparxit/postpen-skill/blob/d1fa490242bbc17fcba604b139707175e665d754/skills/postpen/SKILL.md) | Reel format and `instagram.trial_reel.graduation` | Reusing another provider’s field name or capitalization |
@@ -54,6 +55,17 @@ Record **scheduled**, **published as a trial** and **shared with everyone** sepa
 ## Compare results
 
 [Meta describes](https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/) an initial look at engagement around 24 hours and an optional automatic sharing decision based on views during the first 72 hours. Neither is a universal threshold for choosing a winning edit.
+
+### Identify the trial before ranking it
+
+[Metricool’s metrics guide](https://help.metricool.com/instagram-metrics-ght51) warns that its Reel analytics can combine trials and regular posts. A posting service may retain a trial setting for jobs it created. Those are different sources with different coverage.
+
+1. Keep the provider job ID, Instagram media ID and permalink in separate fields. Join on a confirmed identifier. A repeated caption is a weak match.
+2. Use the saved request to establish intent and a publication receipt to verify delivery. Preserve the author’s confirmation of wider sharing with its own timestamp.
+3. Keep each measurement. When a trial becomes public, later totals can include the earlier views. Avoid adding cumulative snapshots or treating the difference as a follower count.
+4. If the primary metric disappears, retain the previous timestamped result and mark the new reading missing. Report other observations separately.
+
+### Example with staggered posts
 
 **Illustrative observations** from one account and one Insights source, all times UTC. Both clips were still trials when measured. Each snapshot is cumulative.
 
