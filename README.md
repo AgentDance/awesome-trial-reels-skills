@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**168 skills · 83 trial-native · 40 trial-aware · 45 supporting** across 137 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**169 skills · 83 trial-native · 41 trial-aware · 45 supporting** across 137 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -21,7 +21,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 | Plan & design trials | [9 skills](#plan--design-trials) | [18 skills](#plan--design-trials--trial-aware) | [10 skills](#plan--design-trials--supporting) |
 | Prepare variants | [15 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [22 skills](#prepare-variants--supporting) |
 | Publish trials | [48 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [3 skills](#publish-trials--supporting) |
-| Measure & iterate | [11 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [10 skills](#measure--iterate--supporting) |
+| Measure & iterate | [11 skills](#measure--iterate) | [6 skills](#measure--iterate--trial-aware) | [10 skills](#measure--iterate--supporting) |
 
 ## Trial-native skills
 
@@ -290,6 +290,8 @@ These broader skills include a specific trial step. Check which tasks need an op
 
 ### Measure & iterate — trial-aware
 
+- **[AttentionOS Post-Mortem](https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/modules/learn/skills/post-mortem/SKILL.md)** — Review both strong and weak results. Compare opening frames, spoken lines and follows per 1,000 views at equal ages. The skill suggests a trial as a follow-up. Use an original edit and keep thin evidence labeled as a hypothesis. Self-hosted AttentionOS with Docker Compose, Claude access, post metrics and the original plan. Review proposed lessons before saving them.<br>
+  The AttentionOS Authors · [Upstream setup](https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/README.md) · [MIT](https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/LICENSE)
 - **[Build Until Reels](https://github.com/jessefwood/build-until-plugins/blob/1ff01ded1ee964bc23ad6a204f8caacf1bfcb57c/plugins/build-until/skills/reels/SKILL.md)** — The review checks early exits and proposes a new three-second opening for another trial. Build Until plugin, FFmpeg for edits and a transcript or speech tool. Screenshots can supply the readings.<br>
   Build Until · [Upstream setup](https://github.com/jessefwood/build-until-plugins/blob/1ff01ded1ee964bc23ad6a204f8caacf1bfcb57c/README.md) · [MIT](https://github.com/jessefwood/build-until-plugins/blob/1ff01ded1ee964bc23ad6a204f8caacf1bfcb57c/LICENSE)
 - **[Buzzfy Instagram Audit](https://github.com/Buzzfy/buzzfy/blob/47d0a82e39a344402ca50f77ecc686af4042fa33/skills/instagram-audit/SKILL.md)** — The post query requests exclusion of Buzzfy trials. Check the returned set for trials from other publishing routes before using it as a baseline. Buzzfy OAuth, MCP client and a professional account.<br>

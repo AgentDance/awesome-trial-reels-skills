@@ -5881,6 +5881,41 @@
         "checked_at": "2026-12-12T18:17:09.981572+00:00",
         "default_branch": "main"
       }
+    },
+    {
+      "id": "evanbaker315/AttentionOS/modules/learn/skills/post-mortem/SKILL.md",
+      "canonical_id": "evanbaker315/AttentionOS/modules/learn/skills/post-mortem/SKILL.md",
+      "name": "AttentionOS Post-Mortem",
+      "repo": "evanbaker315/AttentionOS",
+      "author": "The AttentionOS Authors",
+      "family": "evanbaker315",
+      "kind": "agent-skill",
+      "origin": "external",
+      "skill_path": "modules/learn/skills/post-mortem/SKILL.md",
+      "source_url": "https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/modules/learn/skills/post-mortem/SKILL.md",
+      "install_url": "https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/README.md",
+      "wide_category": "Analytics & experiments",
+      "trial_level": "aware",
+      "trial_stage": "Measure & iterate",
+      "trial_reason": "Review both strong and weak results. Compare opening frames, spoken lines and follows per 1,000 views at equal ages. The skill suggests a trial as a follow-up. Use an original edit and keep thin evidence labeled as a hypothesis.",
+      "summary": "Compare the opening of an outlier to the account’s previous work.",
+      "requirements": "Self-hosted AttentionOS with Docker Compose, Claude access, post metrics and the original plan. Review proposed lessons before saving them.",
+      "notes": "",
+      "license": "MIT",
+      "license_url": "https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/LICENSE",
+      "distribution": "link_only",
+      "state": "listed",
+      "runtime_status": "not_tested",
+      "reviewer": "AgentDance directory editorial review (Codex)",
+      "checked_at": "2026-12-12",
+      "reviewed_at": "2026-12-12",
+      "evidence": {
+        "url": "https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/modules/learn/skills/post-mortem/SKILL.md",
+        "blob_sha": "46b4490caeeb13fd79d3e3a7c8555f3f8a970b3c",
+        "pinned_ref": "2ebb8615641defd38e688e58fef2edc1a0a4e2d0",
+        "checked_at": "2026-12-12T15:53:06.559898+00:00",
+        "default_branch": "main"
+      }
     }
   ]
 }

@@ -8,7 +8,7 @@ Decide what you want to learn before choosing an editor or a publishing service.
 
 - **Drafts** · [Start from Threads](#turn-a-threads-question-into-a-reel) · [Choose the opening](#test-one-opening) · [Count distinct lines](#how-many-distinct-openings-did-you-make) · [Check text on screen](#inspect-the-text-in-the-export) · [Review captions](#can-a-viewer-read-the-captions) · [Review a translation](#review-an-opening-in-another-language) · [Verify delivery](#verify-the-delivered-video) · [Check sound](#does-the-sound-still-match)
 - **Client work** · [Count deliverables](#what-did-the-creator-agree-to-deliver) · [Check a sponsorship](#review-a-sponsored-trial) · [Find a second post](#will-this-create-another-post)
-- **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
+- **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Inspect Zapier or n8n](#does-the-automation-request-a-trial) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
 - **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Pending or blocked](#is-the-trial-blocked-or-still-pending) · [Refused trials](#what-happens-if-a-trial-is-refused) · [Interrupted uploads](#resume-an-interrupted-upload) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
 - **Reports** · [Identify trials](#identify-the-trial-before-ranking-it) · [Choose a comparison group](#choose-the-comparison-group) · [Inspect imported data](#check-the-imported-numbers)
 - **Results** · [Check time zones](#check-the-review-clock) · [Compare equal ages](#example-with-staggered-posts) · [Separate platform totals](#separate-platform-totals) · [Check the deciding metric](#which-metric-picked-the-winner) · [Compare follows](#which-opening-earned-more-follows) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check a changed link](#did-the-profile-link-change) · [Check performance after sharing](#did-a-strong-trial-carry-over)
@@ -216,6 +216,15 @@ OpenQuok’s [field table](https://github.com/Ratimon/openquok-monorepo/blob/22c
 
 **PostSyncer.** The [skill for v2.17.0](https://clawhub.ai/api/v1/skills/postsyncer/file?path=SKILL.md&version=2.17.0) describes a seven-day provider hold after a follower-count refusal. If `trial_reels_refused` is set, record the provider and reason, keep the trial pending and check the account again before retrying. Do not apply this hold to other services or switch to a regular Reel without fresh approval.
 
+### Does the automation request a trial?
+
+ShortSync’s [Zapier](https://www.shortsync.app/integrations/zapier/instagram) and [n8n](https://www.shortsync.app/integrations/n8n/instagram) guides both describe Trial Reels. Their sample post bodies schedule a Reel with feed and Story options. Neither sample sets the trial flag. Trace a **single approved Instagram account** through the mapping before reusing either example.
+
+1. Inspect the **post** step, after the video upload. In Zapier this is the second Custom Request. In n8n look for the HTTP Request to the posts endpoint.
+2. Match the approved account to `connection_id` in `targets`. Look inside **that target’s** `platform_options.instagram` for `trial_reel`. A trial label in the spreadsheet, another target or the caption is insufficient.
+3. Check `regular_reel_after_days` separately. A value from 1 through 30 requests [another post](#will-this-create-another-post). Review any Story request too.
+4. Inspect the mapped data locally first. If authorized to save a remote draft, use draft mode and check the saved settings. A successful upload alone leaves distribution unknown.
+
 ### Verify what the integration can do
 
 | Question | Evidence | What to do |
@@ -332,6 +341,8 @@ Classify each combination as confirmed for that route, ruled out by the provider
 
 This addresses [a creator’s repost question](https://www.reddit.com/r/InstagramMarketing/comments/1n51dbx/do_you_repost_trial_reels_to_your_followers/). Two publication records can establish two posts. They cannot show whether a particular viewer saw both.
 
+**Check other networks independently.** The [Creator OS hosted trial skill](https://www.creatoros.ca/skills/trial-reel) can offer a second automation after trial posting. With that feature enabled, its [autoblast settings](https://www.creatoros.ca/docs/trial-reel-autoblast) can send a video past a chosen view threshold to other connected destinations. Inspect workspace defaults, the Instagram account’s destinations and any post override. Record each resulting post separately. A view count or a post on another network cannot confirm wider Instagram sharing.
+
 ### Which audience saw it?
 
 **A Reel is off the profile grid.** In [a viewer’s question](https://www.reddit.com/r/Instagram/comments/1w4t2cl/seeing_a_reel_but_its_not_on_the_persons_profile/), a notification still opened a Reel missing from the account’s profile. That proves the link worked for that viewer at that moment. Check the owner’s saved placement. A Reels-tab-only post and a trial can both be absent from the main grid. In [Ludy’s implementation](https://github.com/DOS/Ludy/blob/bca4c7ed049b2c3046531c1149c22305a795bec5/packages/channel/src/instagram.ts), `reels_only` sets `share_to_feed` to false, while a trial needs separate trial parameters. Preserve the actual publishing receipt and the owner's in-app confirmation.
@@ -396,6 +407,8 @@ Check existing records before changing a rule. [Manychat’s trigger guide](http
 4. If the primary metric disappears, retain the previous timestamped result and mark the new reading missing. Report other observations separately.
 
 When updating a ledger, preserve the original distribution mode. For example, ContentEngineAI’s [history merge](https://github.com/stkzlv/ContentEngineAI/blob/833861e6527096c7f0cf4ac777ac11d410267cb7/src/publisher/analytics.py) preserves an earlier trial flag even if the new reading lacks it. Record current visibility separately.
+
+[AttentionOS Post-Mortem](https://github.com/evanbaker315/AttentionOS/blob/2ebb8615641defd38e688e58fef2edc1a0a4e2d0/modules/learn/skills/post-mortem/SKILL.md) asks for the first frame, the first spoken line and the opening text for both strong and weak results. If a metric is missing, leave it unmeasured. Before keeping a lesson about a winning opening, compare it with an ordinary result that used the same device.
 
 ### Choose the comparison group
 

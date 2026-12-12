@@ -60,6 +60,7 @@ The directory lists existing agent instructions. The resources below are librari
 | [Vista Social MCP controls](https://support.vistasocial.com/hc/en-us/articles/50115412758683-Post-customizations-available-per-network-via-Vista-Social-s-MCP) | Compare a natural-language scheduling request with the provider’s documented controls. | The guide excludes trial collaborators. Product tagging, sponsor labelling and trial distribution need separate checks. |
 | [Pamba MCP](https://pamba.app/docs/mcp-tool-reference) | The MCP reference describes Instagram trial sharing modes and the effect on Facebook cross-posting. | Check the account status the provider actually read. Explicit Facebook sharing can be rejected while automatic cross-posting skips the trial. |
 | [Tebar](https://docs.tebar.app/en/changelog/) | Compare a target’s unavailable and limit-reached errors. | Record the failed network and reason separately. A multi-network result cannot determine every target’s status. |
+| [ShortSync via Zapier](https://www.shortsync.app/integrations/zapier/instagram) or [n8n](https://www.shortsync.app/integrations/n8n/instagram) | [Trace an Instagram target](trial-workflows.md#does-the-automation-request-a-trial) after the upload step. | Check the account, trial flag, optional Story and second Reel separately. Neither example body requests a trial as written. |
 
 ### Manage delivery
 
@@ -82,6 +83,7 @@ The directory lists existing agent instructions. The resources below are librari
 | [Foldville poster](https://github.com/ecomfold/foldville-instagram/blob/b2c043652cba1b0c521216a2235efbec13e954c8/poster.py) | Model how a previous refusal changes the next job, including the exact retry boundary. | Compare a fresh preview with saved queue state. Its test prepares remote media. Use a simulation for an offline check. |
 | [Autoposter](https://theautoposter.ai/help/common-errors) | Separate quota handling from the provider’s single retry after a generic error. | Check the timeline for an ordinary-post substitution. Holding work can grow a backlog. |
 | [MB Suite changelog](https://developers.mb-suite.com/es/changelog) | Distinguish editable Instagram settings from the parameters already saved in a job. | An update replaces the settings object. Verify the trial option in the saved job, including after a caption or label edit. |
+| [Creator OS hosted trial skill](https://www.creatoros.ca/skills/trial-reel) and [autoblast settings](https://www.creatoros.ca/docs/trial-reel-autoblast) | Check which other destinations can receive a video when it reaches a view threshold. | Compare actual account IDs with the approved list. Inspect per-post exceptions to defaults. This is a hosted command description. The full instructions require a connection. |
 
 ### Read the results
 
