@@ -4761,6 +4761,41 @@
         "checked_at": "2026-12-12T17:08:33.400179+00:00",
         "default_branch": "main"
       }
+    },
+    {
+      "id": "ndesv21/socialclaw/skill/SKILL.md",
+      "canonical_id": "ndesv21/socialclaw/skill/SKILL.md",
+      "name": "SocialClaw",
+      "repo": "ndesv21/socialclaw",
+      "author": "SocialClaw",
+      "family": "ndesv21",
+      "kind": "agent-skill",
+      "origin": "external",
+      "skill_path": "skill/SKILL.md",
+      "source_url": "https://github.com/ndesv21/socialclaw/blob/2071b1046251633205e894e974202ca54a79278a/skill/SKILL.md",
+      "install_url": "https://github.com/ndesv21/socialclaw/blob/2071b1046251633205e894e974202ca54a79278a/README.md",
+      "wide_category": "Publishing & scheduling",
+      "trial_level": "supporting",
+      "trial_stage": "Publish trials",
+      "trial_reason": "Compare the selected Instagram connection, Reel format and effective trial setting in the preview. The skill describes the checks. Its CLI keeps the trial strategy only for a Reel with a nonempty selection.",
+      "summary": "Inspect account capabilities and preview a publishing job.",
+      "requirements": "Node.js 20+, a SocialClaw workspace key, an active trial or paid plan, and a connected professional Instagram account.",
+      "notes": "",
+      "license": "MIT",
+      "license_url": "https://github.com/ndesv21/socialclaw/blob/2071b1046251633205e894e974202ca54a79278a/LICENSE",
+      "distribution": "link_only",
+      "state": "listed",
+      "runtime_status": "not_tested",
+      "reviewer": "AgentDance directory editorial review (Codex)",
+      "checked_at": "2026-12-12",
+      "reviewed_at": "2026-12-12",
+      "evidence": {
+        "url": "https://github.com/ndesv21/socialclaw/blob/2071b1046251633205e894e974202ca54a79278a/skill/SKILL.md",
+        "blob_sha": "afa7b4c5871d1f6d9ead26a08cebcce70451574f",
+        "pinned_ref": "2071b1046251633205e894e974202ca54a79278a",
+        "checked_at": "2026-12-12T17:17:22.186833+00:00",
+        "default_branch": "main"
+      }
     }
   ]
 }

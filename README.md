@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**136 skills · 77 trial-native · 34 trial-aware · 25 supporting** across 118 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**137 skills · 77 trial-native · 34 trial-aware · 26 supporting** across 119 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -18,7 +18,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 | --- | --- | --- | --- |
 | Plan & design trials | [8 skills](#plan--design-trials) | [12 skills](#plan--design-trials--trial-aware) | [4 skills](#plan--design-trials--supporting) |
 | Prepare variants | [15 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [12 skills](#prepare-variants--supporting) |
-| Publish trials | [45 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [2 skills](#publish-trials--supporting) |
+| Publish trials | [45 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [3 skills](#publish-trials--supporting) |
 | Measure & iterate | [9 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [7 skills](#measure--iterate--supporting) |
 
 ## Trial-native skills
@@ -323,6 +323,8 @@ Use these for one part of a test. Confirm trial support separately before publis
   Ivan Baev · [Upstream setup](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/README.md) · [MIT](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/LICENSE)
 - **[Reels Queue (Portuguese)](https://github.com/GoldenSolutionsm10/lab-ia-na-pratica/blob/4eccb34ca33d2ae6b3c6c8be53d281b37e794784/skills/agendar-reels-sozinho/SKILL.md)** — Use the queue checklist to avoid resending a manually posted variant. Trial mode needs a separate integration. A server and an authorized publishing path for live use. Test with a mock publisher first.<br>
   Murilo Fachini · [Upstream setup](https://github.com/GoldenSolutionsm10/lab-ia-na-pratica/blob/4eccb34ca33d2ae6b3c6c8be53d281b37e794784/README.md) · [MIT](https://github.com/GoldenSolutionsm10/lab-ia-na-pratica/blob/4eccb34ca33d2ae6b3c6c8be53d281b37e794784/LICENSE)
+- **[SocialClaw](https://github.com/ndesv21/socialclaw/blob/2071b1046251633205e894e974202ca54a79278a/skill/SKILL.md)** — Compare the selected Instagram connection, Reel format and effective trial setting in the preview. The skill describes the checks. Its CLI keeps the trial strategy only for a Reel with a nonempty selection. Node.js 20+, a SocialClaw workspace key, an active trial or paid plan, and a connected professional Instagram account.<br>
+  SocialClaw · [Upstream setup](https://github.com/ndesv21/socialclaw/blob/2071b1046251633205e894e974202ca54a79278a/README.md) · [MIT](https://github.com/ndesv21/socialclaw/blob/2071b1046251633205e894e974202ca54a79278a/LICENSE)
 
 ### Measure & iterate — supporting
 
