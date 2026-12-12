@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**139 skills · 77 trial-native · 34 trial-aware · 28 supporting** across 121 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**143 skills · 77 trial-native · 35 trial-aware · 31 supporting** across 122 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -16,7 +16,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 | Stage | Trial-native | Trial-aware | Supporting |
 | --- | --- | --- | --- |
-| Plan & design trials | [8 skills](#plan--design-trials) | [12 skills](#plan--design-trials--trial-aware) | [4 skills](#plan--design-trials--supporting) |
+| Plan & design trials | [8 skills](#plan--design-trials) | [13 skills](#plan--design-trials--trial-aware) | [7 skills](#plan--design-trials--supporting) |
 | Prepare variants | [15 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [14 skills](#prepare-variants--supporting) |
 | Publish trials | [45 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [3 skills](#publish-trials--supporting) |
 | Measure & iterate | [9 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [7 skills](#measure--iterate--supporting) |
@@ -197,6 +197,8 @@ These broader skills include a specific trial step. Check which tasks need an op
 
 ### Plan & design trials — trial-aware
 
+- **[B2B Video Content Marketing](https://github.com/the-nam-shub/e5-real-skills/blob/bb6872138f8e2661befc861c1e2370585ddc838e/skills/video-content-marketing/SKILL.md)** — Draft three alternatives for a B2B Reel using the opening or on-screen headline. Choose one variable before filming. Its reach figures describe a case and do not predict a new trial. A product or audience brief and the proposed footage. Planning only. Publishing and insights require separate access.<br>
+  the-nam-shub · [Upstream setup](https://github.com/the-nam-shub/e5-real-skills/blob/bb6872138f8e2661befc861c1e2370585ddc838e/README.md) · license unconfirmed
 - **[Claudia Reels Playbook](https://github.com/claudia-onchain/Claudia-Skills/blob/42eb2195e6dfb90ea72775b872a6ef7e07add6b3/skills/grow/instagram-reels-playbook/SKILL.md)** — Place the trial decision in a weekly calendar. Its worked example links a three-opening comparison to one wider release and a separate collaboration. Professional Instagram account, owned vertical media and an operator for the in-app steps. The wider playbook includes Threads.<br>
   Claudia contributors · [Upstream setup](https://github.com/claudia-onchain/Claudia-Skills/blob/42eb2195e6dfb90ea72775b872a6ef7e07add6b3/README.md) · [MIT](https://github.com/claudia-onchain/Claudia-Skills/blob/42eb2195e6dfb90ea72775b872a6ef7e07add6b3/LICENSE)
 - **[Content Creator Reel Pipeline](https://github.com/SDeath-Scythe/Content-creator-plugin/blob/c62c6b6c3d9ae36b0926fa90e617e102a6d2fc9c/skills/reel-pipeline/SKILL.md)** — Compare each proposed line with the first three seconds of footage. Record the chosen opening and the intent to run a trial in the plan. Claude Code content-creator plugin, local creator profile and hook history. Rendering and publication are separate steps.<br>
@@ -287,6 +289,12 @@ Use these for one part of a test. Confirm trial support separately before publis
   Dealism · [Upstream setup](https://github.com/kabo-sh/kabo-mcp-plugin/blob/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a/README.md) · [MIT](https://github.com/kabo-sh/kabo-mcp-plugin/blob/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a/LICENSE)
 - **[PostOnce Reel Script](https://github.com/postoncehq/instagram-mcp/blob/916620361489a682627cf0c68e0eb3838f5dea3e/skills/instagram-reel-script/SKILL.md)** — Review the first shot, spoken line and on-screen text together. Keep two of the three fixed to isolate a single creative change in the draft. An agent for scripting. The separate publishing step needs an authorized PostOnce connection. Verify trial support separately.<br>
   PostOnce · [Upstream setup](https://github.com/postoncehq/instagram-mcp/blob/916620361489a682627cf0c68e0eb3838f5dea3e/README.md) · [MIT](https://github.com/postoncehq/instagram-mcp/blob/916620361489a682627cf0c68e0eb3838f5dea3e/LICENSE)
+- **[Social Media Skills Caption Writer](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/skills/caption-writer-sms/SKILL.md)** — Draft alternate first lines for the post caption. Keep the spoken opening, text in the video and call to action fixed when testing the caption alone. An approved video or a description, audience and intended next step. No publishing access needed to draft.<br>
+  Social Media Skills Contributors · [Upstream setup](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/README.md) · [MIT](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/LICENSE)
+- **[Social Media Skills Content Pattern Analyzer](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/skills/content-pattern-analyzer-sms/SKILL.md)** — Find recurring themes worth testing in a Reel. Compare similar posts within each channel and carry the audience question into a new brief. Keep cross-platform results separate. A history of posts and metrics from an export, screenshots, manual entries or an authorized BlackTwist connection. The skill requires at least ten posts for pattern analysis.<br>
+  Social Media Skills Contributors · [Upstream setup](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/README.md) · [MIT](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/LICENSE)
+- **[Social Media Skills Content Repurposer](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/skills/content-repurposer-sms/SKILL.md)** — Adapt a text post into a Reel script. Preserve the original question, identify what a new viewer needs to see and plan a shot that demonstrates the answer. Output is text. A source post you may reuse, the audience and target format. Writing can be done without a connection.<br>
+  Social Media Skills Contributors · [Upstream setup](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/README.md) · [MIT](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/LICENSE)
 - **[Social Media Skills Hook Writer](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/skills/hook-writer-sms/SKILL.md)** — Separate the opening line of the post caption from the text inside the Reel. Freeze one when comparing drafts of the other. An agent with a topic, audience and draft. The companion social media context skill can supply voice preferences.<br>
   Social Media Skills Contributors · [Upstream setup](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/README.md) · [MIT](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/LICENSE)
 
