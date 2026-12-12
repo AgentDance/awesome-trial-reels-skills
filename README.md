@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**111 skills · 67 trial-native · 30 trial-aware · 14 supporting** across 98 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**114 skills · 70 trial-native · 30 trial-aware · 14 supporting** across 101 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -16,7 +16,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 | --- | --- | --- | --- |
 | Plan & design trials | [8 skills](#plan--design-trials) | [10 skills](#plan--design-trials--trial-aware) | [2 skills](#plan--design-trials--supporting) |
 | Prepare variants | [13 skills](#prepare-variants) | [12 skills](#prepare-variants--trial-aware) | [8 skills](#prepare-variants--supporting) |
-| Publish trials | [37 skills](#publish-trials) | [3 skills](#publish-trials--trial-aware) | [1 skill](#publish-trials--supporting) |
+| Publish trials | [40 skills](#publish-trials) | [3 skills](#publish-trials--trial-aware) | [1 skill](#publish-trials--supporting) |
 | Measure & iterate | [9 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [3 skills](#measure--iterate--supporting) |
 
 ## Trial-native skills
@@ -79,6 +79,8 @@ These skills implement a trial setting, create trial variants or use trial resul
   AdaptlyPost · [Upstream setup](https://github.com/adaptlypost/agent/blob/8e06b36a49e102cba5c5f0c98b516f5751439daa/README.md) · [MIT](https://github.com/adaptlypost/agent/blob/8e06b36a49e102cba5c5f0c98b516f5751439daa/LICENSE)
 - **[AI Social Media Publisher](https://github.com/Blackhawkup/social-upload-skil/blob/a30089ab2846790ee6356e9102453c1e2fd5e759/skill/social-media-publisher/SKILL.md)** — Distinguish manual trials from ordinary Reels-tab visibility before handing a video to the local publisher. Confirm the selected Instagram account. Node 22+, FFmpeg, ffprobe, Meta authorization and media staging. Review the OS-specific credential setup.<br>
   Blackhawkup · [Upstream setup](https://github.com/Blackhawkup/social-upload-skil/blob/a30089ab2846790ee6356e9102453c1e2fd5e759/README.md) · [MIT](https://github.com/Blackhawkup/social-upload-skil/blob/a30089ab2846790ee6356e9102453c1e2fd5e759/LICENSE)
+- **[Bolta](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/skills/bolta/SKILL.md)** — Review the Instagram draft after a batch import. The trial setting needs one video and Reel format. Confirm the effective sharing strategy after saving. Bolta MCP, browser sign-in and the intended workspace. Trial settings apply to the Instagram network on a post.<br>
+  Bolta Platforms Inc. · [Upstream setup](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/README.md) · [AGPL-3.0-or-later](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/LICENSE)
 - **[Chirpie Posting](https://github.com/Firefloco/chirpie-skills/blob/bdfc73b6bf0065c31432ce237c63c9719d2ae2f1/chirpie-posting/SKILL.md)** — Configure manual or performance-based graduation separately from feed visibility. Check processing status before attempting a retry. Chirpie API key for REST or SDK use and a connected Instagram account.<br>
   Chirpie · [Upstream setup](https://github.com/Firefloco/chirpie-skills/blob/bdfc73b6bf0065c31432ce237c63c9719d2ae2f1/README.md) · [MIT per upstream README](https://github.com/Firefloco/chirpie-skills/blob/bdfc73b6bf0065c31432ce237c63c9719d2ae2f1/README.md)
 - **[ContentStudio Agent](https://github.com/contentstudioio/contentstudio-agent/blob/e0a7fc0a3aa484dfdf3a77059d91730db8847f4e/SKILL.md)** — Prepare a trial Reel draft and catch incompatible collaborator options before publication. ContentStudio CLI, API key and a connected Instagram account. Check the account’s plan and permissions.<br>
@@ -145,6 +147,10 @@ These skills implement a trial setting, create trial variants or use trial resul
   AnshulRastogi20 · [Upstream setup](https://github.com/AnshulRastogi20/socioverse-skill/blob/500aa5197b88231def519d8c7f3dc6a13f3be942/SKILL.md) · [Apache-2.0](https://github.com/AnshulRastogi20/socioverse-skill/blob/500aa5197b88231def519d8c7f3dc6a13f3be942/LICENSE.txt)
 - **[Trial Post](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/social/trial-post/SKILL.md)** — Choose a finished cut, request manual graduation and inspect the Instagram target in the provider response. Claude Code and an authorized Zernio account. This skill can also publish to TikTok.<br>
   Johann (@johannships) · [Upstream setup](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/README.md) · [MIT](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/LICENSE)
+- **[VibeSchedule CLI](https://github.com/vibelabsdotto/vibeschedule/blob/d7bf462d10606e0a41a0fae22be9a2cb78f3624a/apps/cli/SKILL.md)** — Set trial_reel_type for the Instagram destination in a mixed-channel schedule. The separate manual-posting flag hands delivery to a person. Postiz-derived CLI with a VibeSchedule workspace key, Node and pnpm. The channel settings use Post for Me fields.<br>
+  VibeLabs · [Upstream setup](https://github.com/vibelabsdotto/vibeschedule/blob/d7bf462d10606e0a41a0fae22be9a2cb78f3624a/apps/cli/README.md) · [AGPL-3.0](https://github.com/vibelabsdotto/vibeschedule/blob/d7bf462d10606e0a41a0fae22be9a2cb78f3624a/LICENSE)
+- **[vidIQ Publishing](https://github.com/vid-io/vidiq-mcp/blob/a8b3c5b701d9cbf033555688351e90c2836cf641/skills/vidiq-publishing/SKILL.md)** — Use the separate Instagram Reel tool for a trial. Remove that destination from the shared draft to avoid two submissions. Review the account, media URL, caption and disclosure before approval. Authorized vidIQ MCP account with the Instagram tool available. This path publishes directly. Retain its job or container ID.<br>
+  vidIQ · [Upstream setup](https://github.com/vid-io/vidiq-mcp/blob/a8b3c5b701d9cbf033555688351e90c2836cf641/README.md) · [Apache-2.0](https://github.com/vid-io/vidiq-mcp/blob/a8b3c5b701d9cbf033555688351e90c2836cf641/LICENSE)
 - **[WoopSocial Instagram Posts](https://github.com/WoopSocial/mcp/blob/b0af11e4cac1dcc2c206aa9e3c67129ce2ea50ac/skills/instagram-posts/SKILL.md)** — Select a connected Instagram account and review the cover, trial setting and AI disclosure together. If validation fails, request a separate decision before changing distribution. WoopSocial MCP, OAuth or an API key and an authorized Instagram destination.<br>
   WoopSocial · [Upstream setup](https://github.com/WoopSocial/mcp/blob/b0af11e4cac1dcc2c206aa9e3c67129ce2ea50ac/README.md) · [MIT](https://github.com/WoopSocial/mcp/blob/b0af11e4cac1dcc2c206aa9e3c67129ce2ea50ac/LICENSE)
 

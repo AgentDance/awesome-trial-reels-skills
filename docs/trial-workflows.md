@@ -52,6 +52,9 @@ Read the Instagram destination back from the saved job when the provider exposes
 
 | Skill | Provider-specific setting | Common mistake |
 | --- | --- | --- |
+| [Bolta](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/skills/bolta/SKILL.md) | Its [Instagram settings](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/skills/bolta/references/post-settings-instagram.md) require a single video in `REELS` and a network-level trial flag | Assuming a misspelled strategy is rejected. The reference says it falls back to manual. |
+| [VibeSchedule CLI](https://github.com/vibelabsdotto/vibeschedule/blob/d7bf462d10606e0a41a0fae22be9a2cb78f3624a/apps/cli/SKILL.md) | The [Instagram target](https://github.com/vibelabsdotto/vibeschedule/blob/d7bf462d10606e0a41a0fae22be9a2cb78f3624a/apps/cli/PLATFORM_SETTINGS.md) accepts `trial_reel_type` set to `manual` or `performance` | Using `--manual`, which asks a person to publish the post |
+| [TryPost](https://github.com/trypostit/trypost-docs/blob/9afb186d21a401e297448bb7b255ca3d9a407ded/platforms/instagram.mdx) | Choose Reel and set `meta.trial_graduation`. The audio picker requires the Facebook connection. | Relying on a single video in a feed post to carry Reel settings, or including collaborators |
 | [Socioverse](https://github.com/AnshulRastogi20/socioverse-skill/blob/500aa5197b88231def519d8c7f3dc6a13f3be942/SKILL.md) | [Schedule with](https://github.com/AnshulRastogi20/socioverse-skill/blob/500aa5197b88231def519d8c7f3dc6a13f3be942/references/content-engine-modes.md) `trial: true` and `graduation_strategy`, then compare `is_trial` and `trial_graduation_strategy` | Omitting the strategy when the owner expects manual sharing |
 | [NoimosAI CLI](https://github.com/AGOS-Labs/noimosai_skill/blob/8ac256699388c574fc4cba0a3bffa395d2b81a2a/skills/noimosai-cli/SKILL.md) | The [post schema](https://github.com/AGOS-Labs/noimosai_skill/blob/8ac256699388c574fc4cba0a3bffa395d2b81a2a/skills/noimosai-cli/references/post-json-schema.md) combines Instagram `REELS` with `trialParams.graduationStrategy` | Reusing a connector’s lowercase strategy without checking the schema |
 | [Din Reel Publish (Russian)](https://github.com/Dikosh/din-reel/blob/f82beffada93812e80c8a949713b34b5db7a9462/skills/din-reel-publish/SKILL.md) | The [preview command](https://github.com/Dikosh/din-reel/blob/f82beffada93812e80c8a949713b34b5db7a9462/tools/ig_publish.py) accepts `--trial manual` or `--trial auto` | Assuming `--no-feed` alone requests a trial |
@@ -65,6 +68,17 @@ Read the Instagram destination back from the saved job when the provider exposes
 | [Socialync Weekly Shorts](https://github.com/JackVitick/socialync-mcp/blob/46eaabc12fa1739d7c923ab61debdd8a341e962d/skills/film-once-week-of-shorts/SKILL.md) | `instagramTrialReel` set to `MANUAL` or `AUTO` | Sending a different provider’s automatic sharing value |
 
 Record **scheduled**, **published as a trial** and **shared with everyone** separately. A scheduling receipt establishes only the first state. When the creator chooses manual release, verify the existing trial in Instagram before sharing it. A fresh upload creates another observation.
+
+### Audit a batch before release
+
+Start with one row per file and destination. Record the requested account, original file identifier, placement, trial choice, automatic sharing preference and scheduled time with time zone. Add the saved job ID and the actual stored settings in separate columns. Keep an unconfirmed row on hold.
+
+| Observed draft or job | Decision |
+| --- | --- |
+| [Bolta](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/skills/bolta/SKILL.md) saved the batch, but there are no Instagram settings on the items. | Review each saved post by ID. The [batch instructions](https://github.com/boltaai/bolta-skills/blob/8a1ae57ddc157b00580bf4339c1c601a52a0dbcf/skills/bolta/references/post-per-network.md) require a separate edit for per-network fields. Split posts if two Instagram accounts need different modes. |
+| A VibeSchedule job says a person will publish it. The request was to publish automatically and let the creator decide on wider sharing. | Correct the delivery setting separately from the graduation choice. Reconfirm the account and time. |
+| [vidIQ Publishing](https://github.com/vid-io/vidiq-mcp/blob/a8b3c5b701d9cbf033555688351e90c2836cf641/skills/vidiq-publishing/SKILL.md) includes the same Instagram account in a multi-network draft and the [dedicated Reel flow](https://github.com/vid-io/vidiq-mcp/blob/a8b3c5b701d9cbf033555688351e90c2836cf641/skills/vidiq-publishing/references/platforms-and-media.md). | Hold both until the duplicate destination is resolved. The dedicated tool publishes directly and uses its own approval and job tracking. |
+| An [OmniSocials badge](https://omnisocials.com/changelog/2026-11-03) says Trial. | Record how the Reel started. Check Instagram for whether it was later shared with everyone. |
 
 ### Which audience saw it?
 
