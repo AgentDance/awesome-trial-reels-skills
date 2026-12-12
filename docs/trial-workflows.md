@@ -6,7 +6,7 @@ Decide what you want to learn before choosing an editor or a publishing service.
 
 **Jump to a decision**
 
-- **Drafts** · [Start from Threads](#turn-a-threads-question-into-a-reel) · [Choose the opening](#test-one-opening) · [Count distinct lines](#how-many-distinct-openings-did-you-make) · [Check text on screen](#inspect-the-text-in-the-export) · [Review captions](#can-a-viewer-read-the-captions) · [Review a translation](#review-an-opening-in-another-language) · [Verify delivery](#verify-the-delivered-video)
+- **Drafts** · [Start from Threads](#turn-a-threads-question-into-a-reel) · [Choose the opening](#test-one-opening) · [Count distinct lines](#how-many-distinct-openings-did-you-make) · [Check text on screen](#inspect-the-text-in-the-export) · [Review captions](#can-a-viewer-read-the-captions) · [Review a translation](#review-an-opening-in-another-language) · [Verify delivery](#verify-the-delivered-video) · [Check sound](#does-the-sound-still-match)
 - **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
 - **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Interrupted uploads](#resume-an-interrupted-upload) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
 - **Reports** · [Identify trials](#identify-the-trial-before-ranking-it) · [Choose a comparison group](#choose-the-comparison-group) · [Inspect imported data](#check-the-imported-numbers)
@@ -109,6 +109,28 @@ ffmpeg -nostdin -v error -xerror -i ./reel.mp4 -map 0:v:0 -map '0:a?' -f null -
 ```
 
 **Synthetic example.** A three-second MP4 and a copy truncated to 65% of its bytes both reported H.264 and a duration of three seconds. Only the complete file decoded to the end. A local decode cannot establish device compatibility or acceptance by a publishing service. [AdaptlyPost](https://github.com/adaptlypost/agent/blob/adf3144bb3764108ecf6bda8b7aa505be4177642/skills/adaptlypost/SKILL.md) documents a separate file-size check at post creation, after the upload step.
+
+### Does the sound still match?
+
+Keep a copy of the approved edit. Compare the exact export, the draft preview and the published Reel if one exists. Note the player, device, mute state and whether music was added in the app. See [an editor reporting a mismatch after upload](https://www.reddit.com/r/Instagram/comments/1crqdcq) and [a report of missing sound](https://www.reddit.com/r/Instagram/comments/1g2n4mv) for examples from ordinary Reels. Neither report establishes the cause.
+
+**Check timing at the beginning, middle and end.** Use a visible event with a known sound, such as a clap. Record the sound time minus the picture time. These **synthetic** examples use 30 frames per second and visual markers at 1, 4 and 7 seconds.
+
+| Case | Sound at first marker | Middle | End | Interpretation |
+| --- | ---: | ---: | ---: | --- |
+| Aligned | 1.0 s | 4.0 s | 7.0 s | All three markers agree |
+| Constant delay | 1.1 s | 4.1 s | 7.1 s | Audio is three frames late each time |
+| Increasing delay | 1.0 s | 4.1 s | 7.2 s | The delay grows from zero to six frames. A single shift cannot align all three |
+
+[FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill/blob/041d3f3a8ef97c76a248ea68db72eff2271f3cf9/SKILL.md) includes an [audio alignment script](https://github.com/kajisho5/ffmpeg-skill/blob/041d3f3a8ef97c76a248ea68db72eff2271f3cf9/scripts/sync.py) for two recordings of the same sound. Check the picture separately. For a spoken opening, [Face-Cam Reel Edit](https://github.com/Aadi1659/reel-edit-skill/blob/72b227f9ecab55a091038695a1903393b70872bd/skills/reel-edit/SKILL.md) describes frame-counted joins. Check the word immediately after each cutaway. If the timing changes at one join, inspect that edit before shifting the whole track.
+
+**Check missing sound separately.** First confirm an audio stream exists with the probe above. With an audio stream present, this read-only example flags intervals of at least 0.25 seconds below a chosen level on the first track.
+
+```sh
+ffmpeg -nostdin -hide_banner -v info -i ./reel.mp4 -map 0:a:0 -af silencedetect=noise=-50dB:d=0.25 -f null -
+```
+
+In a nine-second synthetic control, a silent track produced one nine-second interval. A file with no audio track had no stream to measure. [FFmpeg silence detection](https://ffmpeg.org/ffmpeg-filters.html#silencedetect) reports low levels, including quiet pauses. [Editar Reels con Claude (Spanish)](https://github.com/diegopartida22/editar-reels-con-claude/blob/69b140bf1c672819cca9af3eae477f702f589cef/editar-reels/SKILL.md) also warns about transcription errors on cutaways without speech. Listen to the original before accepting a subtitle or cutting a pause.
 
 ## Check a publishing integration
 
