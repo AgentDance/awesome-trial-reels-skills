@@ -10,7 +10,7 @@ Decide what you want to learn before choosing an editor or a publishing service.
 - **Client work** · [Count deliverables](#what-did-the-creator-agree-to-deliver) · [Check a sponsorship](#review-a-sponsored-trial) · [Find a second post](#will-this-create-another-post)
 - **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Inspect Zapier or n8n](#does-the-automation-request-a-trial) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
 - **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Pending or blocked](#is-the-trial-blocked-or-still-pending) · [Refused trials](#what-happens-if-a-trial-is-refused) · [Interrupted uploads](#resume-an-interrupted-upload) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
-- **Reports** · [Identify trials](#identify-the-trial-before-ranking-it) · [Choose a comparison group](#choose-the-comparison-group) · [Inspect imported data](#check-the-imported-numbers)
+- **Reports** · [First trial](#is-my-first-trial-doing-well) · [Identify trials](#identify-the-trial-before-ranking-it) · [Choose a comparison group](#choose-the-comparison-group) · [Check the baseline](#does-todays-trial-change-its-own-baseline) · [Inspect imported data](#check-the-imported-numbers)
 - **Results** · [Check time zones](#check-the-review-clock) · [Compare equal ages](#example-with-staggered-posts) · [Separate platform totals](#separate-platform-totals) · [Check the deciding metric](#which-metric-picked-the-winner) · [Compare follows](#which-opening-earned-more-follows) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check a changed link](#did-the-profile-link-change) · [Check performance after sharing](#did-a-strong-trial-carry-over)
 
 ## Check for distribution warnings
@@ -397,6 +397,14 @@ Check existing records before changing a rule. [Manychat’s trigger guide](http
 
 [Meta describes](https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/) an initial look at engagement around 24 hours and an optional automatic sharing decision based on views during the first 72 hours. Neither is a universal threshold for choosing a winning edit.
 
+### Is my first trial doing well?
+
+The same question came up for [a photographer’s first Reel](https://www.reddit.com/r/Instagram/comments/1ogi6fv) and [another creator’s first trial](https://www.reddit.com/r/InstagramMarketing/comments/1rmz3d0/trial_reels/). With no previous trials, start a record. Leave the usual result and the lift blank.
+
+- Record the goal, media ID, actual publication time and observation time. Keep early results at their original age. If growth is the goal, look for follows attributable to the Reel.
+- For a sharing decision, check whether the creator wants this exact cut on the profile and whether automatic sharing is enabled. If the decision requires a comparison, save the observation and wait for comparable results. A first reading cannot identify the best hour to share.
+- If a tool provides a score anyway, ask which posts supplied its baseline. [Continuum’s trial schema](https://github.com/Continuum-AI-Agency/Continuum-Frontend/blob/3601a9dad98f854c6a432a7429725da147740dc2/packages/contracts/src/trial-reels/index.ts) defines opening retention relative to the account’s **ordinary** Reels. That answers a different question from performance against earlier trials. Its unmeasured state covers missing evidence.
+
 ### Identify the trial before ranking it
 
 [Metricool’s metrics guide](https://help.metricool.com/instagram-metrics-ght51) warns that its Reel analytics can combine trials and regular posts. A posting service may retain a trial setting for jobs it created. Those are different sources with different coverage.
@@ -427,6 +435,17 @@ A new trial has 900 views at 24 hours. Against A, B and C it reached **1.8×** t
 For a **brand report**, suppose the agreed rate is total interactions divided by total views. D alone has 88 / 2,200 = **4.00%**. The three confirmed trials together have 15 / 1,500 = **1.00%**. Pooling A through D gives 103 / 3,700 = **2.78%**. Show all groups and disclose E separately. If a trial later goes public, preserve that event and agree which group gets the post at the cutoff.
 
 See [a creator’s account of brand screening](https://www.linkedin.com/posts/courtneyblakecanfield_trialreels-influencermarketing-contentcreator-activity-7370905065286549505-9sV-) for the concern. Coverage varies by product. For example, [viral.app reporting](https://viral.app/changelog) describes trial filters, while [Repurpose.io import rules](https://support.repurpose.io/en/article/instagram-connection-faq-troubleshooting-guide-nh3vxl/) can leave a released Reel out of an import when it is absent from the grid. Verify the provider’s label against the original publication history.
+
+### Does today’s trial change its own baseline?
+
+Suppose three earlier trials have 100, 200 and 300 views. The new one has 500. All four measurements are from age 24 hours on the same account.
+
+| Baseline rule | Median | New trial divided by median |
+| --- | ---: | ---: |
+| [VideoAutomation](https://github.com/codingkabs/VideoAutomation/blob/8d447a2975582e391d3c858ec62752c60d881e30/videoautomation/trials.py) excludes the item under review and requires three other qualifying trials | 200 | 2.5× |
+| [Shawez trial scoring](https://github.com/shawez-lab/shawez-immo/blob/a3c2c6017daee2215acc1563c00c5b92869cb717/outils/trial-reels/juge.py) includes the current item in its per-network pool and requires four qualifying measurements | 250 | 2.0× |
+
+These are illustrative ratios. Each project applies its own additional scoring rules. If the 300-view reading actually came from hour 2 and the report runs at hour 48, the first implementation can still include it because it uses elapsed time since the scheduled run. The second checks the age **at measurement**, leaving too few readings for a median. Its [measurement tests](https://github.com/shawez-lab/shawez-immo/blob/a3c2c6017daee2215acc1563c00c5b92869cb717/outils/trial-reels/tests/test_juge_measurements.py) also distinguish a measured zero from missing data. Preserve the early reading and request a fresh one.
 
 ### Separate platform totals
 
@@ -573,6 +592,8 @@ Keep a clearly labelled route to each offer while both are active. [Later Link i
 For a keyword response, [Fliqr Affiliate Funnel](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/affiliate-funnel/SKILL.md) and its [connector reference](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/connectors.md) describe a lifetime event counter. If the **same unchanged rule** moves from 41 to 53, record 12 triggers during the interval. The number of people, link clicks and purchases each need separate evidence. A replaced rule, reset counter or missing first reading leaves the increase unknown.
 
 ### Did a strong trial carry over?
+
+In [Zainab Arowolo’s business case study](https://www.theseus.fi/bitstreams/0fbe6294-36b3-4d0f-8ef4-5bbb0bf9729f/download#page=48) (PDF pages 48–49), the author describes a Tuesday trial and Wednesday release. Before comparing those reported counts, establish whether the media ID stayed the same and whether each count is cumulative or incremental. Without those details, report the two observations separately.
 
 [Manifold Instagram](https://github.com/manifoldmcp/marketing-skills/blob/c22ee20ac7faf8903a5a60cf63256cb33b994929/skills/instagram/SKILL.md) distinguishes a trial result from the open question of how it will perform after release. Use the creator’s own readings for this check.
 
