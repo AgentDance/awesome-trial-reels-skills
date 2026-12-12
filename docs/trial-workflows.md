@@ -9,6 +9,7 @@ Decide what you want to learn before choosing an editor or a publishing service.
 - **Drafts** · [Start from Threads](#turn-a-threads-question-into-a-reel) · [Choose the opening](#test-one-opening) · [Count distinct lines](#how-many-distinct-openings-did-you-make) · [Check text on screen](#inspect-the-text-in-the-export) · [Review a translation](#review-an-opening-in-another-language) · [Verify delivery](#verify-the-delivered-video)
 - **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
 - **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Interrupted uploads](#resume-an-interrupted-upload) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
+- **Reports** · [Identify trials](#identify-the-trial-before-ranking-it) · [Choose a comparison group](#choose-the-comparison-group) · [Inspect imported data](#check-the-imported-numbers)
 - **Results** · [Check time zones](#check-the-review-clock) · [Compare equal ages](#example-with-staggered-posts) · [Separate platform totals](#separate-platform-totals) · [Check the deciding metric](#which-metric-picked-the-winner) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check performance after sharing](#did-a-strong-trial-carry-over)
 
 ## Check for distribution warnings
@@ -21,6 +22,7 @@ If B receives a distribution warning, save the exact notice, its time and the af
 
 | Starting point | Use | What to keep |
 | --- | --- | --- |
+| A library of your own clips | [Reel Agents Ideas](https://github.com/KetanBhoye/reel-agents/blob/b4a73b8c826684d2210d6427894f6023d29b8af5/.claude/skills/reel-ideas/SKILL.md) and [Reel Agents Instagram Editor](https://github.com/KetanBhoye/reel-agents/blob/b4a73b8c826684d2210d6427894f6023d29b8af5/.claude/skills/instagram-reel/SKILL.md) | Supply the missing strategy and footage notes first. Mark the intended destination and keep separate named timelines for versions with and without text. Confirm both exports finished. |
 | One topic, no footage | [Instagram Reels Hooks](https://github.com/iamvasee/instagram-reels-hooks/blob/b45e2beb3acf490aacb6ba80336fa50e3256c061/skills/instagram-reels-hooks/SKILL.md) | Pick two distinct promises you can substantiate with the same demonstration. |
 | An idea and a creator profile | [Content Creator Reel Pipeline](https://github.com/SDeath-Scythe/Content-creator-plugin/blob/c62c6b6c3d9ae36b0926fa90e617e102a6d2fc9c/skills/reel-pipeline/SKILL.md) | Compare the proposed first three seconds with the script and record the intended distribution in the plan. |
 | Retakes of a scripted talk | [Script Cut Reel](https://github.com/Talha199/script-cut-reel/blob/5d00b64961da87bb61373a77008e22498297561c/SKILL.md) | Identify the first segment in each render and inspect the phone previews. A checklist records intent. It does not publish the file. |
@@ -282,6 +284,24 @@ Check existing records before changing a rule. [Manychat’s trigger guide](http
 2. Use the saved request to establish intent and a publication receipt to verify delivery. Preserve the author’s confirmation of wider sharing with its own timestamp.
 3. Keep each measurement. When a trial becomes public, later totals can include the earlier views. Avoid adding cumulative snapshots or treating the difference as a follower count.
 4. If the primary metric disappears, retain the previous timestamped result and mark the new reading missing. Report other observations separately.
+
+### Choose the comparison group
+
+A [Social Media Analytics prompt](https://github.com/blok-blok-studio/Social-media-analytics/blob/8d32bdd0406034090391046efa949e43557b0a3d/part1-analytics-prompt.md) classifies afternoon videos by posting time. Here is what happens if a different account uses that shortcut. These are **illustrative** Instagram readings at 24 hours, on different dates. All times use the account’s local zone.
+
+| Earlier Reel | Posted | Confirmed status at observation | Views | Interactions |
+| --- | --- | --- | ---: | ---: |
+| A | 11:00 | Trial | 400 | 4 |
+| B | 15:00 | Trial | 500 | 5 |
+| C | 19:00 | Trial | 600 | 6 |
+| D | 15:00 | Regular | 2,200 | 88 |
+| E | 15:00 | Unknown | 1,800 | 54 |
+
+A new trial has 900 views at 24 hours. Against A, B and C it reached **1.8×** the median of 500. Selecting the afternoon posts B, D and E instead gives **0.5×** the median of 1,800. The conclusion flips even though the new post did not change. Three prior trials give a descriptive comparison with limited history.
+
+For a **brand report**, suppose the agreed rate is total interactions divided by total views. D alone has 88 / 2,200 = **4.00%**. The three confirmed trials together have 15 / 1,500 = **1.00%**. Pooling A through D gives 103 / 3,700 = **2.78%**. Show all groups and disclose E separately. If a trial later goes public, preserve that event and agree which group gets the post at the cutoff.
+
+See [a creator’s account of brand screening](https://www.linkedin.com/posts/courtneyblakecanfield_trialreels-influencermarketing-contentcreator-activity-7370905065286549505-9sV-) for the concern. Coverage varies by product. For example, [viral.app reporting](https://viral.app/changelog) describes trial filters, while [Repurpose.io import rules](https://support.repurpose.io/en/article/instagram-connection-faq-troubleshooting-guide-nh3vxl/) can leave a released Reel out of an import when it is absent from the grid. Verify the provider’s label against the original publication history.
 
 ### Separate platform totals
 

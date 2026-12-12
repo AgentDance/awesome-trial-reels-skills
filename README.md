@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**148 skills · 80 trial-native · 37 trial-aware · 31 supporting** across 124 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**150 skills · 80 trial-native · 38 trial-aware · 32 supporting** across 125 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -16,8 +16,8 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 | Stage | Trial-native | Trial-aware | Supporting |
 | --- | --- | --- | --- |
-| Plan & design trials | [8 skills](#plan--design-trials) | [15 skills](#plan--design-trials--trial-aware) | [7 skills](#plan--design-trials--supporting) |
-| Prepare variants | [15 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [14 skills](#prepare-variants--supporting) |
+| Plan & design trials | [8 skills](#plan--design-trials) | [16 skills](#plan--design-trials--trial-aware) | [7 skills](#plan--design-trials--supporting) |
+| Prepare variants | [15 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [15 skills](#prepare-variants--supporting) |
 | Publish trials | [46 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [3 skills](#publish-trials--supporting) |
 | Measure & iterate | [11 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [7 skills](#measure--iterate--supporting) |
 
@@ -227,6 +227,8 @@ These broader skills include a specific trial step. Check which tasks need an op
   Muvon · [Upstream setup](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/README.md) · [Apache-2.0](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/LICENSE)
 - **[NoSlop Marketing](https://github.com/MTADTA/media-engine/blob/ce7bc95f866d5faab69c7817c94cca53dc7659af/skills/noslop-marketing/SKILL.md)** — Document the owner, rights, approved file and sharing mode before a native handoff. The bundled Python engine lacks trial publishing. Agent instructions with an optional Python 3.10+ engine. A person or a separate supported service must publish the trial.<br>
   MTADTA · [Upstream setup](https://github.com/MTADTA/media-engine/blob/ce7bc95f866d5faab69c7817c94cca53dc7659af/README.md) · [Apache-2.0](https://github.com/MTADTA/media-engine/blob/ce7bc95f866d5faab69c7817c94cca53dc7659af/LICENSE)
+- **[Reel Agents Ideas](https://github.com/KetanBhoye/reel-agents/blob/b4a73b8c826684d2210d6427894f6023d29b8af5/.claude/skills/reel-ideas/SKILL.md)** — Record which ideas should go to trial before editing. Replace the author’s genre preferences with your own criteria and confirm the destination again before posting. Claude Code, a footage list and personal strategy notes. The referenced knowledge files are absent from this revision. Supply your own before use.<br>
+  KetanBhoye · [Upstream setup](https://github.com/KetanBhoye/reel-agents/blob/b4a73b8c826684d2210d6427894f6023d29b8af5/README.md) · license unconfirmed
 - **[Shortform Strategy](https://github.com/ericrisco/rsc-harness/blob/deb7f0945dc44392899b6462193c69f8193d289b/skills/shortform-strategy/SKILL.md)** — Includes a trial pilot and a review of its signal before the main audience sees the series. Needs a series premise and publishing context. Check account eligibility in the app.<br>
   Eric Risco · [Upstream setup](https://github.com/ericrisco/rsc-harness/blob/deb7f0945dc44392899b6462193c69f8193d289b/README.md) · [MIT](https://github.com/ericrisco/rsc-harness/blob/deb7f0945dc44392899b6462193c69f8193d289b/LICENSE)
 - **[Socii Content Writer](https://github.com/sociilabs/claude-content-writer/blob/53e42c979797fc28c5d2ff09dbafc63227e12cbe/skills/adapters/claude-skill/SKILL.md)** — The caption guide recommends comparing experimental formats with other trials. Keep the caption fixed when testing the opening. A writing agent with the Instagram conventions reference. The README claims MIT but the linked license file is absent at this revision.<br>
@@ -334,6 +336,8 @@ Use these for one part of a test. Confirm trial support separately before publis
   Qiyas CC · [Upstream setup](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/README.md) · [MIT](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/LICENSE)
 - **[Qiyas Reels Music Picker](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/skills/reels-music-picker/SKILL.md)** — Line up track changes with the opening beat. Compare voice and music levels across exports, then listen on a phone. Keep the same mix when testing only the text. A script or edit and permission to use the selected audio. Optional Python and FFmpeg for local loudness measurements.<br>
   Qiyas CC · [Upstream setup](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/README.md) · [MIT](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/LICENSE)
+- **[Reel Agents Instagram Editor](https://github.com/KetanBhoye/reel-agents/blob/b4a73b8c826684d2210d6427894f6023d29b8af5/.claude/skills/instagram-reel/SKILL.md)** — Keep the approved timeline intact while testing text overlays. Export both versions, verify completion and compare the final files before choosing a cut. Mac, Claude Code and the Palmier Pro editor bridge for the default workflow. Use cleared assets. Review the setup before enabling optional integrations.<br>
+  KetanBhoye · [Upstream setup](https://github.com/KetanBhoye/reel-agents/blob/b4a73b8c826684d2210d6427894f6023d29b8af5/README.md) · license unconfirmed
 - **[Reel Captions](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/video/reel-captions/SKILL.md)** — Freezes Instagram post copy while a different element is tested. Supply the final script or video and the creator’s caption settings. These are post descriptions.<br>
   Johann (@johannships) · [Upstream setup](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/README.md) · [MIT](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/LICENSE)
 - **[Reel Kit Talking Head](https://github.com/donnfelker/reel-kit/blob/177b2839b2cd426ec8413b0581eaa3cd2fd6f893/skills/talking-head/SKILL.md)** — When replacing a cold open, shift the existing body clips by the change in duration. Check the join, captions and styling before comparing edits. Claude Code plugin, Python 3.10+, FFmpeg, Node 18+, HyperFrames and Chromium. Work on a copy of the project.<br>
