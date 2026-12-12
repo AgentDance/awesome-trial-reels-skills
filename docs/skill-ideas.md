@@ -61,6 +61,9 @@ The directory lists existing agent instructions. The resources below are librari
 | [Pamba MCP](https://pamba.app/docs/mcp-tool-reference) | The MCP reference describes Instagram trial sharing modes and the effect on Facebook cross-posting. | Check the account status the provider actually read. Explicit Facebook sharing can be rejected while automatic cross-posting skips the trial. |
 | [Tebar](https://docs.tebar.app/en/changelog/) | Compare a target’s unavailable and limit-reached errors. | Record the failed network and reason separately. A multi-network result cannot determine every target’s status. |
 | [ShortSync via Zapier](https://www.shortsync.app/integrations/zapier/instagram) or [n8n](https://www.shortsync.app/integrations/n8n/instagram) | [Trace an Instagram target](trial-workflows.md#does-the-automation-request-a-trial) after the upload step. | Check the account, trial flag, optional Story and second Reel separately. Neither example body requests a trial as written. |
+| [Make Endpoints SDK](https://github.com/integromat/make-endpoints-sdk/blob/9b4648f09155ec5e5f39be0fe32801b69911daeb/src/lib/generated/instagram-business/v1/create-carousel-photo.ts) | Inspect trial parameters on a Reel container, check [container status](https://github.com/integromat/make-endpoints-sdk/blob/9b4648f09155ec5e5f39be0fe32801b69911daeb/src/lib/generated/instagram-business/v1/get-container-status.ts) and identify the separate publish action. | Check the installed beta schema before mapping fields. Block an empty strategy when the brief specifies manual sharing. |
+| [Clarify’s scheduling guide](https://clarify.net.au/help/scheduling-posts) | Compare the destination list and media type with the current trial controls. | Flag an added photo, a missing trial option or another channel receiving a regular post. |
+| [Content per-account preview tests](https://github.com/divinaarmuela/Content/blob/553cbcc67267b9ba4b0b31b7cff83288d557c6b5/tests/trial-reel-core.test.ts) and [trial copy logic](https://github.com/divinaarmuela/Content/blob/553cbcc67267b9ba4b0b31b7cff83288d557c6b5/app/lib/post-stage.ts) | Compare per-account trial labels and the channels approved on the source version. | Mark a newly included account for review and compare the customer preview against each target. |
 
 ### Manage delivery
 
@@ -124,12 +127,12 @@ Review the linked revision before copying code. The table covers projects withou
 | Terms at the reviewed revision | Projects and exceptions |
 | --- | --- |
 | MIT · editing and planning | MotionKit code, Content Machine, Aurelio Agency workflow, Edits upload checks, iart.ai and Ootto projects, Field Kit templates, Reels Lab, Clickmax kit and Rea Pictures overlap check. MotionKit fonts and third-party Edits tools have separate terms. |
-| MIT · delivery and reporting | OpenCore Social SDK, AttentionOS, Upload-Post node and Node SDK, Mookie Lian’s node, ContentEngineAI, InstaZap, Miindtraa, PostforMe MCP Server, Publicist, Trialr, Gramflow, Meta Reels Direct, Instagram Account MCP, PostFast node, Social Cockpit serializer and William Gao’s Instagram MCP. |
+| MIT · delivery and reporting | Make Endpoints SDK, OpenCore Social SDK, AttentionOS, Upload-Post node and Node SDK, Mookie Lian’s node, ContentEngineAI, InstaZap, Miindtraa, PostforMe MCP Server, Publicist, Trialr, Gramflow, Meta Reels Direct, Instagram Account MCP, PostFast node, Social Cockpit serializer and William Gao’s Instagram MCP. |
 | AGPL-3.0 | TryPost, Postmakr, Navin, Antwork, SocialReins and Delulu. Navin also offers commercial terms. |
 | AGPL-3.0-or-later | Bolta and the OpenQuok backend. OpenQuok separately marks its agent instructions MIT. |
 | AGPL-3.0-only | Ludy. |
 | Apache-2.0 | Fanout and Museon CLI. |
-| Root license unconfirmed | Lyra video hook planning, Hermes content pipeline, Reelsmith, Reel Lab, Social Media Analytics prompt, Content Engine comparison, VideoAutomation trial analysis, Reel Pilot, Nurse Reel Factory, Matteofights trial scoring, the ABP profile link experiment, Reel Studio caption review, Foldville poster, Shawez trial scoring and Continuum’s trial schema. Ask the authors before copying code. |
+| Root license unconfirmed | Lyra video hook planning, Hermes content pipeline, Reelsmith, Reel Lab, Social Media Analytics prompt, Content Engine comparison, VideoAutomation trial analysis, Reel Pilot, Nurse Reel Factory, Matteofights trial scoring, the ABP profile link experiment, Reel Studio caption review, Foldville poster, Shawez trial scoring, Continuum’s trial schema and Content per-account preview tests. Ask the authors before copying code. |
 
 ## Skill briefs
 

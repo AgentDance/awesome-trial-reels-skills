@@ -6231,6 +6231,41 @@
         "checked_at": "2026-12-12T18:38:57.082451+00:00",
         "default_branch": "main"
       }
+    },
+    {
+      "id": "eukosh/shout/skills/social-kit/SKILL.md",
+      "canonical_id": "eukosh/shout/skills/social-kit/SKILL.md",
+      "name": "Social Kit",
+      "repo": "eukosh/shout",
+      "author": "Eugene Kosharnyi",
+      "family": "eukosh",
+      "kind": "agent-skill",
+      "origin": "external",
+      "skill_path": "skills/social-kit/SKILL.md",
+      "source_url": "https://github.com/eukosh/shout/blob/573fe2c50f285502835bce8fd7e233bf4570dd55/skills/social-kit/SKILL.md",
+      "install_url": "https://github.com/eukosh/shout/blob/573fe2c50f285502835bce8fd7e233bf4570dd55/README.md",
+      "wide_category": "Publishing & scheduling",
+      "trial_level": "native",
+      "trial_stage": "Publish trials",
+      "trial_reason": "Choose manual or automatic trial sharing with the Instagram post command. Its adapter restricts trial options to Reels and maps the two choices to Instagram’s strategy names. Check the selected account before calling it.",
+      "summary": "Choose manual or automatic trial sharing with the Instagram post command. Its adapter restricts trial options to Reels and maps the two choices to Instagram’s strategy names. Check the selected account before calling it.",
+      "requirements": "The skit CLI or MCP server, uv, a Meta developer app and an Instagram professional account linked to a Facebook Page. Publishing needs account permissions. Treat post creation as a live action.",
+      "notes": "",
+      "license": "MIT",
+      "license_url": "https://github.com/eukosh/shout/blob/573fe2c50f285502835bce8fd7e233bf4570dd55/LICENSE",
+      "distribution": "link_only",
+      "state": "listed",
+      "runtime_status": "not_tested",
+      "reviewer": "AgentDance directory editorial review (Codex)",
+      "checked_at": "2026-12-12",
+      "reviewed_at": "2026-12-12",
+      "evidence": {
+        "url": "https://github.com/eukosh/shout/blob/573fe2c50f285502835bce8fd7e233bf4570dd55/skills/social-kit/SKILL.md",
+        "blob_sha": "aac2968913df9f3ba723ce25b01bedce31ee93cd",
+        "pinned_ref": "573fe2c50f285502835bce8fd7e233bf4570dd55",
+        "checked_at": "2026-12-12T18:53:04.939829+00:00",
+        "default_branch": "main"
+      }
     }
   ]
 }

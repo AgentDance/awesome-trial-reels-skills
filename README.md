@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**178 skills · 85 trial-native · 48 trial-aware · 45 supporting** across 146 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**179 skills · 86 trial-native · 48 trial-aware · 45 supporting** across 147 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -20,7 +20,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 | --- | --- | --- | --- |
 | Plan & design trials | [9 skills](#plan--design-trials) | [21 skills](#plan--design-trials--trial-aware) | [10 skills](#plan--design-trials--supporting) |
 | Prepare variants | [17 skills](#prepare-variants) | [16 skills](#prepare-variants--trial-aware) | [22 skills](#prepare-variants--supporting) |
-| Publish trials | [48 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [3 skills](#publish-trials--supporting) |
+| Publish trials | [49 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [3 skills](#publish-trials--supporting) |
 | Measure & iterate | [11 skills](#measure--iterate) | [7 skills](#measure--iterate--trial-aware) | [10 skills](#measure--iterate--supporting) |
 
 ## Trial-native skills
@@ -171,6 +171,8 @@ These skills implement a trial setting, create trial variants or use trial resul
   cudam321 · [Upstream setup](https://github.com/cudam321/shortform-content-agent/blob/74a8ce0eae2b5e348b7eb29a285edeb17463d08e/README.md) · [MIT](https://github.com/cudam321/shortform-content-agent/blob/74a8ce0eae2b5e348b7eb29a285edeb17463d08e/LICENSE)
 - **[Shorts Schedule](https://github.com/MarioRodrigues10/shorts/blob/4c582cab0d9791c9c0d608c3012e870df5c55b25/.claude/skills/shorts-schedule/SKILL.md)** — Preview time slots for regular and trial posts, select manual or automatic sharing and check queued jobs for failures. Shorts workspace, Python, AWS CLI and Instagram publishing access. Setup creates billable AWS resources.<br>
   Mário Rodrigues · [Upstream setup](https://github.com/MarioRodrigues10/shorts/blob/4c582cab0d9791c9c0d608c3012e870df5c55b25/README.md) · [MIT](https://github.com/MarioRodrigues10/shorts/blob/4c582cab0d9791c9c0d608c3012e870df5c55b25/LICENSE)
+- **[Social Kit](https://github.com/eukosh/shout/blob/573fe2c50f285502835bce8fd7e233bf4570dd55/skills/social-kit/SKILL.md)** — Choose manual or automatic trial sharing with the Instagram post command. Its adapter restricts trial options to Reels and maps the two choices to Instagram’s strategy names. Check the selected account before calling it. The skit CLI or MCP server, uv, a Meta developer app and an Instagram professional account linked to a Facebook Page. Publishing needs account permissions. Treat post creation as a live action.<br>
+  Eugene Kosharnyi · [Upstream setup](https://github.com/eukosh/shout/blob/573fe2c50f285502835bce8fd7e233bf4570dd55/README.md) · [MIT](https://github.com/eukosh/shout/blob/573fe2c50f285502835bce8fd7e233bf4570dd55/LICENSE)
 - **[Socialync Weekly Shorts](https://github.com/JackVitick/socialync-mcp/blob/46eaabc12fa1739d7c923ab61debdd8a341e962d/skills/film-once-week-of-shorts/SKILL.md)** — Schedule a week of clips with per-post approval and a distinct trial choice on Instagram. Review other platform targets separately. Hosted Socialync MCP and uploaded media. Check current plan limits. The server is closed source.<br>
   Socialync · [Upstream setup](https://github.com/JackVitick/socialync-mcp/blob/46eaabc12fa1739d7c923ab61debdd8a341e962d/README.md) · [MIT](https://github.com/JackVitick/socialync-mcp/blob/46eaabc12fa1739d7c923ab61debdd8a341e962d/LICENSE)
 - **[Socioverse](https://github.com/AnshulRastogi20/socioverse-skill/blob/500aa5197b88231def519d8c7f3dc6a13f3be942/SKILL.md)** — Schedule a Reel with a trial flag and explicit graduation choice. Check the stored values in the scheduled list before the job runs. Socioverse API key with posting permissions and a connected professional account. Setup is included in the skill.<br>
