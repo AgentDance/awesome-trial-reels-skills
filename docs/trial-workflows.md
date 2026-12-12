@@ -9,7 +9,7 @@ Decide what you want to learn before choosing an editor or a publishing service.
 - **Drafts** · [Start from Threads](#turn-a-threads-question-into-a-reel) · [Choose the opening](#test-one-opening) · [Count distinct lines](#how-many-distinct-openings-did-you-make) · [Check text on screen](#inspect-the-text-in-the-export) · [Review a translation](#review-an-opening-in-another-language) · [Verify delivery](#verify-the-delivered-video)
 - **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
 - **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Interrupted uploads](#resume-an-interrupted-upload) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
-- **Results** · [Compare equal ages](#example-with-staggered-posts) · [Separate platform totals](#separate-platform-totals) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check performance after sharing](#did-a-strong-trial-carry-over)
+- **Results** · [Compare equal ages](#example-with-staggered-posts) · [Separate platform totals](#separate-platform-totals) · [Check the deciding metric](#which-metric-picked-the-winner) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check performance after sharing](#did-a-strong-trial-carry-over)
 
 ## Check for distribution warnings
 
@@ -288,6 +288,29 @@ B leads by 200 plays on Instagram. A leads by 200 across both platforms. Choose 
 For example, a capture at **21 hours** and another at **24 hours** both round to the 24-hour window. The first can still be useful for a trend. Only the second matches a comparison taken exactly 24 hours after posting. A later import cannot recreate a missing earlier reading.
 
 For a regular-post baseline, [Buzzfy Instagram Audit](https://github.com/Buzzfy/buzzfy/blob/47d0a82e39a344402ca50f77ecc686af4042fa33/skills/instagram-audit/SKILL.md) filters the post query with `buzzfy_trial_reels: exclude`. Check for trials from other routes. For a trial baseline, use previous trials from the same account, stage and age. With no suitable history, report the observations directly.
+
+### Check the imported numbers
+
+[IG Ledger](https://github.com/nashit8421/instagram-growth-studio/blob/5ee5c0c6d767fe47bd1dc63c5d49d0bb1003f3e3/skills/ig-ledger/SKILL.md) records a test ID, variant and trial flag. Work on a copy and inspect the import preview. Review matches by permalink first. The [ledger importer](https://github.com/nashit8421/instagram-growth-studio/blob/5ee5c0c6d767fe47bd1dc63c5d49d0bb1003f3e3/skills/ig-ledger/ledger.py) can fall back to the date and a matching text prefix. Two edits can start with the same line.
+
+- **Trial labels.** The [audit](https://github.com/nashit8421/instagram-growth-studio/blob/5ee5c0c6d767fe47bd1dc63c5d49d0bb1003f3e3/skills/ig-ledger/audit.py) excludes rows marked `yes` from its regular baseline. An unlabelled trial can still enter the median. For example, 400, 600 and 800 views give a median of 600. Adding two unmarked trials at 900 and 1,200 raises it to 800.
+- **Units.** The importer interprets a bare `0.34` in a percentage field as 34%. The companion `ig-test` record command treats `--skip-rate 0.34` as 0.34%. Use `34%` for thirty-four percent, check the stored result and retain the original text.
+- **Definitions.** An older export with impressions but no views can populate the views column. Preserve the original metric name and exclude such rows from a views comparison.
+
+### Which metric picked the winner?
+
+In [a trampoline park comparison](https://www.reddit.com/r/InstagramEmpire/comments/1x4u43x/trial_reel_stuck_at_29k_views_for_20_hours/), the creator reported stronger engagement rates for one edit and more views for another. The soundtrack, opening and edit all changed. These results describe two cuts. They cannot isolate the effect of the first shot.
+
+[IG Test](https://github.com/nashit8421/instagram-growth-studio/blob/5ee5c0c6d767fe47bd1dc63c5d49d0bb1003f3e3/skills/ig-test/SKILL.md) compares hold rate first when both skip rates exist. Its [comparison code](https://github.com/nashit8421/instagram-growth-studio/blob/5ee5c0c6d767fe47bd1dc63c5d49d0bb1003f3e3/skills/ig-test/abtest.py) can then use shares per view or a rough comparison of view counts. The following **synthetic example** shows why the deciding metric matters.
+
+| Opening | Views | Skip rate | Held past 3s | Shares | Shares per view |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| A | 900 | 40% | 60% | 18 | 2% |
+| B | 1,200 | 40% | 60% | 24 | 2% |
+
+The tool’s fallback favors B on views. If the question was which opening retained more viewers **as a proportion**, the observed rates tie. Report that tie and the additional 300 views separately.
+
+The code’s 300-view minimum is a tool setting. A pair of posts does not establish random assignment or independent observations. [Meta’s description of Reels plays](https://about.fb.com/news/2023/11/new-ways-to-create-content-on-instagram/) includes replays. Check the denominator before treating a play as a distinct viewer. See [OpenStax on independent samples](https://openstax.org/books/introductory-statistics-2e/pages/10-3-comparing-two-independent-population-proportions) for the assumptions behind a two-proportion test.
 
 ### When reach and likes disagree
 

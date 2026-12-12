@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**143 skills · 77 trial-native · 35 trial-aware · 31 supporting** across 122 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**145 skills · 79 trial-native · 35 trial-aware · 31 supporting** across 123 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -19,7 +19,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 | Plan & design trials | [8 skills](#plan--design-trials) | [13 skills](#plan--design-trials--trial-aware) | [7 skills](#plan--design-trials--supporting) |
 | Prepare variants | [15 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [14 skills](#prepare-variants--supporting) |
 | Publish trials | [45 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [3 skills](#publish-trials--supporting) |
-| Measure & iterate | [9 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [7 skills](#measure--iterate--supporting) |
+| Measure & iterate | [11 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [7 skills](#measure--iterate--supporting) |
 
 ## Trial-native skills
 
@@ -180,6 +180,10 @@ These skills implement a trial setting, create trial variants or use trial resul
   Nigel Yong · [Upstream setup](https://github.com/niyonx/flop-doctor/blob/7cadcb7330df69c95ca4db6ff925860e3186a388/README.md) · [MIT](https://github.com/niyonx/flop-doctor/blob/7cadcb7330df69c95ca4db6ff925860e3186a388/LICENSE)
 - **[Hook Tester](https://github.com/jameselle/hook-tester/blob/2747b625b91a0d45f0120fe80d907fe517909b49/.claude/skills/hook-tester/SKILL.md)** — Check a common-caption plan, post approved trials and rank openings using the complement of skip rate. The report can call a close result. Python, reachable media and approved Instagram API access. Match elapsed ages before interpreting staggered posts.<br>
   jameselle · [Upstream setup](https://github.com/jameselle/hook-tester/blob/2747b625b91a0d45f0120fe80d907fe517909b49/README.md) · [MIT](https://github.com/jameselle/hook-tester/blob/2747b625b91a0d45f0120fe80d907fe517909b49/LICENSE)
+- **[IG Ledger](https://github.com/nashit8421/instagram-growth-studio/blob/5ee5c0c6d767fe47bd1dc63c5d49d0bb1003f3e3/skills/ig-ledger/SKILL.md)** — Keep a local CSV with a trial flag, test ID and variant label. The audit excludes marked trials from the regular baseline. Verify unlabelled imports before using that median. Python 3.9+, the Instagram Growth Studio ledger files and your own post readings or Meta Business Suite export. Preview the import first.<br>
+  nashit8421, extending Jake Schincariol’s suite · [Upstream setup](https://github.com/nashit8421/instagram-growth-studio/blob/5ee5c0c6d767fe47bd1dc63c5d49d0bb1003f3e3/README.md) · [MIT](https://github.com/nashit8421/instagram-growth-studio/blob/5ee5c0c6d767fe47bd1dc63c5d49d0bb1003f3e3/LICENSE)
+- **[IG Test](https://github.com/nashit8421/instagram-growth-studio/blob/5ee5c0c6d767fe47bd1dc63c5d49d0bb1003f3e3/skills/ig-test/SKILL.md)** — Compare two opening lines with recorded trial results. The report can fall back from hold rate to shares per view or raw views. Check which measure decided the result and treat it as directional. Python 3.9+, the companion IG Ledger folder and two sets of manually collected insights. The creator publishes in Instagram.<br>
+  nashit8421, extending Jake Schincariol’s suite · [Upstream setup](https://github.com/nashit8421/instagram-growth-studio/blob/5ee5c0c6d767fe47bd1dc63c5d49d0bb1003f3e3/README.md) · [MIT](https://github.com/nashit8421/instagram-growth-studio/blob/5ee5c0c6d767fe47bd1dc63c5d49d0bb1003f3e3/LICENSE)
 - **[Neuro Trials](https://github.com/kewinfuture/neuro-skills/blob/a9f40e7d21e7ea47a82373318a917650d380c83c/neuro-trials/SKILL.md)** — Review an opening round, collect two later snapshots and carry promising edits into a music or pacing test. The initial round can vary both words and first shot. Python and an Instagram token with publishing and Insights permissions. Minimum views are the author’s rule.<br>
   Kevin Ďurčík · [Upstream setup](https://github.com/kewinfuture/neuro-skills/blob/a9f40e7d21e7ea47a82373318a917650d380c83c/README.md) · [MIT](https://github.com/kewinfuture/neuro-skills/blob/a9f40e7d21e7ea47a82373318a917650d380c83c/LICENSE)
 - **[Postar e Medir (Portuguese)](https://github.com/autonom-ia/video-edit-autonomia/blob/ed33c133cd27727be377ca731caa7c9947a2e573/.agents/skills/postar-e-medir/SKILL.md)** — Compare three creator-supplied trial readings 72 hours after each individual post. Record an inconclusive result if too few qualify. Keep the selected winner out of the ordinary profile median. Estúdio de Reels on Mac or Windows, Claude Code or Codex and your own screenshots or metrics. Check the studio’s separate third-party credits.<br>
