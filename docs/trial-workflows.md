@@ -7,7 +7,7 @@ Decide what you want to learn before choosing an editor or a publishing service.
 **Jump to a decision**
 
 - **Drafts** · [Start from Threads](#turn-a-threads-question-into-a-reel) · [Choose the opening](#test-one-opening) · [Diagnose the opening](#which-part-of-the-opening-needs-work) · [Count distinct lines](#how-many-distinct-openings-did-you-make) · [Check text on screen](#inspect-the-text-in-the-export) · [Review captions](#can-a-viewer-read-the-captions) · [Review a translation](#review-an-opening-in-another-language) · [Verify delivery](#verify-the-delivered-video) · [Check sound](#does-the-sound-still-match)
-- **Client work** · [Count deliverables](#what-did-the-creator-agree-to-deliver) · [Check a sponsorship](#review-a-sponsored-trial) · [Find a second post](#will-this-create-another-post) · [Check a changed date](#why-does-the-date-look-new)
+- **Client work** · [Count deliverables](#what-did-the-creator-agree-to-deliver) · [Check agreed placement](#does-a-trial-count-toward-a-brand-brief) · [Check a sponsorship](#review-a-sponsored-trial) · [Find a second post](#will-this-create-another-post) · [Check a changed date](#why-does-the-date-look-new)
 - **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Inspect Zapier or n8n](#does-the-automation-request-a-trial) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
 - **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Pending or blocked](#is-the-trial-blocked-or-still-pending) · [Refused trials](#what-happens-if-a-trial-is-refused) · [Interrupted uploads](#resume-an-interrupted-upload) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
 - **Reports** · [First trial](#is-my-first-trial-doing-well) · [Identify trials](#identify-the-trial-before-ranking-it) · [Choose a comparison group](#choose-the-comparison-group) · [Check the baseline](#does-todays-trial-change-its-own-baseline) · [Inspect imported data](#check-the-imported-numbers)
@@ -69,6 +69,21 @@ This produces **one approved deliverable, three proposed alternatives and zero c
 1. Use [Archive Campaign Brief Generator](https://github.com/archive-dot-com/creator-marketing-skills/blob/ecaf7cf79501741d140817ca346366fc8f828cae/skills/campaign-brief-generator/SKILL.md) to list what is owed, the review dates and who can approve new work.
 2. With [Appeeky Creator and UGC Marketing](https://github.com/appeeky/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/plugin/skills/creator-ugc-marketing/SKILL.md), specify the first action the viewer should see. A creator-specific referral link shared across four versions cannot identify which opening earned an install.
 3. Use [Archive Video Content Reviewer](https://github.com/archive-dot-com/creator-marketing-skills/blob/ecaf7cf79501741d140817ca346366fc8f828cae/skills/video-content-reviewer/SKILL.md) for time-stamped observations and [Archive Content to Brief Checker](https://github.com/archive-dot-com/creator-marketing-skills/blob/ecaf7cf79501741d140817ca346366fc8f828cae/skills/content-to-brief-compliance-checker/SKILL.md) for the requirement list. Keep approval for delivery, trial publication, wider sharing and paid use in separate fields.
+
+### Does a trial count toward a brand brief?
+
+In [a creator’s account of conflicting requirements](https://www.reddit.com/r/UGCcreators/comments/1y8yh7z/am_i_crazy_to_fight_this_with_a_brand/), the creator delivered a video, posted a trial and then received a request for a main-feed post. The creator described different instructions in the listing and the attached document. [Insense’s brief guide](https://help-creators.insense.pro/4525) and its descriptions of [campaign types](https://help-creators.insense.pro/4523) distinguish content delivery from social posting. They cannot decide a particular dispute.
+
+| Check separately | Evidence to keep | What remains open |
+| --- | --- | --- |
+| File delivery | Agreed asset, version and delivery confirmation | Did the brand approve this cut? |
+| Trial publication | Approved account and trial placement, media ID and publication time | Does the brief accept a trial as the requested post? |
+| Wider distribution | Specific placement requested, creator approval and confirmation of wider sharing | A new request does not establish that the creator accepted it. |
+| Compensation | Agreed unit, approval record, applicable view window and payment record | Keep agreed, approved and paid amounts separate. |
+
+If the posting terms conflict, quote the two relevant lines back to the creator privately and flag the placement for clarification before changing distribution. For an example of a program that explicitly mentions approved trials, see [AwkwardBrand’s creator page](https://awkwardbrand.in/creators). Its terms belong to that program.
+
+**Check what a field can prove.** [Museon campaign settings](https://github.com/Museon-AI/museon-cli/blob/4dd883be1c10b2a089d44517f4d4ad745ab27e99/museoncli/domains/ugc_campaign_settings_write.py) carries `pay_trial_reels` separately from `trial_rules`. The CLI’s setup JSON allowlist includes the latter, while the former is carried from stored settings. The [setup tests](https://github.com/Museon-AI/museon-cli/blob/4dd883be1c10b2a089d44517f4d4ad745ab27e99/tests/test_ugc_campaign_setup_commands.py) include a false value for trial payment. A test fixture cannot establish another campaign’s default or prove that anyone was paid.
 
 ### Turn a Threads question into a Reel
 
@@ -601,6 +616,8 @@ Before filming, use [Inrō Short-Form Content Principles](https://github.com/inr
 **Illustrative ledger.** Four distinct bookings are confirmed. One carries A’s link ID, none carry B’s, two carry a link shared by both and one has no source. Report **one linked to A, zero linked to B and three unresolved**. Do not allocate the other three by view share. If no booking data is available, leave bookings unknown.
 
 A [coach’s account](https://www.reddit.com/r/InstagramMarketing/comments/1xrc80b/my_stupid_trial_reel_meme_went_viral_and_my_new/) illustrates how a viral trial can attract an unexpected audience. A [music creator’s question](https://www.reddit.com/r/musicmarketing/comments/1wa0n3g/trial_reels_get_1_new_follower_per_100_views_is/) also shows why follows per view need context. A follow rate alone cannot identify automated accounts or potential buyers.
+
+**A reach result without conversion evidence.** [Kai’s team retrospective](https://hirekai.ai/blog/how-we-grow/018-the-lab-behind-our-instagram) reports three openings with 3,752, 46,347 and 2,364 views. The team also describes its conversion work as still ahead. For these observations, report the view leader. Leave attributed customers unknown. The account-wide total covers a different set of posts.
 
 ### Did the profile link change?
 
