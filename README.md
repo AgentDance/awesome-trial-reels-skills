@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**130 skills · 75 trial-native · 33 trial-aware · 22 supporting** across 115 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**132 skills · 75 trial-native · 34 trial-aware · 23 supporting** across 115 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -16,10 +16,10 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 | Stage | Trial-native | Trial-aware | Supporting |
 | --- | --- | --- | --- |
-| Plan & design trials | [8 skills](#plan--design-trials) | [11 skills](#plan--design-trials--trial-aware) | [4 skills](#plan--design-trials--supporting) |
+| Plan & design trials | [8 skills](#plan--design-trials) | [12 skills](#plan--design-trials--trial-aware) | [4 skills](#plan--design-trials--supporting) |
 | Prepare variants | [14 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [12 skills](#prepare-variants--supporting) |
 | Publish trials | [44 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [1 skill](#publish-trials--supporting) |
-| Measure & iterate | [9 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [5 skills](#measure--iterate--supporting) |
+| Measure & iterate | [9 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [6 skills](#measure--iterate--supporting) |
 
 ## Trial-native skills
 
@@ -199,6 +199,8 @@ These broader skills include a specific trial step. Check which tasks need an op
   Salih Safa Mohammed · [Upstream setup](https://github.com/SDeath-Scythe/Content-creator-plugin/blob/c62c6b6c3d9ae36b0926fa90e617e102a6d2fc9c/README.md) · [MIT](https://github.com/SDeath-Scythe/Content-creator-plugin/blob/c62c6b6c3d9ae36b0926fa90e617e102a6d2fc9c/LICENSE)
 - **[Hook Shortlist](https://github.com/alexgodlewski/ai-skills/blob/81702ef65aabdda8748d1821f596e3d5d44fe35f/claude/hook/SKILL.md)** — Choose two contrasting alternatives from the shortlist for a trial. Treat the writing score as an editorial preference until you have audience observations. Claude with the hook skill, a topic or a draft script.<br>
   Alex Godlewski · [Upstream setup](https://github.com/alexgodlewski/ai-skills/blob/81702ef65aabdda8748d1821f596e3d5d44fe35f/README.md) · [MIT](https://github.com/alexgodlewski/ai-skills/blob/81702ef65aabdda8748d1821f596e3d5d44fe35f/LICENSE)
+- **[Inrō Short-Form Content Principles](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/short-form-content-principles/SKILL.md)** — Review which opening to try with non-followers. Check that the first shot supports the spoken promise and that the invitation matches what a viewer will actually receive. A brief or brand voice notes. No connection needed to write. Scheduling and DM automation are separate actions.<br>
+  Inrō · [Upstream setup](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/README.md) · [MIT](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/LICENSE)
 - **[Instagram Growth](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/instagram-growth/SKILL.md)** — Recommends trials for testing a format with people outside the existing audience. Brand profile and native Insights. Strategy only.<br>
   Frank Heijdenrijk · [Upstream setup](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/README.md) · [MIT](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
 - **[Instagram Manager](https://github.com/codelady-ship/instagram-manager/blob/e2151d24a093e3315d1f97bed414be44aad7c04d/SKILL.md)** — Plan a two-hook trial from pasted metrics. If the account lacks the Trial toggle, keep the backup idea separate for review. Text agent and pasted context. No login needed for planning.<br>
@@ -322,6 +324,8 @@ Use these for one part of a test. Confirm trial support separately before publis
   hyperfx.ai · [Upstream setup](https://github.com/hyperfx-ai/marketing-skills/blob/b1096699ecbfbe12d0385808aae0c6f155f40a6d/README.md) · [MIT](https://github.com/hyperfx-ai/marketing-skills/blob/b1096699ecbfbe12d0385808aae0c6f155f40a6d/LICENSE)
 - **[IG Audit](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-audit/SKILL.md)** — Helps interpret the shapes of retention curves after equal-age observations are collected. Pasted metrics or screenshots. Comparisons depend on consistent metric definitions.<br>
   Jake Schincariol · [Upstream setup](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/README.md) · [MIT](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
+- **[Inrō Monthly Client Report](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/monthly-client-report/SKILL.md)** — Check what a reported conversion counts. Separate link clicks from confirmed bookings. Keep monthly totals at account level unless a record connects an outcome to the trial. An authorized Inrō connector for the client or a partner connection with the right account selected. Coverage depends on the connected services.<br>
+  Inrō · [Upstream setup](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/README.md) · [MIT](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/LICENSE)
 - **[Otto Reel Diagnosis](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/skills/reel-diagnosis/SKILL.md)** — Check watch-time units and skip-rate scale before comparing trial exports from different tools. Otto MCP with Instagram access. Filter the baseline to matched trial observations before comparing.<br>
   Otto Webmaster · [Upstream setup](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/README.md) · [MIT](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/LICENSE)
 - **[Supermetrics Instagram Analytics](https://github.com/supermetrics-public/claude-marketing-plugin/blob/9a2cf968cbddbbb663584d09f9e16ac875eba71c/plugins/supermetrics-marketing/skills/instagram/SKILL.md)** — Read skip rate alongside watch time for known trial IDs. Bring placement labels from a separate ledger. Authorized Supermetrics connection to Instagram Insights. Verify plan and field availability.<br>

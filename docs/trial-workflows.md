@@ -4,6 +4,13 @@
 
 Decide what you want to learn before choosing an editor or a publishing service. A change to a whole cut can tell you which **version** to explore. To learn about an **opening**, keep the rest of the cut fixed.
 
+**Jump to a decision**
+
+- **Drafts** · [Choose the opening](#test-one-opening) · [Count distinct lines](#how-many-distinct-openings-did-you-make) · [Check text on screen](#inspect-the-text-in-the-export) · [Review a translation](#review-an-opening-in-another-language)
+- **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
+- **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
+- **Results** · [Compare equal ages](#example-with-staggered-posts) · [Check market fit](#did-the-trial-reach-the-intended-market) · [Trace bookings](#which-opening-led-to-a-booking) · [Check performance after sharing](#did-a-strong-trial-carry-over)
+
 ## Check for distribution warnings
 
 Design alternatives as **drafts**. A matched edit does not guarantee equal distribution or permission to post similar files repeatedly. Two creators reported warnings even after changing their openings. These are individual reports about their accounts. [Creator report](https://www.reddit.com/r/InstagramMarketing/comments/1y9yxov/trial_reels_keep_getting_flagged_as_duplicate/) · [Second case](https://www.reddit.com/r/InstagramMarketing/comments/1wup880/can_we_really_test_with_trial_reel_in_late_2026/)
@@ -119,6 +126,8 @@ OpenQuok’s [field table](https://github.com/Ratimon/openquok-monorepo/blob/9b8
 | Did the setting reach the publisher? | [Delulu Social](https://github.com/opcodehq/delulu/blob/77e67a555346bbe78338bff48d9e9eb990c2dae6/skills/manage-social-publishing/SKILL.md) has a [request test](https://github.com/opcodehq/delulu/blob/77e67a555346bbe78338bff48d9e9eb990c2dae6/packages/connections/src/platforms/instagram/instagram.test.ts) for trial parameters and versioned publishing calls. A [past repair](https://github.com/opcodehq/delulu/pull/250) changed the publishing route. | Check the installed version and actual saved request. Passing a local test cannot confirm Instagram delivery. |
 
 **Check each interface separately.** The [OpusClip calendar](https://www.opus.pro/calendar) lists Instagram Reels. Its [MCP overview](https://www.opus.pro/mcp) lists `schedule_publish`. Neither page establishes a trial option. An [OpusClip feature request](https://opusclip.canny.io/feature-requests/p/instagram-trial-reels) asks for it on both surfaces. Keep that capability unverified until the chosen interface shows an explicit trial setting. HighLevel’s [Share to Feed control](https://ideas.gohighlevel.com/changelog/instagram-reels-share-to-feed-toggle) documents profile placement, a separate choice.
+
+**Inspect error handling.** In one [third-party publishing script](https://github.com/bnelce/dark-business-os/blob/2eae1d29a8ac37e284215c99a1fa9a74c16df58b/scripts/reels/publicar.js), an eligibility error can trigger a second request for a regular Reel. For a trial-only request, stop on rejection and preserve the original draft. Confirm the actual outcome before retrying. This is a caution about that script, not a recommendation to install it.
 
 ### Keep approval tied to the scheduled version
 
@@ -245,6 +254,18 @@ A [London food business](https://www.reddit.com/r/InstagramMarketing/comments/1y
 | A location breakdown explicitly tied to this Reel, if available | The share for the named location, population and reading time. A country total cannot establish city reach. An omitted location in a top list is unknown. |
 
 **Illustrative comparison.** Suppose two trial reports at the same age explicitly give the target country’s share of all accounts reached. A reached 10,000 accounts with 12% in that country, about 1,200. B reached 3,000 at 60%, about 1,800. If the percentages instead describe account followers or the totals count plays, skip this calculation. Neither figure measures customers or orders.
+
+### Which opening led to a booking?
+
+Before filming, use [Inrō Short-Form Content Principles](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/short-form-content-principles/SKILL.md) to check that the opening attracts the intended viewer and that the promised next step matches the offer. Decide whether the outcome is a follow, an enquiry, a click or a confirmed appointment.
+
+1. Keep the Reel ID, version ID, link identifier and reporting window. [Google’s campaign URL guide](https://support.google.com/analytics/answer/10917952?hl=en) describes `utm_content` for distinguishing creatives. Use non-personal labels. Keep the offer and destination the same when comparing openings.
+2. Use [Inrō Monthly Client Report](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/monthly-client-report/SKILL.md) and its [metric definitions](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/monthly-client-report/references/metrics.md) to separate tracked taps from appointments. For off-site bookings, require a matching confirmation from the booking system. Deduplicate by booking ID and check cancellations.
+3. Keep shared and unknown sources separate. A tracked route shows an association. It cannot establish which post persuaded the viewer.
+
+**Illustrative ledger.** Four distinct bookings are confirmed. One carries A’s link ID, none carry B’s, two carry a link shared by both and one has no source. Report **one linked to A, zero linked to B and three unresolved**. Do not allocate the other three by view share. If no booking data is available, leave bookings unknown.
+
+A [coach’s account](https://www.reddit.com/r/InstagramMarketing/comments/1xrc80b/my_stupid_trial_reel_meme_went_viral_and_my_new/) illustrates how a viral trial can attract an unexpected audience. A [music creator’s question](https://www.reddit.com/r/musicmarketing/comments/1wa0n3g/trial_reels_get_1_new_follower_per_100_views_is/) also shows why follows per view need context. A follow rate alone cannot identify automated accounts or potential buyers.
 
 ### Did a strong trial carry over?
 
