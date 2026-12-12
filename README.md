@@ -6,7 +6,7 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 [Trial-native skills](#trial-native-skills) · [Trial-aware skills](#trial-aware-skills) · [Supporting skills](#supporting-skills) · [Workflow](#workflow) · [Platform references](#platform-references)
 
-**154 skills · 80 trial-native · 39 trial-aware · 35 supporting** across 127 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
+**157 skills · 80 trial-native · 39 trial-aware · 38 supporting** across 129 upstream repositories. For profiles, Stories and carousels, see [Awesome Instagram Skills](https://github.com/AgentDance/awesome-instagram-skills).
 
 **Choose a workflow** · [Build a matched pair](docs/trial-workflows.md#test-one-opening) · [Check a publishing integration](docs/trial-workflows.md#check-a-publishing-integration) · [Compare results](docs/trial-workflows.md#compare-results)
 
@@ -16,8 +16,8 @@ Choose a meaningful change to an existing Reel, publish it as a trial and decide
 
 | Stage | Trial-native | Trial-aware | Supporting |
 | --- | --- | --- | --- |
-| Plan & design trials | [8 skills](#plan--design-trials) | [17 skills](#plan--design-trials--trial-aware) | [7 skills](#plan--design-trials--supporting) |
-| Prepare variants | [15 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [15 skills](#prepare-variants--supporting) |
+| Plan & design trials | [8 skills](#plan--design-trials) | [17 skills](#plan--design-trials--trial-aware) | [8 skills](#plan--design-trials--supporting) |
+| Prepare variants | [15 skills](#prepare-variants) | [13 skills](#prepare-variants--trial-aware) | [17 skills](#prepare-variants--supporting) |
 | Publish trials | [46 skills](#publish-trials) | [4 skills](#publish-trials--trial-aware) | [3 skills](#publish-trials--supporting) |
 | Measure & iterate | [11 skills](#measure--iterate) | [5 skills](#measure--iterate--trial-aware) | [10 skills](#measure--iterate--supporting) |
 
@@ -303,6 +303,8 @@ Use these for one part of a test. Confirm trial support separately before publis
   Dealism · [Upstream setup](https://github.com/kabo-sh/kabo-mcp-plugin/blob/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a/README.md) · [MIT](https://github.com/kabo-sh/kabo-mcp-plugin/blob/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a/LICENSE)
 - **[PostOnce Reel Script](https://github.com/postoncehq/instagram-mcp/blob/916620361489a682627cf0c68e0eb3838f5dea3e/skills/instagram-reel-script/SKILL.md)** — Review the first shot, spoken line and on-screen text together. Keep two of the three fixed to isolate a single creative change in the draft. An agent for scripting. The separate publishing step needs an authorized PostOnce connection. Verify trial support separately.<br>
   PostOnce · [Upstream setup](https://github.com/postoncehq/instagram-mcp/blob/916620361489a682627cf0c68e0eb3838f5dea3e/README.md) · [MIT](https://github.com/postoncehq/instagram-mcp/blob/916620361489a682627cf0c68e0eb3838f5dea3e/LICENSE)
+- **[Silent Shorts Hooks and Story](https://github.com/HUSS41N/theunfinishedco/blob/50ffa401b90b54a384265afb2afdb44f70f11b82/skills/shorts-hooks-story/SKILL.md)** — Show a muted first shot without its caption or profile context. Check that each opening makes a clear promise. Keep editorial scores separate from actual trial results. A visual outline, a target viewer and the channel style guide. Optional scoring tools are separate.<br>
+  theunfinishedco · [Upstream setup](https://github.com/HUSS41N/theunfinishedco/blob/50ffa401b90b54a384265afb2afdb44f70f11b82/README.md) · license unconfirmed
 - **[Social Media Skills Caption Writer](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/skills/caption-writer-sms/SKILL.md)** — Draft alternate first lines for the post caption. Keep the spoken opening, text in the video and call to action fixed when testing the caption alone. An approved video or a description, audience and intended next step. No publishing access needed to draft.<br>
   Social Media Skills Contributors · [Upstream setup](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/README.md) · [MIT](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/LICENSE)
 - **[Social Media Skills Content Pattern Analyzer](https://github.com/blacktwist/social-media-skills/blob/4f85b07069983b3b0b9bbe6519fed7017edcce81/skills/content-pattern-analyzer-sms/SKILL.md)** — Find recurring themes worth testing in a Reel. Compare similar posts within each channel and carry the audience question into a new brief. Keep cross-platform results separate. A history of posts and metrics from an export, screenshots, manual entries or an authorized BlackTwist connection. The skill requires at least ten posts for pattern analysis.<br>
@@ -344,6 +346,10 @@ Use these for one part of a test. Confirm trial support separately before publis
   Johann (@johannships) · [Upstream setup](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/README.md) · [MIT](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/LICENSE)
 - **[Reel Kit Talking Head](https://github.com/donnfelker/reel-kit/blob/177b2839b2cd426ec8413b0581eaa3cd2fd6f893/skills/talking-head/SKILL.md)** — When replacing a cold open, shift the existing body clips by the change in duration. Check the join, captions and styling before comparing edits. Claude Code plugin, Python 3.10+, FFmpeg, Node 18+, HyperFrames and Chromium. Work on a copy of the project.<br>
   Donn Felker · [Upstream setup](https://github.com/donnfelker/reel-kit/blob/177b2839b2cd426ec8413b0581eaa3cd2fd6f893/README.md) · [MIT](https://github.com/donnfelker/reel-kit/blob/177b2839b2cd426ec8413b0581eaa3cd2fd6f893/LICENSE)
+- **[Shorts Text Safe Zones](https://github.com/HUSS41N/theunfinishedco/blob/50ffa401b90b54a384265afb2afdb44f70f11b82/skills/shorts-text-safe-zones/SKILL.md)** — Use the guide’s ad-derived margins as an initial estimate. Check whether each opening remains legible with the app controls visible on the intended screen. A 1080 × 1920 draft or scaled coordinates, cue timings and a playback preview.<br>
+  theunfinishedco · [Upstream setup](https://github.com/HUSS41N/theunfinishedco/blob/50ffa401b90b54a384265afb2afdb44f70f11b82/README.md) · license unconfirmed
+- **[Subtitle Skill](https://github.com/kajisho5/subtitle-skill/blob/61f575dd04ddce182a27661b93660ddd83751b7d/SKILL.md)** — Keep wording and timing matched across versions. Check the placement log for words moved by a face or another overlay, then compare rendered frames. Python 3.9+, the subtitle package and timed words for the vertical shorts profile. Burn-in requires the companion ffmpeg-skill.<br>
+  kajisho5 · [Upstream setup](https://github.com/kajisho5/subtitle-skill/blob/61f575dd04ddce182a27661b93660ddd83751b7d/README.md) · [MIT](https://github.com/kajisho5/subtitle-skill/blob/61f575dd04ddce182a27661b93660ddd83751b7d/LICENSE)
 
 ### Publish trials — supporting
 

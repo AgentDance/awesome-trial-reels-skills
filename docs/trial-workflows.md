@@ -6,7 +6,7 @@ Decide what you want to learn before choosing an editor or a publishing service.
 
 **Jump to a decision**
 
-- **Drafts** · [Start from Threads](#turn-a-threads-question-into-a-reel) · [Choose the opening](#test-one-opening) · [Count distinct lines](#how-many-distinct-openings-did-you-make) · [Check text on screen](#inspect-the-text-in-the-export) · [Review a translation](#review-an-opening-in-another-language) · [Verify delivery](#verify-the-delivered-video)
+- **Drafts** · [Start from Threads](#turn-a-threads-question-into-a-reel) · [Choose the opening](#test-one-opening) · [Count distinct lines](#how-many-distinct-openings-did-you-make) · [Check text on screen](#inspect-the-text-in-the-export) · [Review captions](#can-a-viewer-read-the-captions) · [Review a translation](#review-an-opening-in-another-language) · [Verify delivery](#verify-the-delivered-video)
 - **Publishing** · [Check support](#verify-what-the-integration-can-do) · [Keep approval current](#keep-approval-tied-to-the-scheduled-version) · [Check the cover and sound](#verify-the-cover-and-soundtrack) · [Review a batch](#audit-a-batch-before-release)
 - **Troubleshooting** · [Distribution warnings](#check-for-distribution-warnings) · [Interrupted uploads](#resume-an-interrupted-upload) · [Missing posts](#is-the-reel-still-live) · [Missing messages](#a-viewer-commented-but-did-not-receive-the-link)
 - **Reports** · [Identify trials](#identify-the-trial-before-ranking-it) · [Choose a comparison group](#choose-the-comparison-group) · [Inspect imported data](#check-the-imported-numbers)
@@ -61,6 +61,16 @@ For a transcript-based brief, keep the timecodes and ask whether the line stands
 - Use the text’s actual visible interval. If the title appears from 0.8 to 2.0 seconds, a still at 0.4 seconds cannot verify it. Inspect a frame near 1.4 seconds, both transitions and the selected cover separately.
 - [Ghost Editor](https://github.com/kurbaitaev/ghost-editor/blob/68584c7f4eb73690bb9f5b63c4039149222f16fc/SKILL.md) includes [caption checks](https://github.com/kurbaitaev/ghost-editor/blob/68584c7f4eb73690bb9f5b63c4039149222f16fc/scripts/broll_qa.py) for size and contrast. Verify language support and whether the check ran. A local collection name does not establish publishing status.
 - Compare the visible words with the approved line. Detecting some readable text may only confirm a logo. An uncertain OCR result needs human review, especially for stylized or multilingual text. [An unmerged cover review proposal](https://github.com/Fleezyflo/fanops/pull/1070) describes the risk of a single fixed sample time.
+
+### Can a viewer read the captions?
+
+Start with [Silent Shorts Hooks and Story](https://github.com/HUSS41N/theunfinishedco/blob/50ffa401b90b54a384265afb2afdb44f70f11b82/skills/shorts-hooks-story/SKILL.md). Watch the opening muted and without profile context. Then review the **same moment** in the exported file and in an authorized app preview with captions enabled. Record which layer contains each line, including burned-in text, player captions and temporary prompts.
+
+1. **Check the words.** Compare the saved preview with the approved transcript. Check a corrected name or price again after reopening the draft. See [caption corrections reverting](https://www.reddit.com/r/Instagram/comments/1hb6la3) for a reported example.
+2. **Check position and time together.** [Shorts Text Safe Zones](https://github.com/HUSS41N/theunfinishedco/blob/50ffa401b90b54a384265afb2afdb44f70f11b82/skills/shorts-text-safe-zones/SKILL.md) uses ad layouts as a starting estimate. On an illustrative frame, an 800 × 100 pixel caption is visible from 0.8 to 2.0 seconds. A prompt covers its bottom 40 pixels across the full width from 1.4 to 1.8 seconds. That is **40% of the box for 0.4 seconds**. A screenshot at 1.0 seconds misses it. Inspect the actual words to assess readability.
+3. **Check both versions again.** [Subtitle Skill](https://github.com/kajisho5/subtitle-skill/blob/61f575dd04ddce182a27661b93660ddd83751b7d/SKILL.md) has [cue placement logic](https://github.com/kajisho5/subtitle-skill/blob/61f575dd04ddce182a27661b93660ddd83751b7d/src/subtitle_skill/placement.py) that can reposition a whole cue. If only one opening moves, note the layout change before attributing a difference to wording. If both positions are blocked, review the edit manually.
+
+The concern comes from ordinary Reels, including [a viewer who relies on captions](https://www.reddit.com/r/Instagram/comments/1pwqdts/how_to_stop_ai_search_suggestion_at_bottom_of/). A blocked line in one viewing state does not establish a defect in every trial. Keep captions accessible when changing the layout.
 
 ### Check a different-length opening
 
