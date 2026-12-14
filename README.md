@@ -105,6 +105,14 @@ Use these for one step. For a trial publication use a source in the trial-native
 5. **Compare like with like.** Take both measurements at the same elapsed age and from the same source. Record views, watch time and the metric you chose in advance. Leave missing values blank.
 6. **Decide and repeat.** Check actual status in Instagram. If one opening merits a wider release, use the account’s sharing controls. Carry the winning idea into another owned clip and see whether the observation repeats.
 
+### Practice with three opening lines
+
+A coffee creator tries a question (A), a lighting payoff (B) and a camera direction (C). At 48 hours the illustrative counts are 1,200, 1,500 and 1,350 views. Ask your agent to calculate both lifts against A and flag any comparison it cannot make if C was measured at 24 hours.
+
+Expected check: B leads A by 25%. C leads A by 12.5% only at equal age. If C is younger, wait for its 48-hour count. Repeat on another clip before changing your workflow.
+
+[Watch the 21-second example](https://reeltrials.com/watch/three-reel-hooks) · [Download the blank CSV](https://reeltrials.com/guides/three-hooks.csv). Both resources are from ReelTrials, the directory maintainer.
+
 ## Platform references
 
 [Meta’s introduction to Trial Reels](https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/) explains non-follower distribution and sharing with everyone. [Zernio’s Instagram documentation](https://docs.zernio.com/platforms/instagram) covers account and connector prerequisites. Both are platform references.
